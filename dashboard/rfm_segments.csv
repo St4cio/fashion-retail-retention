@@ -1,0 +1,401 @@
+customer_id,customer_name,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_total,segment
+46,Lucas Silva,7,19,4926.36,4,4,4,12,Champions
+128,Emma Garcia,2,20,4567.25,4,4,4,12,Champions
+95,Amelia Hassan,15,16,3867.39,4,4,4,12,Champions
+243,Sophia Rivera,2,17,3849.66,4,4,4,12,Champions
+116,Nina Ortiz,4,18,3587.59,4,4,4,12,Champions
+199,Emma Patel,7,17,3537.91,4,4,4,12,Champions
+386,Ethan Reyes,0,17,3530.59,4,4,4,12,Champions
+190,Emma Ortiz,2,17,3451.34,4,4,4,12,Champions
+276,Ethan Mensah,0,19,3405.2,4,4,4,12,Champions
+37,Sofia Haddad,4,15,3398.3,4,4,4,12,Champions
+70,Maya Nguyen,14,14,3371.92,4,4,4,12,Champions
+358,Noah Garcia,3,16,3259.8,4,4,4,12,Champions
+326,Omar Silva,6,15,3256.58,4,4,4,12,Champions
+245,Chen Reyes,10,14,3193.57,4,4,4,12,Champions
+13,Priya Patel,2,11,3157.48,4,4,4,12,Champions
+294,Reza Nguyen,8,15,3110.44,4,4,4,12,Champions
+311,Liam Mensah,4,19,3102.0,4,4,4,12,Champions
+18,Amelia Tanaka,12,19,3092.39,4,4,4,12,Champions
+210,Zoe Haddad,3,19,3050.12,4,4,4,12,Champions
+152,Nina Rivera,0,18,3039.02,4,4,4,12,Champions
+385,Ava Lopez,2,15,2973.14,4,4,4,12,Champions
+68,Ade Park,1,19,2906.08,4,4,4,12,Champions
+314,Ava Tanaka,4,19,2819.56,4,4,4,12,Champions
+262,Emma Brooks,0,20,2730.13,4,4,4,12,Champions
+323,Sophia Reyes,2,15,2639.32,4,4,4,12,Champions
+250,Yuki Ortiz,4,10,2575.51,4,4,4,12,Champions
+350,Zoe Nguyen,5,12,2538.1,4,4,4,12,Champions
+338,Sofia Nguyen,3,12,2398.59,4,4,4,12,Champions
+47,Nina Ali,4,12,2311.95,4,4,4,12,Champions
+44,Maya Ortiz,15,8,2091.45,4,4,4,12,Champions
+239,Maya Wong,9,10,2032.26,4,4,4,12,Champions
+60,Diego Osei,2,7,1995.9,4,4,4,12,Champions
+193,Diego Garcia,8,9,1871.32,4,4,4,12,Champions
+252,Priya Tanaka,7,7,1864.57,4,4,4,12,Champions
+286,Ade Rivera,10,9,1805.99,4,4,4,12,Champions
+112,Ade Brooks,14,11,1790.11,4,4,4,12,Champions
+114,Diego Brooks,0,8,1771.63,4,4,4,12,Champions
+179,Nina Garcia,6,8,1728.21,4,4,4,12,Champions
+371,Yuki Haddad,3,8,1639.34,4,4,4,12,Champions
+209,Omar Dubois,6,8,1587.79,4,4,4,12,Champions
+159,Yuki Silva,8,8,1518.9,4,4,4,12,Champions
+43,Liam Ali,5,9,1510.91,4,4,4,12,Champions
+164,Ava Lopez,14,7,1484.33,4,4,4,12,Champions
+309,Reza Brooks,0,7,1415.95,4,4,4,12,Champions
+359,Mason Haddad,9,7,1381.15,4,4,4,12,Champions
+196,Chen Garcia,17,17,4409.77,3,4,4,11,Champions
+31,Zoe Reyes,25,18,4078.87,3,4,4,11,Champions
+97,Nina Reyes,17,17,3986.0,3,4,4,11,Champions
+361,Rosa Tanaka,27,19,3794.85,3,4,4,11,Champions
+58,Nina Wong,28,16,3407.0,3,4,4,11,Champions
+293,Jalen Wong,35,12,3278.32,3,4,4,11,Champions
+63,Isabella Rivera,35,13,3075.2,3,4,4,11,Champions
+1,Maya Patel,26,12,3053.36,3,4,4,11,Champions
+88,Sofia Hassan,17,7,2930.45,3,4,4,11,Champions
+84,Ethan Ortiz,19,11,2721.22,3,4,4,11,Champions
+241,Mason Silva,23,11,2544.16,3,4,4,11,Champions
+315,Reza Patel,19,13,2534.21,3,4,4,11,Champions
+280,Chen Garcia,16,13,2431.82,3,4,4,11,Champions
+96,Emma Cohen,23,15,2334.0,3,4,4,11,Champions
+71,Noah Garcia,21,12,2264.97,3,4,4,11,Champions
+38,Rosa Wong,16,9,2263.74,3,4,4,11,Champions
+178,Mason Haddad,31,8,2172.53,3,4,4,11,Champions
+50,Emma Silva,19,8,2145.15,3,4,4,11,Champions
+134,Maya Ali,41,8,2118.75,3,4,4,11,Champions
+89,Ava Lopez,16,9,2083.13,3,4,4,11,Champions
+283,Isabella Ortiz,43,8,1975.52,3,4,4,11,Champions
+310,Omar Brooks,39,8,1824.65,3,4,4,11,Champions
+380,Emma Ortiz,42,10,1812.13,3,4,4,11,Champions
+224,Amelia Mensah,19,7,1806.58,3,4,4,11,Champions
+322,Ade Hassan,16,7,1733.89,3,4,4,11,Champions
+231,Liam Nguyen,13,3,1714.3,4,3,4,11,Champions
+66,Zoe Silva,17,8,1701.32,3,4,4,11,Champions
+213,Yuki Patel,27,8,1672.67,3,4,4,11,Champions
+282,Ty Park,9,6,1635.99,4,3,4,11,Champions
+215,Jalen Patel,10,5,1615.57,4,3,4,11,Champions
+369,Nina Osei,46,9,1566.97,3,4,4,11,Champions
+86,Isabella Garcia,23,8,1492.45,3,4,4,11,Champions
+354,Marcus Osei,18,8,1403.19,3,4,4,11,Champions
+67,Mason Mensah,36,7,1395.31,3,4,4,11,Champions
+103,Ava Ortiz,3,8,1367.96,4,4,3,11,Champions
+168,Ava Kim,15,8,1347.79,4,4,3,11,Champions
+357,Lucas Tanaka,3,8,1319.62,4,4,3,11,Champions
+353,Leah Dubois,7,8,1213.02,4,4,3,11,Champions
+23,Aiden Lopez,8,7,1206.81,4,4,3,11,Champions
+208,Maya Cohen,5,8,1156.27,4,4,3,11,Champions
+390,Priya Lopez,6,7,1007.7,4,4,3,11,Champions
+391,Zoe Nguyen,55,13,3464.08,2,4,4,10,Needs Attention
+53,Reza Tanaka,77,7,2398.24,2,4,4,10,Needs Attention
+149,Mia Lopez,81,7,2228.61,2,4,4,10,Needs Attention
+35,Yuki Rivera,116,6,2196.51,2,4,4,10,Needs Attention
+33,Chen Tanaka,77,7,1950.17,2,4,4,10,Needs Attention
+26,Jalen Nguyen,61,7,1887.77,2,4,4,10,Needs Attention
+115,Isabella Wong,102,10,1866.12,2,4,4,10,Needs Attention
+395,Leah Wong,43,6,1740.91,3,3,4,10,Champions
+325,Noah Rivera,31,5,1665.55,3,3,4,10,Champions
+221,Isabella Haddad,100,7,1660.46,2,4,4,10,Needs Attention
+247,Lucas Dubois,60,8,1645.9,2,4,4,10,Needs Attention
+166,Omar Silva,48,6,1645.01,3,3,4,10,Champions
+16,Ty Cohen,53,7,1592.95,2,4,4,10,Needs Attention
+400,Mia Garcia,54,8,1591.05,2,4,4,10,Needs Attention
+273,Nina Garcia,52,5,1560.74,3,3,4,10,Champions
+113,Olivia Tanaka,37,4,1528.6,3,3,4,10,Champions
+52,Sophia Brooks,22,6,1428.43,3,3,4,10,Champions
+45,Amelia Ali,52,3,1407.27,3,3,4,10,Champions
+388,Sophia Nguyen,13,6,1368.65,4,3,3,10,Champions
+30,Ethan Mensah,13,6,1337.79,4,3,3,10,Champions
+145,Lucas Garcia,35,8,1294.28,3,4,3,10,Champions
+370,Isabella Cohen,12,6,1182.39,4,3,3,10,Champions
+120,Isabella Rivera,15,3,1156.84,4,3,3,10,Champions
+246,Olivia Wong,32,8,1152.72,3,4,3,10,Champions
+153,Omar Reyes,8,5,1099.49,4,3,3,10,Champions
+2,Rosa Haddad,8,5,1029.79,4,3,3,10,Champions
+342,Isabella Garcia,4,3,1026.17,4,3,3,10,Champions
+150,Kai Rivera,6,3,1026.15,4,3,3,10,Champions
+335,Jalen Ali,5,5,1018.54,4,3,3,10,Champions
+296,Mason Nguyen,3,5,1012.66,4,3,3,10,Champions
+204,Diego Hassan,8,6,1008.89,4,3,3,10,Champions
+117,Rosa Mensah,5,4,989.58,4,3,3,10,Champions
+171,Reza Brooks,6,4,989.41,4,3,3,10,Champions
+320,Lucas Rivera,3,6,958.91,4,3,3,10,Champions
+177,Chen Rivera,1,6,953.98,4,3,3,10,Champions
+106,Rosa Osei,9,6,939.05,4,3,3,10,Champions
+17,Zoe Wong,11,4,864.41,4,3,3,10,Champions
+198,Maya Hassan,4,6,778.4,4,3,3,10,Champions
+278,Ethan Lopez,1,3,763.72,4,3,3,10,Champions
+249,Noah Patel,7,5,758.7,4,3,3,10,Champions
+192,Zoe Dubois,13,3,756.77,4,3,3,10,Champions
+184,Olivia Hassan,73,3,1805.73,2,3,4,9,Needs Attention
+265,Sophia Haddad,118,4,1377.55,2,3,4,9,Needs Attention
+3,Ade Patel,67,4,1372.6,2,3,4,9,Needs Attention
+351,Amelia Patel,16,6,1346.87,3,3,3,9,Champions
+77,Noah Brooks,44,5,1342.35,3,3,3,9,Champions
+54,Liam Rivera,24,6,1288.43,3,3,3,9,Champions
+298,Mia Garcia,26,5,1286.03,3,3,3,9,Champions
+176,Leah Hassan,51,6,1267.15,3,3,3,9,Champions
+307,Diego Brooks,27,6,1221.29,3,3,3,9,Champions
+375,Diego Brooks,22,3,1207.17,3,3,3,9,Champions
+248,Diego Osei,32,5,1203.24,3,3,3,9,Champions
+191,Emma Brooks,30,3,1179.91,3,3,3,9,Champions
+397,Mia Brooks,17,3,1178.04,3,3,3,9,Champions
+225,Sophia Ali,93,7,1166.11,2,4,3,9,Needs Attention
+233,Yuki Reyes,34,6,1165.72,3,3,3,9,Champions
+363,Rosa Haddad,24,5,1157.73,3,3,3,9,Champions
+340,Zoe Park,54,7,1148.97,2,4,3,9,Needs Attention
+289,Diego Haddad,28,4,1130.2,3,3,3,9,Champions
+316,Chen Nguyen,26,4,1063.71,3,3,3,9,Champions
+272,Priya Brooks,60,8,1051.53,2,4,3,9,Needs Attention
+133,Priya Rivera,35,6,1029.61,3,3,3,9,Champions
+207,Aiden Wong,106,7,1021.71,2,4,3,9,Needs Attention
+268,Zoe Wong,20,5,1001.34,3,3,3,9,Champions
+234,Marcus Hassan,22,6,888.2,3,3,3,9,Champions
+251,Omar Rivera,30,4,866.57,3,3,3,9,Champions
+253,Liam Reyes,35,5,837.07,3,3,3,9,Champions
+101,Kai Mensah,21,3,822.34,3,3,3,9,Champions
+122,Rosa Park,44,3,792.56,3,3,3,9,Champions
+119,Maya Rivera,24,3,761.66,3,3,3,9,Champions
+227,Jalen Haddad,35,3,760.82,3,3,3,9,Champions
+356,Mia Nguyen,18,3,756.66,3,3,3,9,Champions
+185,Jalen Patel,36,4,748.65,3,3,3,9,Champions
+135,Diego Ortiz,20,3,737.34,3,3,3,9,Champions
+257,Amelia Patel,49,3,737.23,3,3,3,9,Champions
+7,Rosa Nguyen,24,3,708.06,3,3,3,9,Champions
+99,Reza Haddad,12,5,667.05,4,3,2,9,Loyal Customers
+344,Ava Park,10,4,602.85,4,3,2,9,Loyal Customers
+341,Yuki Lopez,3,4,583.37,4,3,2,9,Loyal Customers
+147,Ethan Haddad,2,5,512.47,4,3,2,9,Loyal Customers
+235,Amelia Brooks,5,4,440.82,4,3,2,9,Loyal Customers
+373,Amelia Tanaka,86,6,1287.6,2,3,3,8,Needs Attention
+181,Ava Reyes,60,6,1135.52,2,3,3,8,Needs Attention
+41,Emma Dubois,69,6,1086.54,2,3,3,8,Needs Attention
+331,Emma Brooks,52,6,1055.39,2,3,3,8,Needs Attention
+203,Liam Nguyen,75,3,988.26,2,3,3,8,Needs Attention
+167,Chen Brooks,120,4,966.55,2,3,3,8,Needs Attention
+365,Sofia Ortiz,66,5,954.76,2,3,3,8,Needs Attention
+347,Mason Nguyen,62,5,949.33,2,3,3,8,Needs Attention
+172,Chen Tanaka,57,3,933.78,2,3,3,8,Needs Attention
+162,Kai Patel,82,4,894.64,2,3,3,8,Needs Attention
+242,Aiden Lopez,106,3,892.31,2,3,3,8,Needs Attention
+137,Sophia Cohen,88,3,882.04,2,3,3,8,Needs Attention
+82,Nina Reyes,117,6,878.07,2,3,3,8,Needs Attention
+194,Amelia Cohen,136,3,836.83,2,3,3,8,Needs Attention
+188,Marcus Cohen,89,3,795.0,2,3,3,8,Needs Attention
+125,Nina Reyes,88,3,794.9,2,3,3,8,Needs Attention
+297,Maya Dubois,31,2,780.87,3,2,3,8,Loyal Customers
+378,Liam Ortiz,109,4,758.34,2,3,3,8,Needs Attention
+372,Olivia Hassan,62,4,745.79,2,3,3,8,Needs Attention
+226,Olivia Tanaka,34,2,722.08,3,2,3,8,Loyal Customers
+364,Nina Mensah,87,3,715.61,2,3,3,8,Needs Attention
+346,Noah Nguyen,0,3,678.66,4,2,2,8,Loyal Customers
+24,Isabella Mensah,0,3,671.57,4,2,2,8,Loyal Customers
+189,Priya Ali,24,4,655.61,3,3,2,8,Loyal Customers
+212,Chen Dubois,7,3,652.97,4,2,2,8,Loyal Customers
+34,Chen Park,39,4,637.4,3,3,2,8,Loyal Customers
+267,Priya Rivera,10,2,612.43,4,2,2,8,Loyal Customers
+255,Sofia Reyes,1,3,573.51,4,2,2,8,Loyal Customers
+337,Diego Patel,12,3,571.89,4,2,2,8,Loyal Customers
+15,Sophia Wong,49,4,499.42,3,3,2,8,Loyal Customers
+240,Liam Ortiz,12,2,491.21,4,2,2,8,Loyal Customers
+25,Noah Kim,16,2,440.38,4,2,2,8,Loyal Customers
+348,Noah Brooks,13,3,435.03,4,2,2,8,Loyal Customers
+236,Rosa Ali,15,2,420.62,4,2,2,8,Loyal Customers
+223,Mason Hassan,2,3,402.27,4,2,2,8,Loyal Customers
+10,Amelia Kim,1,2,307.21,4,2,2,8,Loyal Customers
+394,Ade Rivera,343,3,1177.58,1,3,3,7,At Risk (was valuable)
+324,Sophia Osei,342,3,1103.31,1,3,3,7,At Risk (was valuable)
+321,Emma Lopez,117,2,1063.8,2,2,3,7,Needs Attention
+49,Omar Hassan,269,3,1059.58,1,3,3,7,At Risk (was valuable)
+163,Olivia Nguyen,405,3,1002.36,1,3,3,7,At Risk (was valuable)
+334,Chen Osei,27,1,882.72,3,1,3,7,New / Promising
+111,Lucas Wong,117,2,805.38,2,2,3,7,Needs Attention
+327,Maya Kim,152,3,789.32,1,3,3,7,At Risk (was valuable)
+379,Marcus Dubois,108,2,786.69,2,2,3,7,Needs Attention
+355,Ade Dubois,654,3,774.05,1,3,3,7,At Risk (was valuable)
+139,Olivia Garcia,67,2,751.52,2,2,3,7,Needs Attention
+186,Amelia Rivera,248,3,739.47,1,3,3,7,At Risk (was valuable)
+92,Reza Cohen,141,3,710.34,1,3,3,7,At Risk (was valuable)
+387,Ty Ali,29,3,705.51,3,2,2,7,Loyal Customers
+366,Yuki Wong,30,3,687.88,3,2,2,7,Loyal Customers
+142,Olivia Garcia,49,3,676.39,3,2,2,7,Loyal Customers
+228,Reza Patel,27,3,607.89,3,2,2,7,Loyal Customers
+290,Reza Mensah,22,3,601.57,3,2,2,7,Loyal Customers
+48,Leah Osei,21,3,540.29,3,2,2,7,Loyal Customers
+305,Maya Mensah,76,5,449.13,2,3,2,7,Needs Attention
+105,Maya Garcia,129,4,444.89,2,3,2,7,Needs Attention
+217,Rosa Mensah,50,3,444.53,3,2,2,7,Loyal Customers
+374,Mia Wong,31,3,399.33,3,2,2,7,Loyal Customers
+40,Ade Haddad,41,3,384.35,3,2,2,7,Loyal Customers
+345,Priya Park,34,3,380.55,3,2,2,7,Loyal Customers
+306,Lucas Park,33,4,242.09,3,3,1,7,Loyal Customers
+398,Kai Dubois,448,2,991.58,1,2,3,6,Cant Lose Them
+238,Diego Lopez,211,2,780.51,1,2,3,6,Cant Lose Them
+69,Sophia Ortiz,483,2,753.53,1,2,3,6,Cant Lose Them
+299,Marcus Haddad,449,2,705.69,1,2,3,6,Cant Lose Them
+39,Leah Ali,100,3,690.64,2,2,2,6,Needs Attention
+170,Amelia Dubois,128,3,686.77,2,2,2,6,Needs Attention
+14,Sofia Ali,85,3,686.56,2,2,2,6,Needs Attention
+156,Omar Park,96,2,643.86,2,2,2,6,Needs Attention
+51,Zoe Garcia,61,2,638.42,2,2,2,6,Needs Attention
+22,Maya Lopez,108,3,635.5,2,2,2,6,Needs Attention
+131,Amelia Park,86,3,626.38,2,2,2,6,Needs Attention
+165,Ava Nguyen,86,2,617.96,2,2,2,6,Needs Attention
+399,Lucas Silva,67,3,617.05,2,2,2,6,Needs Attention
+264,Aiden Park,63,3,608.78,2,2,2,6,Needs Attention
+65,Olivia Silva,58,3,585.47,2,2,2,6,Needs Attention
+109,Amelia Cohen,61,3,583.42,2,2,2,6,Needs Attention
+202,Ethan Ortiz,133,3,566.67,2,2,2,6,Needs Attention
+8,Ade Nguyen,86,3,564.27,2,2,2,6,Needs Attention
+61,Reza Nguyen,74,2,561.36,2,2,2,6,Needs Attention
+28,Liam Rivera,96,3,551.63,2,2,2,6,Needs Attention
+301,Lucas Lopez,73,3,535.93,2,2,2,6,Needs Attention
+349,Marcus Tanaka,135,2,503.98,2,2,2,6,Needs Attention
+132,Liam Osei,133,2,499.58,2,2,2,6,Needs Attention
+138,Diego Lopez,86,3,488.83,2,2,2,6,Needs Attention
+376,Marcus Ortiz,121,2,474.23,2,2,2,6,Needs Attention
+110,Ade Rivera,78,3,470.27,2,2,2,6,Needs Attention
+20,Ethan Ortiz,72,3,418.42,2,2,2,6,Needs Attention
+295,Liam Dubois,125,2,412.68,2,2,2,6,Needs Attention
+11,Priya Reyes,130,3,408.24,2,2,2,6,Needs Attention
+260,Sofia Mensah,73,3,404.34,2,2,2,6,Needs Attention
+244,Reza Cohen,75,3,386.89,2,2,2,6,Needs Attention
+79,Leah Garcia,60,3,378.06,2,2,2,6,Needs Attention
+362,Leah Haddad,8,2,273.87,4,1,1,6,New / Promising
+55,Olivia Garcia,45,3,273.03,3,2,1,6,Loyal Customers
+281,Olivia Silva,39,3,261.26,3,2,1,6,Loyal Customers
+261,Mason Cohen,15,2,254.61,4,1,1,6,New / Promising
+312,Ty Kim,3,2,252.81,4,1,1,6,New / Promising
+75,Priya Silva,10,2,244.3,4,1,1,6,New / Promising
+302,Jalen Dubois,13,1,166.68,4,1,1,6,New / Promising
+121,Lucas Nguyen,13,2,164.87,4,1,1,6,New / Promising
+36,Reza Hassan,9,1,161.8,4,1,1,6,New / Promising
+108,Jalen Park,431,3,697.28,1,2,2,5,Hibernating / Lost
+392,Liam Mensah,149,3,697.2,1,2,2,5,Hibernating / Lost
+127,Maya Osei,179,2,673.08,1,2,2,5,Hibernating / Lost
+182,Sophia Dubois,397,3,667.98,1,2,2,5,Hibernating / Lost
+175,Ty Mensah,252,3,655.42,1,2,2,5,Hibernating / Lost
+72,Amelia Lopez,144,2,591.39,1,2,2,5,Hibernating / Lost
+80,Rosa Hassan,394,3,583.48,1,2,2,5,Hibernating / Lost
+275,Emma Hassan,410,2,556.36,1,2,2,5,Hibernating / Lost
+130,Ade Dubois,417,3,527.68,1,2,2,5,Hibernating / Lost
+303,Reza Kim,169,3,505.37,1,2,2,5,Hibernating / Lost
+146,Omar Nguyen,326,2,503.84,1,2,2,5,Hibernating / Lost
+136,Aiden Mensah,158,3,469.58,1,2,2,5,Hibernating / Lost
+318,Lucas Kim,392,2,455.68,1,2,2,5,Hibernating / Lost
+64,Noah Osei,258,2,409.27,1,2,2,5,Hibernating / Lost
+214,Nina Osei,164,2,405.6,1,2,2,5,Hibernating / Lost
+287,Jalen Reyes,163,3,387.29,1,2,2,5,Hibernating / Lost
+123,Mia Wong,82,1,384.33,2,1,2,5,Hibernating / Lost
+5,Noah Park,145,2,378.23,1,2,2,5,Hibernating / Lost
+343,Zoe Reyes,373,3,372.81,1,2,2,5,Hibernating / Lost
+237,Amelia Hassan,143,3,361.22,1,2,2,5,Hibernating / Lost
+100,Ethan Park,445,2,342.49,1,2,2,5,Hibernating / Lost
+197,Maya Osei,151,3,339.27,1,2,2,5,Hibernating / Lost
+195,Jalen Mensah,490,3,335.61,1,2,2,5,Hibernating / Lost
+336,Diego Patel,360,2,334.43,1,2,2,5,Hibernating / Lost
+292,Sophia Silva,391,2,331.85,1,2,2,5,Hibernating / Lost
+332,Zoe Rivera,275,3,317.14,1,2,2,5,Hibernating / Lost
+382,Rosa Lopez,156,3,315.6,1,2,2,5,Hibernating / Lost
+85,Priya Reyes,160,3,310.01,1,2,2,5,Hibernating / Lost
+73,Sophia Wong,296,3,309.07,1,2,2,5,Hibernating / Lost
+393,Kai Kim,55,2,293.51,2,2,1,5,Needs Attention
+256,Zoe Kim,56,3,286.29,2,2,1,5,Needs Attention
+284,Aiden Rivera,28,1,285.45,3,1,1,5,New / Promising
+6,Ethan Lopez,112,3,281.55,2,2,1,5,Needs Attention
+21,Ade Ortiz,107,3,271.57,2,2,1,5,Needs Attention
+368,Mia Osei,72,3,265.04,2,2,1,5,Needs Attention
+200,Sofia Cohen,60,3,243.54,2,2,1,5,Needs Attention
+216,Sofia Reyes,22,2,229.64,3,1,1,5,New / Promising
+288,Jalen Patel,25,2,213.93,3,1,1,5,New / Promising
+124,Lucas Reyes,81,3,210.75,2,2,1,5,Needs Attention
+258,Isabella Haddad,49,1,206.78,3,1,1,5,New / Promising
+279,Mason Dubois,31,1,192.82,3,1,1,5,New / Promising
+180,Chen Kim,26,1,187.56,3,1,1,5,New / Promising
+59,Amelia Silva,20,1,167.76,3,1,1,5,New / Promising
+102,Ethan Rivera,20,1,149.7,3,1,1,5,New / Promising
+98,Ethan Ortiz,52,1,137.6,3,1,1,5,New / Promising
+384,Olivia Cohen,31,2,120.52,3,1,1,5,New / Promising
+74,Rosa Haddad,41,1,82.93,3,1,1,5,New / Promising
+91,Aiden Silva,43,1,75.4,3,1,1,5,New / Promising
+308,Rosa Dubois,33,1,70.12,3,1,1,5,New / Promising
+205,Rosa Garcia,470,1,584.52,1,1,2,4,Hibernating / Lost
+377,Diego Garcia,510,1,570.18,1,1,2,4,Hibernating / Lost
+144,Amelia Tanaka,353,1,472.02,1,1,2,4,Hibernating / Lost
+187,Diego Tanaka,313,1,452.7,1,1,2,4,Hibernating / Lost
+220,Lucas Ortiz,508,1,448.86,1,1,2,4,Hibernating / Lost
+183,Yuki Dubois,244,1,405.39,1,1,2,4,Hibernating / Lost
+352,Isabella Hassan,231,1,383.82,1,1,2,4,Hibernating / Lost
+76,Leah Mensah,220,1,359.66,1,1,2,4,Hibernating / Lost
+151,Noah Lopez,461,1,345.54,1,1,2,4,Hibernating / Lost
+219,Olivia Patel,531,1,344.13,1,1,2,4,Hibernating / Lost
+285,Sophia Nguyen,296,1,309.12,1,1,2,4,Hibernating / Lost
+155,Olivia Nguyen,158,3,302.13,1,2,1,4,Hibernating / Lost
+129,Ade Brooks,73,1,294.3,2,1,1,4,Hibernating / Lost
+27,Marcus Mensah,57,1,281.86,2,1,1,4,Hibernating / Lost
+263,Ethan Tanaka,147,3,271.34,1,2,1,4,Hibernating / Lost
+328,Emma Osei,68,2,259.61,2,1,1,4,Hibernating / Lost
+56,Liam Mensah,129,2,250.47,2,1,1,4,Hibernating / Lost
+81,Reza Rivera,80,2,242.54,2,1,1,4,Hibernating / Lost
+83,Zoe Patel,112,1,237.24,2,1,1,4,Hibernating / Lost
+148,Nina Haddad,65,2,229.82,2,1,1,4,Hibernating / Lost
+143,Mia Patel,114,2,212.0,2,1,1,4,Hibernating / Lost
+277,Noah Park,153,3,199.54,1,2,1,4,Hibernating / Lost
+161,Mason Mensah,61,1,189.51,2,1,1,4,Hibernating / Lost
+169,Maya Lopez,87,1,165.3,2,1,1,4,Hibernating / Lost
+157,Priya Rivera,101,2,138.59,2,1,1,4,Hibernating / Lost
+222,Liam Brooks,74,2,134.87,2,1,1,4,Hibernating / Lost
+317,Chen Kim,61,2,115.18,2,1,1,4,Hibernating / Lost
+42,Leah Brooks,127,2,110.9,2,1,1,4,Hibernating / Lost
+291,Ty Patel,124,1,106.7,2,1,1,4,Hibernating / Lost
+218,Amelia Reyes,64,1,96.94,2,1,1,4,Hibernating / Lost
+94,Ava Kim,63,1,90.4,2,1,1,4,Hibernating / Lost
+211,Kai Cohen,128,1,75.66,2,1,1,4,Hibernating / Lost
+270,Olivia Reyes,53,1,71.27,2,1,1,4,Hibernating / Lost
+232,Lucas Osei,55,1,70.14,2,1,1,4,Hibernating / Lost
+381,Reza Lopez,70,1,67.02,2,1,1,4,Hibernating / Lost
+396,Amelia Haddad,469,1,306.18,1,1,1,3,Hibernating / Lost
+319,Noah Dubois,323,1,298.5,1,1,1,3,Hibernating / Lost
+173,Reza Lopez,647,1,290.76,1,1,1,3,Hibernating / Lost
+87,Ava Patel,153,2,274.96,1,1,1,3,Hibernating / Lost
+126,Olivia Dubois,137,2,273.46,1,1,1,3,Hibernating / Lost
+4,Lucas Dubois,162,1,266.28,1,1,1,3,Hibernating / Lost
+32,Liam Cohen,540,2,263.56,1,1,1,3,Hibernating / Lost
+269,Ade Haddad,360,1,260.8,1,1,1,3,Hibernating / Lost
+93,Priya Hassan,209,1,249.09,1,1,1,3,Hibernating / Lost
+29,Yuki Mensah,535,1,246.36,1,1,1,3,Hibernating / Lost
+271,Leah Wong,265,2,245.05,1,1,1,3,Hibernating / Lost
+154,Ade Osei,543,1,244.62,1,1,1,3,Hibernating / Lost
+107,Isabella Ortiz,181,2,236.67,1,1,1,3,Hibernating / Lost
+201,Zoe Osei,539,2,234.93,1,1,1,3,Hibernating / Lost
+140,Leah Rivera,168,2,227.96,1,1,1,3,Hibernating / Lost
+329,Diego Ortiz,454,1,225.47,1,1,1,3,Hibernating / Lost
+174,Rosa Cohen,672,1,223.26,1,1,1,3,Hibernating / Lost
+78,Amelia Kim,316,1,222.0,1,1,1,3,Hibernating / Lost
+141,Maya Kim,353,1,208.94,1,1,1,3,Hibernating / Lost
+254,Mia Kim,710,1,205.29,1,1,1,3,Hibernating / Lost
+304,Noah Cohen,220,1,196.7,1,1,1,3,Hibernating / Lost
+300,Reza Park,527,1,187.76,1,1,1,3,Hibernating / Lost
+104,Jalen Patel,261,1,183.04,1,1,1,3,Hibernating / Lost
+259,Isabella Patel,391,2,182.0,1,1,1,3,Hibernating / Lost
+389,Noah Ortiz,322,2,179.15,1,1,1,3,Hibernating / Lost
+229,Kai Lopez,599,1,178.5,1,1,1,3,Hibernating / Lost
+383,Liam Wong,139,1,177.92,1,1,1,3,Hibernating / Lost
+230,Mason Lopez,338,1,176.17,1,1,1,3,Hibernating / Lost
+9,Yuki Kim,222,1,166.34,1,1,1,3,Hibernating / Lost
+360,Ade Ortiz,526,1,166.17,1,1,1,3,Hibernating / Lost
+274,Emma Silva,212,1,152.18,1,1,1,3,Hibernating / Lost
+266,Rosa Reyes,304,2,148.3,1,1,1,3,Hibernating / Lost
+339,Zoe Patel,523,1,145.72,1,1,1,3,Hibernating / Lost
+367,Zoe Dubois,675,1,142.56,1,1,1,3,Hibernating / Lost
+57,Omar Park,668,1,141.33,1,1,1,3,Hibernating / Lost
+19,Yuki Kim,597,1,137.92,1,1,1,3,Hibernating / Lost
+12,Priya Mensah,246,2,111.4,1,1,1,3,Hibernating / Lost
+206,Ade Osei,441,1,91.98,1,1,1,3,Hibernating / Lost
+62,Nina Reyes,599,1,91.77,1,1,1,3,Hibernating / Lost
+118,Rosa Haddad,417,1,86.79,1,1,1,3,Hibernating / Lost
+90,Sofia Mensah,712,1,78.01,1,1,1,3,Hibernating / Lost
+333,Rosa Kim,385,1,73.92,1,1,1,3,Hibernating / Lost
+158,Nina Silva,470,1,64.95,1,1,1,3,Hibernating / Lost
+160,Emma Osei,170,1,61.24,1,1,1,3,Hibernating / Lost
+313,Omar Cohen,144,1,54.59,1,1,1,3,Hibernating / Lost
+330,Olivia Dubois,597,1,42.93,1,1,1,3,Hibernating / Lost

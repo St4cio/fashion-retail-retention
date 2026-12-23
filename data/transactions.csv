@@ -1,0 +1,1948 @@
+order_id,customer_id,customer_name,region,order_date,category,channel,quantity,unit_price,line_total
+10446,85,Priya Reyes,West,2024-01-01,Knitwear,Online,1,149.53,149.53
+10474,90,Sofia Mensah,Northeast,2024-01-03,Dresses,In-Store,1,78.01,78.01
+11238,254,Mia Kim,West,2024-01-05,Dresses,Mobile App,3,68.43,205.29
+11819,373,Amelia Tanaka,West,2024-01-06,Footwear,Mobile App,3,97.66,292.98
+10699,136,Aiden Mensah,West,2024-01-08,Outerwear,Mobile App,3,81.73,245.19
+10930,195,Jalen Mensah,South,2024-01-13,Knitwear,Mobile App,1,97.78,97.78
+11334,277,Noah Park,Midwest,2024-01-13,Knitwear,Online,1,90.47,90.47
+11804,371,Yuki Haddad,Northeast,2024-01-14,Dresses,Mobile App,1,146.94,146.94
+10956,198,Maya Hassan,West,2024-01-15,Denim,In-Store,3,55.5,166.5
+11660,345,Priya Park,Midwest,2024-01-16,Activewear,Mobile App,1,47.39,47.39
+11747,361,Rosa Tanaka,South,2024-01-17,Accessories,Mobile App,3,90.42,271.26
+10079,18,Amelia Tanaka,West,2024-01-21,Knitwear,In-Store,2,40.65,81.3
+10999,207,Aiden Wong,West,2024-01-22,Footwear,Online,1,71.33,71.33
+11653,343,Zoe Reyes,South,2024-01-22,Denim,Mobile App,2,144.19,288.38
+10792,163,Olivia Nguyen,West,2024-01-23,Footwear,Mobile App,3,152.03,456.09
+10818,168,Ava Kim,West,2024-01-23,Dresses,In-Store,1,169.51,169.51
+11220,250,Yuki Ortiz,Midwest,2024-01-24,Accessories,Online,2,33.95,67.9
+11935,398,Kai Dubois,West,2024-01-25,Activewear,Online,2,96.22,192.44
+11215,250,Yuki Ortiz,Midwest,2024-01-26,Footwear,Mobile App,3,176.13,528.39
+10098,22,Maya Lopez,Midwest,2024-01-30,Activewear,Online,2,44.55,89.1
+10552,105,Maya Garcia,Midwest,2024-01-30,Denim,Online,1,146.27,146.27
+11045,213,Yuki Patel,Northeast,2024-01-30,Outerwear,In-Store,1,283.01,283.01
+10346,66,Zoe Silva,Northeast,2024-02-02,Knitwear,Online,3,124.27,372.81
+10978,201,Zoe Osei,Northeast,2024-02-02,Dresses,In-Store,2,63.43,126.86
+11063,221,Isabella Haddad,West,2024-02-02,Knitwear,In-Store,1,82.2,82.2
+11305,272,Priya Brooks,West,2024-02-02,Activewear,Online,1,44.94,44.94
+11530,315,Reza Patel,South,2024-02-02,Denim,In-Store,3,67.64,202.92
+11710,355,Ade Dubois,South,2024-02-03,Accessories,In-Store,2,42.39,84.78
+10144,31,Zoe Reyes,Northeast,2024-02-06,Outerwear,In-Store,1,231.48,231.48
+11784,367,Zoe Dubois,South,2024-02-09,Knitwear,Mobile App,1,142.56,142.56
+10833,174,Rosa Cohen,Midwest,2024-02-12,Knitwear,Mobile App,3,74.42,223.26
+11775,364,Nina Mensah,Northeast,2024-02-12,Tops,Mobile App,2,56.34,112.68
+10380,70,Maya Nguyen,Midwest,2024-02-13,Tops,Mobile App,1,83.09,83.09
+11249,259,Isabella Patel,Midwest,2024-02-14,Tops,In-Store,1,39.46,39.46
+10296,57,Omar Park,Midwest,2024-02-16,Dresses,In-Store,1,141.33,141.33
+10339,65,Olivia Silva,Northeast,2024-02-16,Knitwear,Mobile App,2,117.04,234.08
+10597,115,Isabella Wong,West,2024-02-16,Dresses,Online,1,134.55,134.55
+11798,370,Isabella Cohen,Midwest,2024-02-16,Footwear,Mobile App,2,133.77,267.54
+10876,184,Olivia Hassan,West,2024-02-17,Outerwear,Mobile App,3,263.88,791.64
+11620,336,Diego Patel,South,2024-02-18,Knitwear,In-Store,2,116.61,233.22
+10348,66,Zoe Silva,Northeast,2024-02-19,Tops,In-Store,3,23.1,69.3
+10155,33,Chen Tanaka,Northeast,2024-02-20,Activewear,Online,2,92.06,184.12
+10547,103,Ava Ortiz,West,2024-02-20,Activewear,Online,2,101.76,203.52
+10882,185,Jalen Patel,South,2024-02-21,Outerwear,In-Store,2,92.91,185.82
+10844,177,Chen Rivera,West,2024-02-22,Knitwear,In-Store,2,74.05,148.1
+11447,303,Reza Kim,South,2024-02-22,Knitwear,In-Store,2,81.7,163.4
+10198,41,Emma Dubois,Midwest,2024-02-23,Denim,Online,1,132.99,132.99
+10316,60,Diego Osei,South,2024-02-23,Outerwear,In-Store,2,159.27,318.54
+10913,191,Emma Brooks,South,2024-02-24,Accessories,In-Store,3,96.75,290.25
+10837,176,Leah Hassan,South,2024-02-25,Denim,In-Store,2,141.29,282.58
+10971,199,Emma Patel,Northeast,2024-02-25,Accessories,In-Store,2,37.01,74.02
+10990,204,Diego Hassan,West,2024-02-26,Accessories,In-Store,1,26.65,26.65
+11091,227,Jalen Haddad,Midwest,2024-02-26,Outerwear,Online,2,224.38,448.76
+11015,209,Omar Dubois,South,2024-02-27,Accessories,In-Store,2,30.53,61.06
+11709,355,Ade Dubois,South,2024-02-28,Outerwear,In-Store,3,193.03,579.09
+10338,64,Noah Osei,West,2024-02-29,Activewear,Mobile App,3,94.55,283.65
+10369,68,Ade Park,Northeast,2024-03-01,Dresses,Mobile App,1,172.6,172.6
+11711,355,Ade Dubois,South,2024-03-01,Denim,Mobile App,1,110.18,110.18
+10306,58,Nina Wong,Northeast,2024-03-04,Denim,In-Store,3,72.81,218.43
+11697,353,Leah Dubois,South,2024-03-04,Footwear,Mobile App,1,66.74,66.74
+11279,264,Aiden Park,Midwest,2024-03-07,Outerwear,Online,1,291.85,291.85
+10832,173,Reza Lopez,Northeast,2024-03-08,Denim,In-Store,2,145.38,290.76
+10995,207,Aiden Wong,West,2024-03-08,Tops,In-Store,2,26.11,52.22
+11020,210,Zoe Haddad,Midwest,2024-03-08,Knitwear,Mobile App,1,40.73,40.73
+10188,38,Rosa Wong,South,2024-03-09,Outerwear,Online,1,102.38,102.38
+10340,65,Olivia Silva,Northeast,2024-03-11,Activewear,Online,1,52.97,52.97
+11268,262,Emma Brooks,Midwest,2024-03-11,Accessories,Mobile App,1,85.13,85.13
+11783,366,Yuki Wong,West,2024-03-17,Accessories,In-Store,1,68.24,68.24
+11037,212,Chen Dubois,West,2024-03-19,Outerwear,In-Store,1,301.62,301.62
+11442,301,Lucas Lopez,Northeast,2024-03-19,Tops,Online,1,31.56,31.56
+11808,371,Yuki Haddad,Northeast,2024-03-19,Outerwear,Mobile App,3,253.31,759.93
+10680,133,Priya Rivera,South,2024-03-20,Footwear,Online,2,235.08,470.16
+10892,189,Priya Ali,Northeast,2024-03-20,Activewear,In-Store,1,77.37,77.37
+10376,69,Sophia Ortiz,South,2024-03-21,Accessories,Online,2,63.19,126.38
+10884,186,Amelia Rivera,Midwest,2024-03-21,Activewear,Mobile App,3,40.54,121.62
+10911,191,Emma Brooks,South,2024-03-21,Outerwear,Mobile App,1,193.39,193.39
+10076,18,Amelia Tanaka,West,2024-03-23,Denim,Mobile App,1,75.44,75.44
+10334,63,Isabella Rivera,South,2024-03-24,Activewear,Online,3,86.3,258.9
+10533,99,Reza Haddad,South,2024-03-24,Activewear,In-Store,1,54.67,54.67
+11384,287,Jalen Reyes,Northeast,2024-03-24,Accessories,In-Store,2,113.6,227.2
+10984,203,Liam Nguyen,West,2024-03-26,Dresses,Online,3,143.79,431.37
+10220,44,Maya Ortiz,South,2024-03-27,Denim,In-Store,1,77.25,77.25
+10483,95,Amelia Hassan,Northeast,2024-03-27,Outerwear,In-Store,3,112.04,336.12
+10842,176,Leah Hassan,South,2024-03-28,Knitwear,Mobile App,3,127.02,381.06
+11171,244,Reza Cohen,Midwest,2024-03-29,Activewear,Online,1,43.86,43.86
+11014,209,Omar Dubois,South,2024-03-30,Knitwear,Mobile App,1,93.95,93.95
+11441,301,Lucas Lopez,Northeast,2024-03-30,Footwear,Online,2,198.7,397.4
+11473,310,Omar Brooks,South,2024-03-30,Outerwear,Mobile App,1,231.09,231.09
+11367,283,Isabella Ortiz,Northeast,2024-04-01,Outerwear,In-Store,3,217.43,652.29
+10145,31,Zoe Reyes,Northeast,2024-04-02,Knitwear,Mobile App,1,123.64,123.64
+11094,228,Reza Patel,South,2024-04-02,Tops,In-Store,3,28.56,85.68
+10067,17,Zoe Wong,Midwest,2024-04-05,Tops,Online,3,41.73,125.19
+10101,23,Aiden Lopez,South,2024-04-05,Footwear,Online,1,132.79,132.79
+10442,84,Ethan Ortiz,Northeast,2024-04-05,Activewear,In-Store,3,83.13,249.39
+10853,178,Mason Haddad,Northeast,2024-04-05,Footwear,In-Store,2,126.34,252.68
+11543,320,Lucas Rivera,West,2024-04-05,Tops,Mobile App,1,76.52,76.52
+11597,327,Maya Kim,West,2024-04-05,Outerwear,Online,2,282.71,565.42
+11650,342,Isabella Garcia,South,2024-04-06,Outerwear,In-Store,2,272.93,545.86
+10796,164,Ava Lopez,Northeast,2024-04-07,Footwear,Mobile App,1,191.54,191.54
+11331,276,Ethan Mensah,West,2024-04-08,Denim,In-Store,3,68.38,205.14
+10957,198,Maya Hassan,West,2024-04-09,Activewear,Mobile App,3,43.66,130.98
+11541,318,Lucas Kim,Midwest,2024-04-09,Accessories,Mobile App,2,109.13,218.26
+10114,26,Jalen Nguyen,South,2024-04-11,Tops,Mobile App,3,34.77,104.31
+10170,37,Sofia Haddad,South,2024-04-11,Accessories,Mobile App,3,109.68,329.04
+11075,224,Amelia Mensah,West,2024-04-12,Tops,Mobile App,2,54.77,109.54
+11103,233,Yuki Reyes,South,2024-04-12,Denim,Online,3,78.71,236.13
+11379,286,Ade Rivera,Midwest,2024-04-12,Dresses,In-Store,2,162.52,325.04
+11277,263,Ethan Tanaka,Northeast,2024-04-13,Dresses,Mobile App,3,63.53,190.59
+11891,388,Sophia Nguyen,West,2024-04-13,Knitwear,Online,1,57.7,57.7
+11578,325,Noah Rivera,Northeast,2024-04-16,Outerwear,In-Store,3,83.94,251.82
+11696,353,Leah Dubois,South,2024-04-17,Denim,In-Store,3,148.17,444.51
+11152,243,Sophia Rivera,South,2024-04-18,Knitwear,In-Store,3,41.97,125.91
+10070,18,Amelia Tanaka,West,2024-04-19,Knitwear,Mobile App,1,59.35,59.35
+10054,14,Sofia Ali,Northeast,2024-04-20,Knitwear,Online,1,134.45,134.45
+10562,108,Jalen Park,South,2024-04-20,Activewear,In-Store,1,56.9,56.9
+11278,263,Ethan Tanaka,Northeast,2024-04-23,Accessories,Online,1,47.03,47.03
+10335,63,Isabella Rivera,South,2024-04-24,Dresses,Online,3,166.89,500.67
+10323,62,Nina Reyes,Midwest,2024-04-25,Accessories,Mobile App,1,91.77,91.77
+11097,229,Kai Lopez,Midwest,2024-04-25,Accessories,Mobile App,3,59.5,178.5
+10130,31,Zoe Reyes,Northeast,2024-04-26,Activewear,Online,1,81.82,81.82
+10646,125,Nina Reyes,West,2024-04-26,Knitwear,In-Store,2,99.43,198.86
+10864,179,Nina Garcia,South,2024-04-26,Accessories,Mobile App,2,56.59,113.18
+10089,19,Yuki Kim,Northeast,2024-04-27,Tops,In-Store,2,68.96,137.92
+11072,223,Mason Hassan,West,2024-04-27,Accessories,In-Store,1,17.07,17.07
+11602,330,Olivia Dubois,Northeast,2024-04-27,Tops,Online,1,42.93,42.93
+11409,294,Reza Nguyen,Northeast,2024-04-30,Accessories,Online,3,60.55,181.65
+10295,56,Liam Mensah,South,2024-05-01,Denim,In-Store,1,93.33,93.33
+10684,133,Priya Rivera,South,2024-05-01,Tops,Mobile App,2,76.78,153.56
+10725,146,Omar Nguyen,Northeast,2024-05-03,Activewear,Online,2,85.14,170.28
+10763,153,Omar Reyes,Midwest,2024-05-04,Tops,In-Store,2,73.99,147.98
+11133,239,Maya Wong,West,2024-05-04,Knitwear,Online,2,104.94,209.88
+11675,350,Zoe Nguyen,West,2024-05-04,Dresses,Online,3,72.68,218.04
+10554,106,Rosa Osei,Midwest,2024-05-06,Dresses,Mobile App,1,95.28,95.28
+11044,213,Yuki Patel,Northeast,2024-05-06,Tops,Online,3,83.08,249.24
+11240,255,Sofia Reyes,West,2024-05-06,Accessories,In-Store,2,101.88,203.76
+11398,293,Jalen Wong,Northeast,2024-05-06,Footwear,Mobile App,3,163.31,489.93
+11574,324,Sophia Osei,West,2024-05-07,Activewear,In-Store,3,109.92,329.76
+11395,292,Sophia Silva,South,2024-05-09,Tops,Mobile App,1,47.67,47.67
+10724,145,Lucas Garcia,South,2024-05-11,Dresses,In-Store,3,152.9,458.7
+11800,370,Isabella Cohen,Midwest,2024-05-12,Dresses,In-Store,3,47.85,143.55
+10639,122,Rosa Park,Northeast,2024-05-13,Denim,Online,3,143.06,429.18
+10803,166,Omar Silva,Midwest,2024-05-13,Denim,In-Store,2,111.52,223.04
+10933,196,Chen Garcia,Northeast,2024-05-13,Knitwear,Mobile App,3,124.02,372.06
+11288,267,Priya Rivera,South,2024-05-17,Outerwear,In-Store,2,186.68,373.36
+10401,71,Noah Garcia,Midwest,2024-05-19,Footwear,Mobile App,2,168.58,337.16
+10589,114,Diego Brooks,West,2024-05-20,Knitwear,Mobile App,1,96.27,96.27
+11927,395,Leah Wong,Northeast,2024-05-21,Outerwear,In-Store,3,216.94,650.82
+11301,272,Priya Brooks,West,2024-05-22,Denim,Mobile App,2,112.5,225.0
+11550,321,Emma Lopez,West,2024-05-23,Outerwear,In-Store,3,197.18,591.54
+10423,80,Rosa Hassan,West,2024-05-24,Knitwear,Mobile App,2,105.61,211.22
+11123,237,Amelia Hassan,South,2024-05-25,Footwear,Online,1,116.39,116.39
+11938,399,Lucas Silva,West,2024-05-25,Tops,Online,2,34.71,69.42
+10262,50,Emma Silva,Northeast,2024-05-26,Activewear,Online,1,40.1,40.1
+11439,299,Marcus Haddad,Midwest,2024-05-26,Knitwear,Online,3,120.9,362.7
+10737,149,Mia Lopez,South,2024-05-28,Denim,In-Store,3,138.85,416.55
+11008,208,Maya Cohen,Midwest,2024-05-28,Activewear,Mobile App,2,42.48,84.96
+10147,32,Liam Cohen,South,2024-05-29,Tops,Mobile App,3,48.84,146.52
+11658,345,Priya Park,Midwest,2024-05-30,Activewear,In-Store,3,42.02,126.06
+10810,167,Chen Brooks,Northeast,2024-05-31,Footwear,Online,1,121.79,121.79
+10673,130,Ade Dubois,Midwest,2024-06-01,Accessories,Mobile App,2,38.45,76.9
+10564,108,Jalen Park,South,2024-06-02,Tops,Mobile App,1,76.38,76.38
+10536,100,Ethan Park,Northeast,2024-06-03,Outerwear,Mobile App,1,240.35,240.35
+11354,281,Olivia Silva,South,2024-06-05,Denim,In-Store,2,91.85,183.7
+11849,382,Rosa Lopez,West,2024-06-05,Denim,Online,1,59.11,59.11
+10280,53,Reza Tanaka,South,2024-06-06,Denim,Mobile App,3,118.69,356.07
+10407,73,Sophia Wong,West,2024-06-06,Knitwear,Mobile App,2,48.14,96.28
+10650,127,Maya Osei,West,2024-06-06,Dresses,Online,2,141.78,283.56
+10777,159,Yuki Silva,Midwest,2024-06-06,Footwear,In-Store,2,133.76,267.52
+10873,182,Sophia Dubois,South,2024-06-06,Tops,Mobile App,2,84.65,169.3
+10921,193,Diego Garcia,South,2024-06-06,Activewear,Online,2,91.63,183.26
+11222,251,Omar Rivera,South,2024-06-06,Footwear,Online,2,182.15,364.3
+10769,155,Olivia Nguyen,Midwest,2024-06-07,Accessories,In-Store,1,41.12,41.12
+10793,163,Olivia Nguyen,West,2024-06-07,Outerwear,Online,1,190.49,190.49
+10465,89,Ava Lopez,Northeast,2024-06-08,Accessories,Mobile App,2,76.58,153.16
+10809,167,Chen Brooks,Northeast,2024-06-08,Outerwear,Online,1,257.5,257.5
+11179,245,Chen Reyes,Midwest,2024-06-09,Footwear,Mobile App,3,139.47,418.41
+11708,354,Marcus Osei,West,2024-06-10,Footwear,Online,1,156.2,156.2
+10766,153,Omar Reyes,Midwest,2024-06-11,Dresses,Mobile App,3,171.55,514.65
+10527,97,Nina Reyes,Northeast,2024-06-13,Outerwear,Online,3,306.04,918.12
+10704,138,Diego Lopez,South,2024-06-14,Outerwear,In-Store,1,202.0,202.0
+11576,325,Noah Rivera,Northeast,2024-06-15,Knitwear,Mobile App,2,71.35,142.7
+10090,20,Ethan Ortiz,West,2024-06-16,Footwear,In-Store,1,164.16,164.16
+10841,176,Leah Hassan,South,2024-06-16,Outerwear,In-Store,1,107.4,107.4
+11428,296,Mason Nguyen,Northeast,2024-06-16,Knitwear,In-Store,2,49.16,98.32
+10454,86,Isabella Garcia,Northeast,2024-06-17,Activewear,Mobile App,2,87.79,175.58
+11535,316,Chen Nguyen,West,2024-06-17,Dresses,Online,2,132.3,264.6
+11481,311,Liam Mensah,Northeast,2024-06-18,Activewear,In-Store,3,60.73,182.19
+11826,375,Diego Brooks,Midwest,2024-06-18,Denim,Online,2,107.56,215.12
+11479,310,Omar Brooks,South,2024-06-19,Footwear,In-Store,3,234.15,702.45
+10768,154,Ade Osei,Midwest,2024-06-20,Footwear,Online,3,81.54,244.62
+10066,17,Zoe Wong,Midwest,2024-06-22,Outerwear,Mobile App,2,203.71,407.42
+10808,166,Omar Silva,Midwest,2024-06-22,Accessories,In-Store,3,101.27,303.81
+10148,32,Liam Cohen,South,2024-06-23,Denim,In-Store,1,117.04,117.04
+10979,201,Zoe Osei,Northeast,2024-06-24,Accessories,Mobile App,1,108.07,108.07
+11423,294,Reza Nguyen,Northeast,2024-06-24,Knitwear,In-Store,3,40.01,120.03
+11588,326,Omar Silva,West,2024-06-26,Knitwear,In-Store,2,96.9,193.8
+10064,16,Ty Cohen,West,2024-06-27,Footwear,Online,2,158.63,317.26
+10122,29,Yuki Mensah,South,2024-06-28,Activewear,In-Store,3,82.12,246.36
+11924,395,Leah Wong,Northeast,2024-06-30,Knitwear,In-Store,2,40.37,80.74
+11061,219,Olivia Patel,Midwest,2024-07-02,Knitwear,Online,3,114.71,344.13
+11314,275,Emma Hassan,South,2024-07-02,Knitwear,Mobile App,2,82.31,164.62
+10929,195,Jalen Mensah,South,2024-07-03,Accessories,Online,3,16.11,48.33
+10569,110,Ade Rivera,Northeast,2024-07-06,Accessories,In-Store,3,24.38,73.14
+11440,300,Reza Park,Midwest,2024-07-06,Activewear,Mobile App,2,93.88,187.76
+10109,25,Noah Kim,Midwest,2024-07-07,Dresses,In-Store,2,172.04,344.08
+11105,233,Yuki Reyes,South,2024-07-07,Activewear,In-Store,3,40.89,122.67
+11746,360,Ade Ortiz,West,2024-07-07,Activewear,Mobile App,3,55.39,166.17
+10424,80,Rosa Hassan,West,2024-07-09,Activewear,Mobile App,3,72.99,218.97
+11636,339,Zoe Patel,West,2024-07-10,Footwear,Mobile App,1,145.72,145.72
+10836,175,Ty Mensah,West,2024-07-13,Footwear,In-Store,2,131.65,263.3
+11280,264,Aiden Park,Midwest,2024-07-15,Knitwear,Mobile App,3,81.17,243.51
+10106,24,Isabella Mensah,South,2024-07-17,Footwear,In-Store,1,124.96,124.96
+10637,122,Rosa Park,Northeast,2024-07-17,Footwear,Mobile App,2,91.94,183.88
+10419,79,Leah Garcia,Northeast,2024-07-20,Activewear,In-Store,1,50.99,50.99
+11663,346,Noah Nguyen,Midwest,2024-07-20,Knitwear,In-Store,3,141.01,423.03
+10235,46,Lucas Silva,West,2024-07-23,Denim,In-Store,2,55.74,111.48
+11829,377,Diego Garcia,South,2024-07-23,Outerwear,Online,3,190.06,570.18
+10872,182,Sophia Dubois,South,2024-07-25,Outerwear,In-Store,2,201.44,402.88
+11062,220,Lucas Ortiz,Midwest,2024-07-25,Footwear,Mobile App,3,149.62,448.86
+10824,170,Amelia Dubois,Northeast,2024-07-26,Denim,Mobile App,2,125.74,251.48
+11816,373,Amelia Tanaka,West,2024-07-31,Activewear,Online,3,50.0,150.0
+11283,265,Sophia Haddad,South,2024-08-02,Outerwear,Mobile App,2,269.84,539.68
+11835,379,Marcus Dubois,South,2024-08-02,Denim,Online,1,136.17,136.17
+10051,13,Priya Patel,South,2024-08-03,Tops,Mobile App,3,27.2,81.6
+11827,376,Marcus Ortiz,South,2024-08-03,Accessories,Online,3,90.61,271.83
+10683,133,Priya Rivera,South,2024-08-04,Denim,Mobile App,1,67.31,67.31
+10672,130,Ade Dubois,Midwest,2024-08-05,Dresses,Mobile App,3,80.18,240.54
+10291,55,Olivia Garcia,Midwest,2024-08-08,Accessories,In-Store,1,20.31,20.31
+10689,134,Maya Ali,Northeast,2024-08-09,Activewear,In-Store,3,109.42,328.26
+10931,195,Jalen Mensah,South,2024-08-12,Footwear,Online,2,94.75,189.5
+10428,82,Nina Reyes,Midwest,2024-08-13,Footwear,Mobile App,1,109.47,109.47
+11786,368,Mia Osei,West,2024-08-13,Tops,In-Store,2,52.91,105.82
+10634,120,Isabella Rivera,South,2024-08-17,Knitwear,Mobile App,1,96.2,96.2
+11756,361,Rosa Tanaka,South,2024-08-17,Knitwear,Mobile App,3,120.64,361.92
+11401,293,Jalen Wong,Northeast,2024-08-18,Dresses,Mobile App,1,160.67,160.67
+11700,353,Leah Dubois,South,2024-08-18,Tops,Mobile App,3,31.35,94.05
+10161,35,Yuki Rivera,South,2024-08-19,Knitwear,In-Store,3,80.24,240.72
+10377,69,Sophia Ortiz,South,2024-08-19,Footwear,Online,3,209.05,627.15
+11466,309,Reza Brooks,Northeast,2024-08-24,Tops,Online,2,49.83,99.66
+10709,140,Leah Rivera,West,2024-08-25,Denim,Online,3,53.97,161.91
+10037,11,Priya Reyes,Northeast,2024-08-28,Knitwear,Mobile App,1,143.58,143.58
+11287,266,Rosa Reyes,Midwest,2024-08-28,Knitwear,In-Store,1,73.66,73.66
+11088,225,Sophia Ali,Midwest,2024-08-29,Knitwear,Online,1,52.49,52.49
+10052,14,Sofia Ali,Northeast,2024-08-30,Denim,Online,1,146.96,146.96
+10137,31,Zoe Reyes,Northeast,2024-09-01,Knitwear,In-Store,1,134.16,134.16
+10776,158,Nina Silva,South,2024-09-01,Accessories,Mobile App,3,21.65,64.95
+10992,205,Rosa Garcia,Northeast,2024-09-01,Outerwear,Mobile App,3,194.84,584.52
+11642,340,Zoe Park,West,2024-09-01,Outerwear,Online,3,104.25,312.75
+11930,396,Amelia Haddad,Northeast,2024-09-02,Denim,Online,2,153.09,306.18
+11586,326,Omar Silva,West,2024-09-04,Knitwear,In-Store,1,107.79,107.79
+10315,60,Diego Osei,South,2024-09-05,Dresses,Online,3,167.2,501.6
+10645,125,Nina Reyes,West,2024-09-06,Dresses,In-Store,3,164.56,493.68
+11553,322,Ade Hassan,Northeast,2024-09-07,Dresses,In-Store,1,160.16,160.16
+11361,282,Ty Park,Midwest,2024-09-09,Tops,In-Store,2,22.42,44.84
+11858,385,Ava Lopez,West,2024-09-09,Footwear,Online,3,175.62,526.86
+10744,151,Noah Lopez,Midwest,2024-09-10,Footwear,Online,2,172.77,345.54
+10553,105,Maya Garcia,Midwest,2024-09-12,Dresses,In-Store,2,51.83,103.66
+10278,53,Reza Tanaka,South,2024-09-13,Tops,In-Store,3,86.94,260.82
+10846,177,Chen Rivera,West,2024-09-16,Dresses,In-Store,2,112.18,224.36
+11651,343,Zoe Reyes,South,2024-09-16,Accessories,In-Store,2,16.42,32.84
+10697,136,Aiden Mensah,West,2024-09-17,Activewear,Online,1,102.81,102.81
+10790,162,Kai Patel,Midwest,2024-09-17,Accessories,In-Store,2,61.99,123.98
+11601,329,Diego Ortiz,Northeast,2024-09-17,Outerwear,Mobile App,1,225.47,225.47
+10781,159,Yuki Silva,Midwest,2024-09-19,Dresses,Mobile App,2,74.8,149.6
+11492,311,Liam Mensah,Northeast,2024-09-20,Tops,In-Store,2,35.44,70.88
+11905,391,Zoe Nguyen,West,2024-09-20,Outerwear,Online,2,311.64,623.28
+11940,400,Mia Garcia,Midwest,2024-09-21,Footwear,Online,3,66.43,199.29
+11438,299,Marcus Haddad,Midwest,2024-09-22,Dresses,Online,3,114.33,342.99
+11934,398,Kai Dubois,West,2024-09-23,Outerwear,Mobile App,3,266.38,799.14
+11939,400,Mia Garcia,Midwest,2024-09-23,Accessories,In-Store,2,87.37,174.74
+11734,358,Noah Garcia,Northeast,2024-09-25,Tops,Mobile App,1,43.87,43.87
+10535,100,Ethan Park,Northeast,2024-09-26,Activewear,In-Store,2,51.07,102.14
+10775,157,Priya Rivera,Midwest,2024-09-26,Accessories,Mobile App,2,15.08,30.16
+11124,238,Diego Lopez,South,2024-09-26,Footwear,Online,3,116.34,349.02
+10293,55,Olivia Garcia,Midwest,2024-09-27,Accessories,In-Store,2,53.42,106.84
+11489,311,Liam Mensah,Northeast,2024-09-27,Denim,In-Store,2,148.82,297.64
+10282,53,Reza Tanaka,South,2024-09-28,Tops,Mobile App,3,49.16,147.48
+10719,145,Lucas Garcia,South,2024-09-28,Tops,Online,1,34.19,34.19
+10938,196,Chen Garcia,Northeast,2024-09-28,Denim,Online,2,57.63,115.26
+10784,159,Yuki Silva,Midwest,2024-09-29,Dresses,In-Store,3,54.5,163.5
+10019,3,Ade Patel,Midwest,2024-09-30,Accessories,Online,1,45.82,45.82
+10993,206,Ade Osei,South,2024-09-30,Knitwear,In-Store,2,45.99,91.98
+11084,225,Sophia Ali,Midwest,2024-10-01,Knitwear,Online,3,119.93,359.79
+11226,252,Priya Tanaka,Midwest,2024-10-02,Dresses,In-Store,2,107.75,215.5
+11368,283,Isabella Ortiz,Northeast,2024-10-02,Tops,In-Store,3,47.86,143.58
+10199,41,Emma Dubois,Midwest,2024-10-05,Activewear,Mobile App,3,63.92,191.76
+11607,331,Emma Brooks,Northeast,2024-10-05,Accessories,In-Store,3,26.29,78.87
+10312,58,Nina Wong,Northeast,2024-10-07,Footwear,Mobile App,1,163.23,163.23
+10855,178,Mason Haddad,Northeast,2024-10-08,Accessories,Online,3,58.44,175.32
+11218,250,Yuki Ortiz,Midwest,2024-10-08,Tops,Mobile App,1,78.08,78.08
+11311,273,Nina Garcia,West,2024-10-09,Tops,In-Store,1,89.38,89.38
+10437,84,Ethan Ortiz,Northeast,2024-10-10,Denim,Online,3,145.27,435.81
+10563,108,Jalen Park,South,2024-10-10,Footwear,Mobile App,3,188.0,564.0
+10056,15,Sophia Wong,Northeast,2024-10-12,Accessories,Mobile App,3,68.49,205.47
+11335,277,Noah Park,Midwest,2024-10-12,Accessories,Online,1,22.07,22.07
+11833,378,Liam Ortiz,West,2024-10-13,Denim,Online,2,112.0,224.0
+11605,331,Emma Brooks,Northeast,2024-10-14,Knitwear,Mobile App,1,104.2,104.2
+11115,235,Amelia Brooks,Northeast,2024-10-16,Tops,Online,2,32.63,65.26
+10223,45,Amelia Ali,West,2024-10-17,Footwear,Mobile App,3,213.28,639.84
+11736,358,Noah Garcia,Northeast,2024-10-21,Activewear,Mobile App,2,75.81,151.62
+10996,207,Aiden Wong,West,2024-10-22,Outerwear,Online,1,119.54,119.54
+10628,118,Rosa Haddad,Northeast,2024-10-24,Accessories,Mobile App,3,28.93,86.79
+10674,130,Ade Dubois,Midwest,2024-10-24,Denim,Online,2,105.12,210.24
+10617,116,Nina Ortiz,Northeast,2024-10-25,Accessories,Online,3,26.16,78.48
+11917,392,Liam Mensah,Midwest,2024-10-25,Accessories,Online,2,85.82,171.64
+11722,357,Lucas Tanaka,West,2024-10-26,Denim,Mobile App,3,93.76,281.28
+11609,332,Zoe Rivera,South,2024-10-27,Accessories,Online,2,18.14,36.28
+10914,192,Zoe Dubois,South,2024-10-28,Footwear,Mobile App,1,66.36,66.36
+10458,88,Sofia Hassan,Northeast,2024-10-29,Dresses,Online,1,111.81,111.81
+10565,109,Amelia Cohen,West,2024-10-29,Footwear,Mobile App,2,132.83,265.66
+10647,126,Olivia Dubois,Midwest,2024-10-30,Tops,Online,2,55.97,111.94
+11824,375,Diego Brooks,Midwest,2024-10-30,Outerwear,Mobile App,2,318.98,637.96
+10432,82,Nina Reyes,Midwest,2024-10-31,Dresses,Online,2,80.48,160.96
+11313,275,Emma Hassan,South,2024-10-31,Knitwear,Online,3,130.58,391.74
+10949,197,Maya Osei,Midwest,2024-11-02,Knitwear,In-Store,1,109.37,109.37
+11086,225,Sophia Ali,Midwest,2024-11-03,Knitwear,Online,2,75.05,150.1
+11677,350,Zoe Nguyen,West,2024-11-04,Footwear,Online,3,238.05,714.15
+10447,85,Priya Reyes,West,2024-11-05,Denim,In-Store,2,60.27,120.54
+10791,163,Olivia Nguyen,West,2024-11-05,Dresses,Online,2,177.89,355.78
+11081,224,Amelia Mensah,West,2024-11-05,Footwear,In-Store,2,179.42,358.84
+11665,347,Mason Nguyen,Northeast,2024-11-05,Footwear,Mobile App,1,161.5,161.5
+11065,221,Isabella Haddad,West,2024-11-06,Denim,In-Store,2,97.37,194.74
+11229,252,Priya Tanaka,Midwest,2024-11-07,Knitwear,Mobile App,2,49.23,98.46
+10259,49,Omar Hassan,South,2024-11-09,Activewear,Online,3,87.41,262.23
+11040,213,Yuki Patel,Northeast,2024-11-10,Denim,Online,1,64.32,64.32
+10870,181,Ava Reyes,South,2024-11-11,Accessories,In-Store,3,18.32,54.96
+10157,34,Chen Park,South,2024-11-12,Activewear,Mobile App,1,76.37,76.37
+10874,182,Sophia Dubois,South,2024-11-13,Accessories,Online,1,95.8,95.8
+10883,186,Amelia Rivera,Midwest,2024-11-15,Accessories,Mobile App,1,89.85,89.85
+11632,338,Sofia Nguyen,West,2024-11-15,Activewear,Mobile App,3,42.32,126.96
+10422,80,Rosa Hassan,West,2024-11-16,Outerwear,Online,1,153.29,153.29
+11297,271,Leah Wong,South,2024-11-16,Tops,Mobile App,2,73.91,147.82
+10039,12,Priya Mensah,Northeast,2024-11-17,Tops,Mobile App,2,47.71,95.42
+10456,87,Ava Patel,South,2024-11-18,Denim,Online,1,80.47,80.47
+10788,162,Kai Patel,Midwest,2024-11-18,Accessories,Mobile App,2,58.3,116.6
+11540,318,Lucas Kim,Midwest,2024-11-18,Knitwear,Online,3,79.14,237.42
+11250,259,Isabella Patel,Midwest,2024-11-19,Dresses,Online,2,71.27,142.54
+11396,292,Sophia Silva,South,2024-11-19,Denim,In-Store,2,142.09,284.18
+10460,88,Sofia Hassan,Northeast,2024-11-20,Denim,Mobile App,2,144.69,289.38
+11221,250,Yuki Ortiz,Midwest,2024-11-20,Knitwear,Online,2,50.01,100.02
+11236,253,Liam Reyes,Midwest,2024-11-21,Accessories,Mobile App,3,42.44,127.32
+11923,394,Ade Rivera,Midwest,2024-11-21,Knitwear,In-Store,1,134.5,134.5
+10287,54,Liam Rivera,Midwest,2024-11-22,Tops,In-Store,2,28.58,57.16
+10826,171,Reza Brooks,Northeast,2024-11-22,Knitwear,Mobile App,2,73.37,146.74
+11612,333,Rosa Kim,Midwest,2024-11-25,Tops,In-Store,3,24.64,73.92
+10936,196,Chen Garcia,Northeast,2024-11-27,Footwear,In-Store,1,200.53,200.53
+11836,380,Emma Ortiz,Midwest,2024-11-27,Outerwear,In-Store,1,112.87,112.87
+10795,164,Ava Lopez,Northeast,2024-11-28,Activewear,Mobile App,1,69.06,69.06
+11928,395,Leah Wong,Northeast,2024-11-28,Tops,In-Store,1,59.85,59.85
+10745,152,Nina Rivera,South,2024-11-29,Activewear,Mobile App,2,108.0,216.0
+10889,188,Marcus Cohen,West,2024-11-29,Outerwear,In-Store,2,207.86,415.72
+11223,251,Omar Rivera,South,2024-11-29,Denim,In-Store,1,128.46,128.46
+11383,287,Jalen Reyes,Northeast,2024-11-29,Activewear,In-Store,1,78.54,78.54
+11321,276,Ethan Mensah,West,2024-11-30,Activewear,Online,2,66.91,133.82
+10643,124,Lucas Reyes,South,2024-12-05,Accessories,Mobile App,2,37.94,75.88
+11815,373,Amelia Tanaka,West,2024-12-06,Denim,Online,3,157.34,472.02
+10224,45,Amelia Ali,West,2024-12-07,Outerwear,In-Store,3,239.27,717.81
+11400,293,Jalen Wong,Northeast,2024-12-07,Denim,Mobile App,3,73.17,219.51
+11652,343,Zoe Reyes,South,2024-12-07,Activewear,Mobile App,1,51.59,51.59
+10843,177,Chen Rivera,West,2024-12-09,Denim,Online,1,145.57,145.57
+10927,194,Amelia Cohen,West,2024-12-09,Footwear,In-Store,2,204.42,408.84
+11894,389,Noah Ortiz,South,2024-12-09,Accessories,In-Store,1,97.48,97.48
+10004,1,Maya Patel,Northeast,2024-12-10,Outerwear,In-Store,1,171.18,171.18
+11330,276,Ethan Mensah,West,2024-12-11,Tops,Online,3,66.83,200.49
+10160,35,Yuki Rivera,South,2024-12-12,Outerwear,Online,2,311.09,622.18
+10195,40,Ade Haddad,West,2024-12-13,Accessories,Online,1,34.05,34.05
+11122,237,Amelia Hassan,South,2024-12-13,Activewear,Mobile App,1,37.17,37.17
+11691,351,Amelia Patel,Northeast,2024-12-13,Activewear,Online,3,98.69,296.07
+10308,58,Nina Wong,Northeast,2024-12-16,Accessories,Mobile App,3,96.06,288.18
+11039,212,Chen Dubois,West,2024-12-16,Denim,Mobile App,3,83.52,250.56
+10727,147,Ethan Haddad,Midwest,2024-12-17,Accessories,Online,1,67.37,67.37
+10660,128,Emma Garcia,South,2024-12-18,Tops,Mobile App,2,83.39,166.78
+10286,54,Liam Rivera,Midwest,2024-12-19,Knitwear,Mobile App,1,123.67,123.67
+11916,392,Liam Mensah,Midwest,2024-12-19,Outerwear,Mobile App,1,259.52,259.52
+11295,269,Ade Haddad,South,2024-12-20,Knitwear,Mobile App,2,130.4,260.8
+11619,336,Diego Patel,South,2024-12-20,Knitwear,In-Store,1,101.21,101.21
+10342,66,Zoe Silva,Northeast,2024-12-22,Outerwear,In-Store,1,318.28,318.28
+10421,79,Leah Garcia,Northeast,2024-12-22,Accessories,Mobile App,2,79.82,159.64
+11046,213,Yuki Patel,Northeast,2024-12-22,Accessories,Mobile App,1,104.79,104.79
+11603,331,Emma Brooks,Northeast,2024-12-22,Footwear,In-Store,2,194.14,388.28
+11555,322,Ade Hassan,Northeast,2024-12-23,Activewear,In-Store,2,81.4,162.8
+10260,49,Omar Hassan,South,2024-12-25,Activewear,In-Store,1,88.15,88.15
+10215,44,Maya Ortiz,South,2024-12-26,Outerwear,Online,2,190.82,381.64
+10629,119,Maya Rivera,South,2024-12-26,Activewear,Mobile App,3,75.65,226.95
+11575,324,Sophia Osei,West,2024-12-26,Knitwear,In-Store,3,147.15,441.45
+11921,394,Ade Rivera,Midwest,2024-12-26,Tops,In-Store,2,83.03,166.06
+10710,141,Maya Kim,South,2024-12-27,Knitwear,Mobile App,2,104.47,208.94
+10716,144,Amelia Tanaka,South,2024-12-27,Dresses,Online,3,157.34,472.02
+11069,221,Isabella Haddad,West,2024-12-27,Footwear,Mobile App,2,71.06,142.12
+10868,181,Ava Reyes,South,2024-12-28,Outerwear,Online,1,147.31,147.31
+10720,145,Lucas Garcia,South,2024-12-30,Denim,Online,1,63.19,63.19
+11242,256,Zoe Kim,South,2025-01-01,Tops,Mobile App,1,77.14,77.14
+11291,268,Zoe Wong,Midwest,2025-01-02,Outerwear,Mobile App,2,282.22,564.44
+10596,115,Isabella Wong,West,2025-01-03,Accessories,Online,2,92.55,185.1
+11170,244,Reza Cohen,Midwest,2025-01-03,Activewear,In-Store,1,79.75,79.75
+11275,262,Emma Brooks,Midwest,2025-01-03,Dresses,In-Store,1,71.88,71.88
+11922,394,Ade Rivera,Midwest,2025-01-06,Outerwear,Mobile App,3,292.34,877.02
+11573,324,Sophia Osei,West,2025-01-07,Dresses,Mobile App,2,166.05,332.1
+10263,50,Emma Silva,Northeast,2025-01-10,Accessories,Online,2,114.69,229.38
+10193,39,Leah Ali,West,2025-01-11,Outerwear,In-Store,2,217.78,435.56
+11098,230,Mason Lopez,South,2025-01-11,Footwear,Mobile App,1,176.17,176.17
+11718,357,Lucas Tanaka,West,2025-01-11,Accessories,Online,1,51.03,51.03
+10441,84,Ethan Ortiz,Northeast,2025-01-12,Activewear,Online,2,56.18,112.36
+11623,337,Diego Patel,West,2025-01-12,Dresses,In-Store,3,162.18,486.54
+11886,387,Ty Ali,West,2025-01-12,Accessories,Online,2,67.65,135.3
+11929,395,Leah Wong,Northeast,2025-01-14,Dresses,Mobile App,3,126.18,378.54
+11524,315,Reza Patel,South,2025-01-15,Dresses,Mobile App,3,59.31,177.93
+11611,332,Zoe Rivera,South,2025-01-15,Denim,In-Store,2,63.45,126.9
+10830,172,Chen Tanaka,South,2025-01-17,Denim,Online,2,104.06,208.12
+11357,282,Ty Park,Midwest,2025-01-17,Knitwear,Mobile App,2,73.86,147.72
+10091,20,Ethan Ortiz,West,2025-01-19,Knitwear,Mobile App,3,61.82,185.46
+10585,113,Olivia Tanaka,Northeast,2025-01-19,Footwear,Mobile App,3,172.16,516.48
+11919,393,Kai Kim,Midwest,2025-01-19,Denim,Online,2,116.78,233.56
+10560,107,Isabella Ortiz,South,2025-01-20,Accessories,In-Store,2,41.46,82.92
+10714,143,Mia Patel,South,2025-01-21,Activewear,In-Store,1,90.6,90.6
+11391,290,Reza Mensah,West,2025-01-21,Knitwear,Mobile App,3,110.63,331.89
+11807,371,Yuki Haddad,Northeast,2025-01-21,Knitwear,In-Store,1,130.01,130.01
+10726,146,Omar Nguyen,Northeast,2025-01-23,Outerwear,In-Store,2,166.78,333.56
+10730,147,Ethan Haddad,Midwest,2025-01-25,Tops,Mobile App,1,76.0,76.0
+11542,319,Noah Dubois,West,2025-01-26,Activewear,Online,3,99.5,298.5
+11517,314,Ava Tanaka,South,2025-01-27,Knitwear,Mobile App,3,94.68,284.04
+11895,389,Noah Ortiz,South,2025-01-27,Outerwear,Mobile App,1,81.67,81.67
+10890,189,Priya Ali,Northeast,2025-01-28,Outerwear,Mobile App,2,129.98,259.96
+11099,231,Liam Nguyen,Northeast,2025-01-28,Footwear,In-Store,3,232.53,697.59
+11364,283,Isabella Ortiz,Northeast,2025-01-28,Knitwear,Online,3,104.48,313.44
+11892,388,Sophia Nguyen,West,2025-01-28,Activewear,Mobile App,1,68.89,68.89
+10017,3,Ade Patel,Midwest,2025-01-29,Knitwear,Mobile App,3,149.57,448.71
+11306,272,Priya Brooks,West,2025-01-30,Footwear,Mobile App,1,101.95,101.95
+10418,78,Amelia Kim,Midwest,2025-02-02,Dresses,In-Store,3,74.0,222.0
+10928,194,Amelia Cohen,West,2025-02-04,Activewear,Mobile App,3,89.93,269.79
+10886,187,Diego Tanaka,South,2025-02-05,Denim,In-Store,3,150.9,452.7
+11101,231,Liam Nguyen,Northeast,2025-02-06,Footwear,Online,2,76.25,152.5
+10983,203,Liam Nguyen,West,2025-02-07,Activewear,In-Store,3,95.7,287.1
+10835,175,Ty Mensah,West,2025-02-09,Dresses,Mobile App,3,97.3,291.9
+10388,70,Maya Nguyen,Midwest,2025-02-10,Accessories,In-Store,1,81.58,81.58
+11320,276,Ethan Mensah,West,2025-02-10,Dresses,Mobile App,1,78.83,78.83
+10463,88,Sofia Hassan,Northeast,2025-02-11,Footwear,In-Store,3,188.27,564.81
+10703,138,Diego Lopez,South,2025-02-11,Denim,Online,3,63.1,189.3
+11887,387,Ty Ali,West,2025-02-11,Outerwear,In-Store,3,135.22,405.66
+10196,40,Ade Haddad,West,2025-02-14,Outerwear,Online,1,257.83,257.83
+10408,73,Sophia Wong,West,2025-02-14,Knitwear,In-Store,3,44.04,132.12
+10477,92,Reza Cohen,South,2025-02-14,Outerwear,In-Store,2,287.85,575.7
+10707,139,Olivia Garcia,Midwest,2025-02-14,Footwear,Online,3,233.44,700.32
+11286,266,Rosa Reyes,Midwest,2025-02-14,Dresses,Online,1,74.64,74.64
+11875,386,Ethan Reyes,South,2025-02-14,Dresses,In-Store,1,114.15,114.15
+11078,224,Amelia Mensah,West,2025-02-15,Tops,Online,3,72.0,216.0
+11300,272,Priya Brooks,West,2025-02-17,Footwear,Mobile App,2,165.65,331.3
+11643,340,Zoe Park,West,2025-02-18,Knitwear,Mobile App,2,51.14,102.28
+11092,227,Jalen Haddad,Midwest,2025-02-20,Accessories,Online,3,84.03,252.09
+10406,73,Sophia Wong,West,2025-02-22,Activewear,Online,1,80.67,80.67
+11372,285,Sophia Nguyen,South,2025-02-22,Activewear,Online,3,103.04,309.12
+11760,361,Rosa Tanaka,South,2025-02-23,Accessories,Mobile App,1,51.96,51.96
+11670,348,Noah Brooks,South,2025-02-24,Activewear,Online,1,103.0,103.0
+10455,86,Isabella Garcia,Northeast,2025-02-25,Activewear,Online,1,36.94,36.94
+11071,222,Liam Brooks,West,2025-02-25,Accessories,Online,1,84.43,84.43
+11201,247,Lucas Dubois,Northeast,2025-02-25,Outerwear,Online,1,94.93,94.93
+11087,225,Sophia Ali,Midwest,2025-02-26,Footwear,In-Store,2,176.29,352.58
+11626,338,Sofia Nguyen,West,2025-02-27,Activewear,Mobile App,3,39.79,119.37
+11021,210,Zoe Haddad,Midwest,2025-02-28,Denim,Mobile App,3,100.83,302.49
+10587,113,Olivia Tanaka,Northeast,2025-03-02,Activewear,In-Store,2,39.89,79.78
+10537,101,Kai Mensah,Midwest,2025-03-04,Activewear,In-Store,3,100.53,301.59
+11926,395,Leah Wong,Northeast,2025-03-04,Knitwear,Online,2,60.78,121.56
+11522,315,Reza Patel,South,2025-03-07,Tops,Online,1,77.95,77.95
+11671,348,Noah Brooks,South,2025-03-07,Outerwear,In-Store,1,227.65,227.65
+10031,8,Ade Nguyen,West,2025-03-08,Denim,Online,2,100.89,201.78
+10451,86,Isabella Garcia,Northeast,2025-03-08,Denim,In-Store,2,57.79,115.58
+11267,262,Emma Brooks,Midwest,2025-03-08,Accessories,Mobile App,1,117.53,117.53
+11427,296,Mason Nguyen,Northeast,2025-03-08,Outerwear,In-Store,3,141.19,423.57
+11251,260,Sofia Mensah,Northeast,2025-03-09,Outerwear,In-Store,1,127.25,127.25
+11018,210,Zoe Haddad,Midwest,2025-03-10,Knitwear,Mobile App,1,131.91,131.91
+11821,374,Mia Wong,West,2025-03-11,Outerwear,Online,2,110.55,221.1
+10073,18,Amelia Tanaka,West,2025-03-12,Activewear,In-Store,1,89.49,89.49
+11774,364,Nina Mensah,Northeast,2025-03-12,Footwear,Online,2,129.13,258.26
+10854,178,Mason Haddad,Northeast,2025-03-13,Outerwear,Online,2,193.0,386.0
+10093,21,Ade Ortiz,West,2025-03-14,Accessories,In-Store,1,68.13,68.13
+10981,202,Ethan Ortiz,Northeast,2025-03-14,Tops,Mobile App,1,42.91,42.91
+10696,135,Diego Ortiz,West,2025-03-15,Tops,In-Store,2,75.27,150.54
+11463,307,Diego Brooks,Midwest,2025-03-15,Tops,Online,2,69.45,138.9
+11610,332,Zoe Rivera,South,2025-03-15,Denim,Online,2,76.98,153.96
+11416,294,Reza Nguyen,Northeast,2025-03-20,Footwear,In-Store,3,82.54,247.62
+11431,297,Maya Dubois,Northeast,2025-03-20,Knitwear,Online,1,146.04,146.04
+10261,49,Omar Hassan,South,2025-03-21,Footwear,Online,3,236.4,709.2
+10891,189,Priya Ali,Northeast,2025-03-21,Accessories,Online,3,87.88,263.64
+11089,226,Olivia Tanaka,Midwest,2025-03-22,Knitwear,Online,3,139.62,418.86
+11622,337,Diego Patel,West,2025-03-22,Tops,Mobile App,1,26.16,26.16
+11392,290,Reza Mensah,West,2025-03-23,Tops,In-Store,1,38.14,38.14
+11577,325,Noah Rivera,Northeast,2025-03-23,Footwear,Online,3,171.67,515.01
+11880,386,Ethan Reyes,South,2025-03-23,Outerwear,Mobile App,3,138.74,416.22
+10025,6,Ethan Lopez,Midwest,2025-03-24,Activewear,Online,1,49.83,49.83
+10773,156,Omar Park,Northeast,2025-03-24,Footwear,Online,3,185.47,556.41
+11298,271,Leah Wong,South,2025-03-25,Activewear,Online,3,32.41,97.23
+10431,82,Nina Reyes,Midwest,2025-03-27,Tops,Mobile App,2,27.17,54.34
+10604,115,Isabella Wong,West,2025-03-27,Dresses,In-Store,1,80.32,80.32
+10549,104,Jalen Patel,Northeast,2025-03-29,Accessories,Mobile App,2,91.52,183.04
+11064,221,Isabella Haddad,West,2025-03-29,Activewear,Mobile App,1,32.63,32.63
+10146,31,Zoe Reyes,Northeast,2025-03-30,Denim,Online,3,82.94,248.82
+10427,82,Nina Reyes,Midwest,2025-03-30,Activewear,Online,1,36.61,36.61
+10337,64,Noah Osei,West,2025-04-01,Dresses,In-Store,2,62.81,125.62
+11197,247,Lucas Dubois,Northeast,2025-04-04,Footwear,In-Store,3,192.63,577.89
+11769,363,Rosa Haddad,West,2025-04-04,Knitwear,In-Store,3,89.47,268.41
+10218,44,Maya Ortiz,South,2025-04-05,Tops,Mobile App,2,62.35,124.7
+11151,242,Aiden Lopez,West,2025-04-05,Footwear,Online,2,234.01,468.02
+10097,22,Maya Lopez,Midwest,2025-04-06,Tops,Mobile App,2,59.89,119.78
+11599,328,Emma Osei,South,2025-04-06,Denim,Online,1,82.86,82.86
+10834,175,Ty Mensah,West,2025-04-07,Activewear,Online,1,100.22,100.22
+10414,77,Noah Brooks,Midwest,2025-04-08,Accessories,Mobile App,1,46.53,46.53
+10626,117,Rosa Mensah,West,2025-04-08,Denim,Mobile App,1,95.4,95.4
+10633,120,Isabella Rivera,South,2025-04-08,Outerwear,Mobile App,3,288.33,864.99
+10117,26,Jalen Nguyen,South,2025-04-09,Outerwear,In-Store,3,136.02,408.06
+11765,361,Rosa Tanaka,South,2025-04-09,Dresses,In-Store,1,61.31,61.31
+10678,132,Liam Osei,Midwest,2025-04-10,Dresses,In-Store,1,177.38,177.38
+10885,186,Amelia Rivera,Midwest,2025-04-11,Footwear,In-Store,3,176.0,528.0
+10040,12,Priya Mensah,Northeast,2025-04-13,Accessories,Mobile App,1,15.98,15.98
+10095,21,Ade Ortiz,West,2025-04-15,Denim,Mobile App,2,69.38,138.76
+10875,183,Yuki Dubois,Northeast,2025-04-15,Knitwear,Online,3,135.13,405.39
+11931,397,Mia Brooks,Northeast,2025-04-15,Tops,Online,3,62.23,186.69
+10234,46,Lucas Silva,West,2025-04-17,Footwear,In-Store,2,150.52,301.04
+11617,335,Jalen Ali,Northeast,2025-04-17,Footwear,In-Store,1,211.5,211.5
+11932,397,Mia Brooks,Northeast,2025-04-17,Outerwear,Online,3,281.09,843.27
+10986,204,Diego Hassan,West,2025-04-19,Denim,In-Store,3,94.59,283.77
+10150,33,Chen Tanaka,Northeast,2025-04-21,Footwear,Online,3,158.39,475.17
+10119,28,Liam Rivera,South,2025-04-24,Footwear,In-Store,3,132.45,397.35
+11534,316,Chen Nguyen,West,2025-04-24,Activewear,In-Store,2,82.22,164.44
+11688,351,Amelia Patel,Northeast,2025-04-24,Activewear,Online,2,30.73,61.46
+10164,35,Yuki Rivera,South,2025-04-27,Dresses,Mobile App,3,164.37,493.11
+10568,110,Ade Rivera,Northeast,2025-04-27,Denim,Mobile App,3,78.45,235.35
+11847,382,Rosa Lopez,West,2025-04-27,Activewear,Mobile App,2,43.9,87.8
+11692,352,Isabella Hassan,Midwest,2025-04-28,Denim,Mobile App,3,127.94,383.82
+10381,70,Maya Nguyen,Midwest,2025-05-01,Footwear,Mobile App,1,226.35,226.35
+11049,214,Nina Osei,Northeast,2025-05-01,Accessories,In-Store,3,76.88,230.64
+10307,58,Nina Wong,Northeast,2025-05-04,Knitwear,In-Store,2,145.24,290.48
+11713,356,Mia Nguyen,West,2025-05-05,Denim,Online,2,129.57,259.14
+10532,99,Reza Haddad,South,2025-05-06,Tops,Online,1,21.8,21.8
+10033,9,Yuki Kim,Northeast,2025-05-07,Tops,Online,2,83.17,166.34
+10722,145,Lucas Garcia,South,2025-05-08,Accessories,Mobile App,3,48.12,144.36
+10412,76,Leah Mensah,South,2025-05-09,Outerwear,Online,2,179.83,359.66
+11448,304,Noah Cohen,West,2025-05-09,Footwear,Mobile App,2,98.35,196.7
+10426,81,Reza Rivera,South,2025-05-11,Denim,Mobile App,1,139.67,139.67
+10228,46,Lucas Silva,West,2025-05-12,Tops,Online,1,90.0,90.0
+11066,221,Isabella Haddad,West,2025-05-14,Outerwear,Mobile App,3,242.01,726.03
+11435,298,Mia Garcia,South,2025-05-16,Outerwear,Mobile App,3,163.74,491.22
+10723,145,Lucas Garcia,South,2025-05-17,Denim,Online,3,80.83,242.49
+10944,196,Chen Garcia,Northeast,2025-05-17,Activewear,Mobile App,2,62.31,124.62
+11312,274,Emma Silva,South,2025-05-17,Activewear,Mobile App,2,76.09,152.18
+11598,327,Maya Kim,West,2025-05-17,Dresses,Mobile App,2,54.93,109.86
+11125,238,Diego Lopez,South,2025-05-18,Denim,Mobile App,3,143.83,431.49
+11390,289,Diego Haddad,Northeast,2025-05-18,Outerwear,Online,3,159.87,479.61
+10524,97,Nina Reyes,Northeast,2025-05-19,Knitwear,Online,2,100.06,200.12
+10120,28,Liam Rivera,South,2025-05-20,Activewear,In-Store,1,77.84,77.84
+10479,93,Priya Hassan,Midwest,2025-05-20,Tops,Online,3,83.03,249.09
+10139,31,Zoe Reyes,Northeast,2025-05-22,Dresses,Mobile App,1,112.81,112.81
+11163,243,Sophia Rivera,South,2025-05-22,Footwear,In-Store,1,147.75,147.75
+10997,207,Aiden Wong,West,2025-05-23,Denim,Mobile App,1,107.28,107.28
+11787,368,Mia Osei,West,2025-05-23,Footwear,Online,1,95.74,95.74
+10290,54,Liam Rivera,Midwest,2025-05-25,Activewear,In-Store,2,100.33,200.66
+11569,323,Sophia Reyes,West,2025-05-26,Accessories,Mobile App,1,98.16,98.16
+10204,42,Leah Brooks,South,2025-05-27,Accessories,Mobile App,1,56.69,56.69
+11366,283,Isabella Ortiz,Northeast,2025-05-27,Knitwear,In-Store,3,73.88,221.64
+11532,315,Reza Patel,South,2025-05-28,Footwear,Online,3,100.92,302.76
+11662,346,Noah Nguyen,Midwest,2025-05-29,Denim,Online,1,128.45,128.45
+11047,213,Yuki Patel,Northeast,2025-06-01,Outerwear,Online,1,276.7,276.7
+11195,247,Lucas Dubois,Northeast,2025-06-01,Outerwear,In-Store,3,94.39,283.17
+10062,16,Ty Cohen,West,2025-06-03,Footwear,In-Store,3,133.51,400.53
+10217,44,Maya Ortiz,South,2025-06-03,Knitwear,Mobile App,2,103.84,207.68
+11771,363,Rosa Haddad,West,2025-06-05,Outerwear,Mobile App,1,294.94,294.94
+11425,295,Liam Dubois,Midwest,2025-06-06,Tops,Online,3,26.93,80.79
+11936,399,Lucas Silva,West,2025-06-07,Activewear,Online,2,92.99,185.98
+10627,117,Rosa Mensah,West,2025-06-08,Footwear,In-Store,3,158.61,475.83
+11634,338,Sofia Nguyen,West,2025-06-09,Tops,In-Store,2,33.16,66.32
+10255,47,Nina Ali,Northeast,2025-06-11,Knitwear,Online,3,92.07,276.21
+10550,105,Maya Garcia,Midwest,2025-06-12,Accessories,Online,1,69.1,69.1
+10099,23,Aiden Lopez,South,2025-06-13,Tops,In-Store,1,36.89,36.89
+10277,52,Sophia Brooks,West,2025-06-14,Denim,In-Store,2,68.11,136.22
+11202,248,Diego Osei,Midwest,2025-06-15,Knitwear,Mobile App,2,104.27,208.54
+10482,95,Amelia Hassan,Northeast,2025-06-16,Knitwear,In-Store,3,138.51,415.53
+11000,207,Aiden Wong,West,2025-06-16,Accessories,Mobile App,2,75.76,151.52
+11385,288,Jalen Patel,Northeast,2025-06-16,Dresses,Online,1,112.22,112.22
+10413,77,Noah Brooks,Midwest,2025-06-17,Activewear,In-Store,2,68.09,136.18
+10561,107,Isabella Ortiz,South,2025-06-17,Knitwear,Mobile App,3,51.25,153.75
+10311,58,Nina Wong,Northeast,2025-06-18,Activewear,Mobile App,2,68.38,136.76
+10330,63,Isabella Rivera,South,2025-06-18,Footwear,In-Store,3,81.13,243.39
+10435,84,Ethan Ortiz,Northeast,2025-06-18,Footwear,Mobile App,2,163.09,326.18
+10490,95,Amelia Hassan,Northeast,2025-06-18,Dresses,In-Store,1,157.85,157.85
+11244,256,Zoe Kim,South,2025-06-18,Tops,Mobile App,1,33.73,33.73
+11801,370,Isabella Cohen,Midwest,2025-06-18,Accessories,Mobile App,2,95.52,191.04
+10010,1,Maya Patel,Northeast,2025-06-19,Outerwear,Mobile App,3,232.39,697.17
+10304,58,Nina Wong,Northeast,2025-06-19,Outerwear,In-Store,1,84.54,84.54
+10591,114,Diego Brooks,West,2025-06-19,Tops,In-Store,2,69.24,138.48
+10649,127,Maya Osei,West,2025-06-19,Knitwear,Online,3,129.84,389.52
+10901,190,Emma Ortiz,Midwest,2025-06-19,Knitwear,In-Store,3,74.99,224.97
+11381,286,Ade Rivera,Midwest,2025-06-19,Tops,Mobile App,2,51.63,103.26
+11397,293,Jalen Wong,Northeast,2025-06-19,Dresses,Mobile App,3,88.22,264.66
+11645,341,Yuki Lopez,Northeast,2025-06-19,Activewear,Mobile App,3,54.43,163.29
+10167,37,Sofia Haddad,South,2025-06-20,Knitwear,Online,3,121.65,364.95
+10221,44,Maya Ortiz,South,2025-06-20,Denim,In-Store,2,91.01,182.02
+10601,115,Isabella Wong,West,2025-06-20,Dresses,Mobile App,1,59.0,59.0
+11167,243,Sophia Rivera,South,2025-06-20,Knitwear,Mobile App,1,57.75,57.75
+11446,303,Reza Kim,South,2025-06-20,Tops,Online,1,25.26,25.26
+11483,311,Liam Mensah,Northeast,2025-06-20,Dresses,Mobile App,3,106.48,319.44
+11566,323,Sophia Reyes,West,2025-06-20,Knitwear,Mobile App,2,140.39,280.78
+11915,391,Zoe Nguyen,West,2025-06-20,Denim,In-Store,3,92.91,278.73
+10124,30,Ethan Mensah,West,2025-06-21,Activewear,In-Store,2,83.01,166.02
+10309,58,Nina Wong,Northeast,2025-06-21,Footwear,Online,3,147.15,441.45
+11415,294,Reza Nguyen,Northeast,2025-06-21,Outerwear,In-Store,3,123.46,370.38
+11529,315,Reza Patel,South,2025-06-21,Dresses,Online,2,60.02,120.04
+10116,26,Jalen Nguyen,South,2025-06-22,Activewear,In-Store,2,32.61,65.22
+10207,43,Liam Ali,South,2025-06-22,Accessories,Online,1,60.85,60.85
+10274,52,Sophia Brooks,West,2025-06-22,Knitwear,Online,2,130.57,261.14
+10386,70,Maya Nguyen,Midwest,2025-06-22,Outerwear,In-Store,3,258.91,776.73
+10502,96,Emma Cohen,West,2025-06-22,Tops,Mobile App,3,89.59,268.77
+10517,97,Nina Reyes,Northeast,2025-06-22,Footwear,Online,1,91.99,91.99
+11360,282,Ty Park,Midwest,2025-06-22,Accessories,In-Store,3,21.06,63.18
+11411,294,Reza Nguyen,Northeast,2025-06-22,Denim,Mobile App,3,131.97,395.91
+11624,338,Sofia Nguyen,West,2025-06-22,Knitwear,Online,2,116.85,233.7
+10226,46,Lucas Silva,West,2025-06-23,Outerwear,Mobile App,3,240.91,722.73
+10284,53,Reza Tanaka,South,2025-06-23,Knitwear,Mobile App,2,89.89,179.78
+10603,115,Isabella Wong,West,2025-06-23,Denim,Online,2,151.24,302.48
+10970,199,Emma Patel,Northeast,2025-06-23,Activewear,Mobile App,2,44.11,88.22
+11117,235,Amelia Brooks,Northeast,2025-06-23,Activewear,Online,1,30.83,30.83
+11459,307,Diego Brooks,Midwest,2025-06-23,Tops,In-Store,1,67.48,67.48
+11497,311,Liam Mensah,Northeast,2025-06-23,Tops,In-Store,1,30.05,30.05
+11635,338,Sofia Nguyen,West,2025-06-23,Footwear,Online,3,176.71,530.13
+11882,386,Ethan Reyes,South,2025-06-23,Knitwear,In-Store,3,63.37,190.11
+10572,111,Lucas Wong,West,2025-06-24,Knitwear,Online,3,72.82,218.46
+10718,145,Lucas Garcia,South,2025-06-24,Tops,Online,2,71.6,143.2
+11294,268,Zoe Wong,Midwest,2025-06-24,Footwear,Online,1,187.02,187.02
+11531,315,Reza Patel,South,2025-06-24,Activewear,In-Store,3,86.91,260.73
+10201,41,Emma Dubois,Midwest,2025-06-25,Activewear,Online,3,83.37,250.11
+10579,112,Ade Brooks,South,2025-06-25,Dresses,Online,3,144.04,432.12
+10605,115,Isabella Wong,West,2025-06-25,Tops,Mobile App,3,81.12,243.36
+10897,190,Emma Ortiz,Midwest,2025-06-25,Footwear,In-Store,2,189.2,378.4
+11132,239,Maya Wong,West,2025-06-25,Outerwear,Mobile App,2,86.23,172.46
+11247,257,Amelia Patel,Midwest,2025-06-25,Dresses,Mobile App,3,136.49,409.47
+11509,314,Ava Tanaka,South,2025-06-25,Knitwear,Mobile App,1,138.24,138.24
+11695,353,Leah Dubois,South,2025-06-25,Activewear,Mobile App,2,90.79,181.58
+10265,50,Emma Silva,Northeast,2025-06-26,Accessories,In-Store,2,48.01,96.02
+10476,92,Reza Cohen,South,2025-06-26,Dresses,Mobile App,1,75.13,75.13
+10685,133,Priya Rivera,South,2025-06-26,Activewear,Online,2,46.86,93.72
+11055,216,Sofia Reyes,Northeast,2025-06-26,Activewear,In-Store,3,38.41,115.23
+11155,243,Sophia Rivera,South,2025-06-26,Knitwear,Online,2,49.64,99.28
+11326,276,Ethan Mensah,West,2025-06-26,Tops,Mobile App,2,68.77,137.54
+11640,340,Zoe Park,West,2025-06-26,Activewear,Mobile App,3,64.69,194.07
+10190,38,Rosa Wong,South,2025-06-27,Outerwear,Mobile App,2,164.86,329.72
+10662,128,Emma Garcia,South,2025-06-27,Dresses,Mobile App,3,107.27,321.81
+10663,128,Emma Garcia,South,2025-06-27,Outerwear,Mobile App,2,103.57,207.14
+11080,224,Amelia Mensah,West,2025-06-27,Activewear,Online,2,46.78,93.56
+11673,349,Marcus Tanaka,Northeast,2025-06-27,Dresses,Mobile App,2,154.01,308.02
+11908,391,Zoe Nguyen,West,2025-06-27,Dresses,Online,3,98.82,296.46
+10043,13,Priya Patel,South,2025-06-28,Footwear,Online,3,78.65,235.95
+10187,38,Rosa Wong,South,2025-06-28,Footwear,Mobile App,2,231.65,463.3
+10329,63,Isabella Rivera,South,2025-06-28,Outerwear,In-Store,2,153.63,307.26
+10333,63,Isabella Rivera,South,2025-06-28,Tops,Mobile App,1,67.62,67.62
+10468,89,Ava Lopez,Northeast,2025-06-28,Denim,Online,1,51.39,51.39
+10785,160,Emma Osei,West,2025-06-28,Knitwear,Mobile App,1,61.24,61.24
+11212,250,Yuki Ortiz,Midwest,2025-06-28,Activewear,In-Store,1,99.31,99.31
+10023,5,Noah Park,Northeast,2025-06-29,Denim,Mobile App,1,122.57,122.57
+10514,97,Nina Reyes,Northeast,2025-06-29,Knitwear,In-Store,3,51.11,153.33
+10534,99,Reza Haddad,South,2025-06-29,Footwear,In-Store,1,175.54,175.54
+10588,114,Diego Brooks,West,2025-06-29,Outerwear,Mobile App,3,204.87,614.61
+10606,116,Nina Ortiz,Northeast,2025-06-29,Knitwear,Mobile App,1,132.29,132.29
+11149,242,Aiden Lopez,West,2025-06-29,Activewear,In-Store,1,92.89,92.89
+11187,246,Olivia Wong,West,2025-06-29,Denim,Mobile App,3,56.36,169.08
+11445,303,Reza Kim,South,2025-06-29,Dresses,Online,3,105.57,316.71
+11793,369,Nina Osei,Midwest,2025-06-29,Knitwear,In-Store,1,59.38,59.38
+10154,33,Chen Tanaka,Northeast,2025-06-30,Knitwear,Mobile App,2,40.89,81.78
+10180,37,Sofia Haddad,South,2025-06-30,Footwear,Online,2,175.8,351.6
+10192,39,Leah Ali,West,2025-06-30,Activewear,In-Store,1,97.78,97.78
+10666,128,Emma Garcia,South,2025-06-30,Footwear,Mobile App,3,165.15,495.45
+10694,135,Diego Ortiz,West,2025-06-30,Denim,Online,3,109.32,327.96
+10708,140,Leah Rivera,West,2025-06-30,Footwear,Mobile App,1,66.05,66.05
+10787,162,Kai Patel,Midwest,2025-06-30,Denim,In-Store,3,159.83,479.49
+11073,223,Mason Hassan,West,2025-06-30,Knitwear,In-Store,3,96.62,289.86
+11299,272,Priya Brooks,West,2025-06-30,Accessories,In-Store,2,38.68,77.36
+11402,293,Jalen Wong,Northeast,2025-06-30,Denim,In-Store,1,110.27,110.27
+11453,305,Maya Mensah,West,2025-06-30,Footwear,In-Store,1,144.73,144.73
+11595,326,Omar Silva,West,2025-06-30,Dresses,Online,2,56.2,112.4
+10212,43,Liam Ali,South,2025-07-01,Outerwear,Mobile App,1,308.31,308.31
+10443,84,Ethan Ortiz,Northeast,2025-07-01,Knitwear,Online,1,146.49,146.49
+10953,198,Maya Hassan,West,2025-07-01,Activewear,Mobile App,3,99.62,298.86
+11811,372,Olivia Hassan,West,2025-07-01,Activewear,Online,2,53.3,106.6
+11888,388,Sophia Nguyen,West,2025-07-01,Denim,In-Store,2,66.58,133.16
+10088,18,Amelia Tanaka,West,2025-07-02,Dresses,Online,1,173.2,173.2
+10544,103,Ava Ortiz,West,2025-07-02,Accessories,Mobile App,2,42.73,85.46
+10558,106,Rosa Osei,Midwest,2025-07-02,Knitwear,Mobile App,3,42.21,126.63
+11107,233,Yuki Reyes,South,2025-07-02,Denim,In-Store,3,125.43,376.29
+11157,243,Sophia Rivera,South,2025-07-02,Denim,Mobile App,3,76.6,229.8
+11264,262,Emma Brooks,Midwest,2025-07-02,Accessories,Mobile App,2,76.28,152.56
+11419,294,Reza Nguyen,Northeast,2025-07-02,Outerwear,Online,1,311.76,311.76
+11799,370,Isabella Cohen,Midwest,2025-07-02,Tops,Mobile App,3,27.72,83.16
+10057,15,Sophia Wong,Northeast,2025-07-03,Accessories,In-Store,1,27.11,27.11
+10319,60,Diego Osei,South,2025-07-03,Dresses,Online,1,133.06,133.06
+10379,70,Maya Nguyen,Midwest,2025-07-03,Accessories,Online,3,117.62,352.86
+10771,155,Olivia Nguyen,Midwest,2025-07-03,Outerwear,In-Store,1,197.08,197.08
+10894,190,Emma Ortiz,Midwest,2025-07-03,Dresses,Online,1,74.38,74.38
+11144,241,Mason Silva,Northeast,2025-07-03,Denim,Mobile App,2,108.0,216.0
+11498,311,Liam Mensah,Northeast,2025-07-03,Knitwear,Online,1,119.67,119.67
+11687,351,Amelia Patel,Northeast,2025-07-03,Activewear,In-Store,1,102.65,102.65
+10084,18,Amelia Tanaka,West,2025-07-04,Knitwear,Online,1,135.35,135.35
+10252,47,Nina Ali,Northeast,2025-07-04,Denim,Mobile App,3,101.11,303.33
+10653,128,Emma Garcia,South,2025-07-04,Outerwear,Mobile App,3,220.55,661.65
+10668,128,Emma Garcia,South,2025-07-04,Knitwear,Online,2,132.41,264.82
+10780,159,Yuki Silva,Midwest,2025-07-04,Knitwear,Mobile App,3,93.89,281.67
+10940,196,Chen Garcia,Northeast,2025-07-04,Outerwear,Online,2,251.7,503.4
+11048,214,Nina Osei,Northeast,2025-07-04,Dresses,Online,3,58.32,174.96
+11327,276,Ethan Mensah,West,2025-07-04,Outerwear,In-Store,2,245.68,491.36
+11343,280,Chen Garcia,Midwest,2025-07-04,Dresses,In-Store,3,151.89,455.67
+11467,309,Reza Brooks,Northeast,2025-07-04,Dresses,In-Store,2,59.86,119.72
+11750,361,Rosa Tanaka,South,2025-07-04,Knitwear,In-Store,2,55.74,111.48
+10015,2,Rosa Haddad,West,2025-07-05,Footwear,Mobile App,3,165.23,495.69
+10149,33,Chen Tanaka,Northeast,2025-07-05,Footwear,Online,2,105.96,211.92
+10372,68,Ade Park,Northeast,2025-07-05,Activewear,Online,3,69.03,207.09
+10459,88,Sofia Hassan,Northeast,2025-07-05,Outerwear,Online,3,293.29,879.87
+10748,152,Nina Rivera,South,2025-07-05,Footwear,Online,2,146.7,293.4
+10922,193,Diego Garcia,South,2025-07-05,Denim,In-Store,1,113.55,113.55
+10942,196,Chen Garcia,Northeast,2025-07-05,Dresses,In-Store,1,134.72,134.72
+11158,243,Sophia Rivera,South,2025-07-05,Tops,In-Store,1,41.06,41.06
+11319,276,Ethan Mensah,West,2025-07-05,Activewear,In-Store,2,57.49,114.98
+11382,287,Jalen Reyes,Northeast,2025-07-05,Accessories,Online,1,81.55,81.55
+11571,323,Sophia Reyes,West,2025-07-05,Outerwear,Online,1,132.47,132.47
+11903,391,Zoe Nguyen,West,2025-07-05,Outerwear,Mobile App,2,203.03,406.06
+11904,391,Zoe Nguyen,West,2025-07-05,Footwear,Online,2,132.13,264.26
+10009,1,Maya Patel,Northeast,2025-07-06,Accessories,Online,1,53.87,53.87
+10021,4,Lucas Dubois,South,2025-07-06,Dresses,Online,3,88.76,266.28
+10024,6,Ethan Lopez,Midwest,2025-07-06,Tops,Mobile App,3,41.82,125.46
+10403,71,Noah Garcia,Midwest,2025-07-06,Activewear,In-Store,3,92.56,277.68
+10657,128,Emma Garcia,South,2025-07-06,Denim,Mobile App,2,124.5,249.0
+11031,210,Zoe Haddad,Midwest,2025-07-06,Accessories,Mobile App,1,45.43,45.43
+11067,221,Isabella Haddad,West,2025-07-06,Activewear,Online,2,74.98,149.96
+11516,314,Ava Tanaka,South,2025-07-06,Accessories,Mobile App,1,99.22,99.22
+11779,365,Sofia Ortiz,South,2025-07-06,Tops,Online,1,54.19,54.19
+10069,17,Zoe Wong,Midwest,2025-07-07,Tops,In-Store,3,68.74,206.22
+10303,58,Nina Wong,Northeast,2025-07-07,Knitwear,Online,1,130.38,130.38
+10495,95,Amelia Hassan,Northeast,2025-07-07,Outerwear,Online,3,220.67,662.01
+10950,197,Maya Osei,Midwest,2025-07-07,Activewear,Online,3,45.16,135.48
+11282,265,Sophia Haddad,South,2025-07-07,Footwear,Mobile App,1,213.27,213.27
+11413,294,Reza Nguyen,Northeast,2025-07-07,Activewear,Online,2,30.93,61.86
+11493,311,Liam Mensah,Northeast,2025-07-07,Knitwear,Mobile App,1,89.07,89.07
+11789,369,Nina Osei,Midwest,2025-07-07,Tops,Mobile App,3,44.41,133.23
+11791,369,Nina Osei,Midwest,2025-07-07,Knitwear,In-Store,3,79.28,237.84
+11806,371,Yuki Haddad,Northeast,2025-07-07,Tops,Online,1,39.07,39.07
+11863,385,Ava Lopez,West,2025-07-07,Denim,Mobile App,1,154.46,154.46
+10283,53,Reza Tanaka,South,2025-07-08,Footwear,In-Store,3,232.2,696.6
+10445,85,Priya Reyes,West,2025-07-08,Activewear,Online,1,39.94,39.94
+10448,86,Isabella Garcia,Northeast,2025-07-08,Footwear,Online,3,185.9,557.7
+11590,326,Omar Silva,West,2025-07-08,Footwear,In-Store,3,88.63,265.89
+10823,170,Amelia Dubois,Northeast,2025-07-09,Denim,Mobile App,1,121.77,121.77
+10879,185,Jalen Patel,South,2025-07-09,Outerwear,Mobile App,1,210.21,210.21
+10989,204,Diego Hassan,West,2025-07-09,Tops,In-Store,3,25.67,77.01
+11213,250,Yuki Ortiz,Midwest,2025-07-09,Knitwear,In-Store,2,65.61,131.22
+11545,320,Lucas Rivera,West,2025-07-09,Knitwear,Mobile App,1,137.97,137.97
+11579,325,Noah Rivera,Northeast,2025-07-09,Outerwear,Mobile App,3,186.58,559.74
+11678,350,Zoe Nguyen,West,2025-07-09,Tops,Online,1,24.7,24.7
+11726,358,Noah Garcia,Northeast,2025-07-09,Activewear,Online,2,36.28,72.56
+10382,70,Maya Nguyen,Midwest,2025-07-10,Dresses,In-Store,1,170.38,170.38
+10615,116,Nina Ortiz,Northeast,2025-07-10,Activewear,Mobile App,3,82.57,247.71
+10665,128,Emma Garcia,South,2025-07-10,Outerwear,In-Store,1,156.27,156.27
+10698,136,Aiden Mensah,West,2025-07-10,Knitwear,Mobile App,2,60.79,121.58
+10770,155,Olivia Nguyen,Midwest,2025-07-10,Accessories,In-Store,3,21.31,63.93
+11592,326,Omar Silva,West,2025-07-10,Outerwear,Mobile App,3,171.78,515.34
+10344,66,Zoe Silva,Northeast,2025-07-11,Knitwear,Online,3,81.72,245.16
+10528,97,Nina Reyes,Northeast,2025-07-11,Activewear,Mobile App,3,32.48,97.44
+10917,193,Diego Garcia,South,2025-07-11,Footwear,Online,2,214.41,428.82
+11076,224,Amelia Mensah,West,2025-07-11,Footwear,Online,2,234.5,469.0
+11507,314,Ava Tanaka,South,2025-07-11,Accessories,Online,1,52.85,52.85
+10049,13,Priya Patel,South,2025-07-12,Dresses,Online,2,123.64,247.28
+10165,35,Yuki Rivera,South,2025-07-12,Tops,In-Store,3,24.43,73.29
+10268,50,Emma Silva,Northeast,2025-07-12,Footwear,In-Store,3,224.97,674.91
+10297,58,Nina Wong,Northeast,2025-07-12,Accessories,Mobile App,1,56.26,56.26
+10519,97,Nina Reyes,Northeast,2025-07-12,Tops,In-Store,3,59.59,178.77
+10738,149,Mia Lopez,South,2025-07-12,Knitwear,In-Store,1,48.7,48.7
+10977,200,Sofia Cohen,South,2025-07-12,Activewear,Online,1,60.99,60.99
+11164,243,Sophia Rivera,South,2025-07-12,Activewear,Mobile App,1,87.14,87.14
+11256,262,Emma Brooks,Midwest,2025-07-12,Knitwear,Online,1,51.2,51.2
+11353,280,Chen Garcia,Midwest,2025-07-12,Knitwear,In-Store,1,130.16,130.16
+11682,350,Zoe Nguyen,West,2025-07-12,Activewear,In-Store,3,79.37,238.11
+11820,373,Amelia Tanaka,West,2025-07-12,Activewear,Online,2,106.76,213.52
+11848,382,Rosa Lopez,West,2025-07-12,Outerwear,Mobile App,1,168.69,168.69
+10285,54,Liam Rivera,Midwest,2025-07-13,Denim,In-Store,2,144.76,289.52
+10332,63,Isabella Rivera,South,2025-07-13,Accessories,In-Store,2,88.7,177.4
+10545,103,Ava Ortiz,West,2025-07-13,Activewear,In-Store,1,43.78,43.78
+10546,103,Ava Ortiz,West,2025-07-13,Knitwear,In-Store,1,83.54,83.54
+11757,361,Rosa Tanaka,South,2025-07-13,Activewear,In-Store,3,71.96,215.88
+11810,371,Yuki Haddad,Northeast,2025-07-13,Footwear,Mobile App,2,136.53,273.06
+11944,400,Mia Garcia,Midwest,2025-07-13,Footwear,Online,2,106.32,212.64
+10005,1,Maya Patel,Northeast,2025-07-14,Footwear,Mobile App,1,191.35,191.35
+10918,193,Diego Garcia,South,2025-07-14,Denim,Mobile App,3,131.29,393.87
+11082,225,Sophia Ali,Midwest,2025-07-14,Denim,Mobile App,1,119.06,119.06
+11104,233,Yuki Reyes,South,2025-07-14,Accessories,Online,2,88.0,176.0
+11137,240,Liam Ortiz,Northeast,2025-07-14,Knitwear,Online,1,83.87,83.87
+11310,273,Nina Garcia,West,2025-07-14,Footwear,Mobile App,3,96.54,289.62
+11363,283,Isabella Ortiz,Northeast,2025-07-14,Denim,Online,1,62.84,62.84
+11488,311,Liam Mensah,Northeast,2025-07-14,Accessories,Mobile App,2,23.74,47.48
+10202,41,Emma Dubois,Midwest,2025-07-15,Dresses,Online,1,72.6,72.6
+10457,87,Ava Patel,South,2025-07-15,Footwear,Mobile App,3,64.83,194.49
+10624,117,Rosa Mensah,West,2025-07-15,Accessories,In-Store,3,107.55,322.65
+10746,152,Nina Rivera,South,2025-07-15,Activewear,Mobile App,1,107.56,107.56
+11053,215,Jalen Patel,Midwest,2025-07-15,Footwear,In-Store,3,235.71,707.13
+11258,262,Emma Brooks,Midwest,2025-07-15,Dresses,In-Store,2,96.83,193.66
+11336,277,Noah Park,Midwest,2025-07-15,Activewear,Mobile App,1,87.0,87.0
+11420,294,Reza Nguyen,Northeast,2025-07-15,Denim,In-Store,1,111.02,111.02
+11559,323,Sophia Reyes,West,2025-07-15,Knitwear,In-Store,1,143.01,143.01
+11585,326,Omar Silva,West,2025-07-15,Accessories,Mobile App,2,32.89,65.78
+10038,11,Priya Reyes,Northeast,2025-07-16,Dresses,Mobile App,3,56.07,168.21
+10394,71,Noah Garcia,Midwest,2025-07-16,Accessories,In-Store,2,16.3,32.6
+10752,152,Nina Rivera,South,2025-07-16,Tops,Online,1,58.37,58.37
+11460,307,Diego Brooks,Midwest,2025-07-16,Dresses,In-Store,2,109.83,219.66
+11525,315,Reza Patel,South,2025-07-16,Denim,Online,1,66.16,66.16
+11596,327,Maya Kim,West,2025-07-16,Outerwear,In-Store,1,114.04,114.04
+10032,8,Ade Nguyen,West,2025-07-17,Outerwear,Mobile App,1,236.51,236.51
+10125,30,Ethan Mensah,West,2025-07-17,Dresses,In-Store,2,56.89,113.78
+10270,51,Zoe Garcia,South,2025-07-17,Footwear,Mobile App,2,213.25,426.5
+10405,72,Amelia Lopez,South,2025-07-17,Dresses,Mobile App,3,107.32,321.96
+10509,96,Emma Cohen,West,2025-07-17,Dresses,Mobile App,3,139.58,418.74
+10747,152,Nina Rivera,South,2025-07-17,Activewear,Mobile App,3,89.91,269.73
+10951,197,Maya Osei,Midwest,2025-07-17,Tops,Mobile App,2,47.21,94.42
+10974,199,Emma Patel,Northeast,2025-07-17,Accessories,Mobile App,2,35.87,71.74
+10982,202,Ethan Ortiz,Northeast,2025-07-17,Denim,In-Store,3,148.81,446.43
+10113,26,Jalen Nguyen,South,2025-07-18,Knitwear,Online,2,102.55,205.1
+10208,43,Liam Ali,South,2025-07-18,Knitwear,In-Store,3,48.65,145.95
+11228,252,Priya Tanaka,Midwest,2025-07-18,Outerwear,Mobile App,1,263.11,263.11
+11436,298,Mia Garcia,South,2025-07-18,Footwear,Online,3,77.83,233.49
+11474,310,Omar Brooks,South,2025-07-18,Tops,Online,1,69.33,69.33
+11685,350,Zoe Nguyen,West,2025-07-18,Activewear,In-Store,2,83.42,166.84
+11845,380,Emma Ortiz,Midwest,2025-07-18,Footwear,In-Store,2,76.94,153.88
+10487,95,Amelia Hassan,Northeast,2025-07-19,Outerwear,In-Store,1,105.36,105.36
+10506,96,Emma Cohen,West,2025-07-19,Tops,Mobile App,1,27.01,27.01
+10700,137,Sophia Cohen,Northeast,2025-07-19,Footwear,In-Store,2,213.9,427.8
+10976,200,Sofia Cohen,South,2025-07-19,Activewear,Online,1,101.24,101.24
+11339,278,Ethan Lopez,South,2025-07-19,Activewear,Mobile App,2,70.88,141.76
+11918,392,Liam Mensah,Midwest,2025-07-19,Denim,In-Store,3,88.68,266.04
+10102,23,Aiden Lopez,South,2025-07-20,Accessories,In-Store,2,73.11,146.22
+10135,31,Zoe Reyes,Northeast,2025-07-20,Activewear,In-Store,1,65.72,65.72
+10302,58,Nina Wong,Northeast,2025-07-20,Tops,In-Store,3,23.59,70.77
+10954,198,Maya Hassan,West,2025-07-20,Tops,Online,1,22.58,22.58
+10059,16,Ty Cohen,West,2025-07-21,Tops,In-Store,2,23.11,46.22
+10063,16,Ty Cohen,West,2025-07-21,Denim,In-Store,1,96.25,96.25
+10236,46,Lucas Silva,West,2025-07-21,Outerwear,Online,3,283.01,849.03
+10525,97,Nina Reyes,Northeast,2025-07-21,Tops,Online,1,51.59,51.59
+10651,128,Emma Garcia,South,2025-07-21,Tops,In-Store,2,48.53,97.06
+10735,149,Mia Lopez,South,2025-07-21,Denim,Mobile App,2,89.06,178.12
+10908,190,Emma Ortiz,Midwest,2025-07-21,Activewear,Mobile App,3,48.94,146.82
+11029,210,Zoe Haddad,Midwest,2025-07-21,Dresses,Online,2,66.98,133.96
+11165,243,Sophia Rivera,South,2025-07-21,Accessories,Mobile App,3,21.67,65.01
+11276,263,Ethan Tanaka,Northeast,2025-07-21,Tops,Online,1,33.72,33.72
+11519,314,Ava Tanaka,South,2025-07-21,Tops,In-Store,3,26.11,78.33
+11587,326,Omar Silva,West,2025-07-21,Knitwear,In-Store,1,143.33,143.33
+10028,7,Rosa Nguyen,South,2025-07-22,Activewear,In-Store,1,92.77,92.77
+10153,33,Chen Tanaka,Northeast,2025-07-22,Accessories,Mobile App,3,46.07,138.21
+10205,43,Liam Ali,South,2025-07-22,Knitwear,In-Store,3,110.42,331.26
+10247,47,Nina Ali,Northeast,2025-07-22,Knitwear,Online,1,113.08,113.08
+10272,52,Sophia Brooks,West,2025-07-22,Accessories,Mobile App,2,99.38,198.76
+10328,63,Isabella Rivera,South,2025-07-22,Dresses,Mobile App,2,133.25,266.5
+10497,96,Emma Cohen,West,2025-07-22,Knitwear,Online,3,83.45,250.35
+10557,106,Rosa Osei,Midwest,2025-07-22,Tops,Mobile App,1,65.32,65.32
+10566,109,Amelia Cohen,West,2025-07-22,Tops,Online,2,70.86,141.72
+10804,166,Omar Silva,Midwest,2025-07-22,Tops,Mobile App,3,63.12,189.36
+10867,181,Ava Reyes,South,2025-07-22,Dresses,In-Store,1,122.95,122.95
+11131,239,Maya Wong,West,2025-07-22,Denim,Online,2,151.25,302.5
+10022,5,Noah Park,Northeast,2025-07-23,Outerwear,Online,1,255.66,255.66
+10434,84,Ethan Ortiz,Northeast,2025-07-23,Accessories,Mobile App,3,44.51,133.53
+10473,89,Ava Lopez,Northeast,2025-07-23,Denim,Online,2,67.3,134.6
+10484,95,Amelia Hassan,Northeast,2025-07-23,Dresses,Online,2,134.43,268.86
+10573,112,Ade Brooks,South,2025-07-23,Activewear,Mobile App,1,55.31,55.31
+10602,115,Isabella Wong,West,2025-07-23,Activewear,In-Store,1,78.91,78.91
+11001,208,Maya Cohen,Midwest,2025-07-23,Denim,In-Store,2,68.89,137.78
+11554,322,Ade Hassan,Northeast,2025-07-23,Knitwear,In-Store,1,64.54,64.54
+11608,331,Emma Brooks,Northeast,2025-07-23,Accessories,Online,2,109.28,218.56
+10213,43,Liam Ali,South,2025-07-24,Activewear,Mobile App,3,103.93,311.79
+10281,53,Reza Tanaka,South,2025-07-24,Dresses,Mobile App,1,55.97,55.97
+10299,58,Nina Wong,Northeast,2025-07-24,Footwear,In-Store,2,206.83,413.66
+10384,70,Maya Nguyen,Midwest,2025-07-24,Tops,In-Store,3,78.43,235.29
+10404,72,Amelia Lopez,South,2025-07-24,Tops,Online,3,89.81,269.43
+10504,96,Emma Cohen,West,2025-07-24,Accessories,Online,2,43.4,86.8
+10510,96,Emma Cohen,West,2025-07-24,Tops,Online,2,57.95,115.9
+10676,131,Amelia Park,Northeast,2025-07-24,Denim,In-Store,3,130.52,391.56
+10688,134,Maya Ali,Northeast,2025-07-24,Dresses,In-Store,3,143.28,429.84
+10800,164,Ava Lopez,Northeast,2025-07-24,Denim,Online,2,105.26,210.52
+11501,313,Omar Cohen,Northeast,2025-07-24,Activewear,In-Store,1,54.59,54.59
+10072,18,Amelia Tanaka,West,2025-07-25,Accessories,Mobile App,2,79.33,158.66
+10267,50,Emma Silva,Northeast,2025-07-25,Outerwear,Mobile App,2,265.99,531.98
+10358,68,Ade Park,Northeast,2025-07-25,Tops,In-Store,2,34.62,69.24
+10516,97,Nina Reyes,Northeast,2025-07-25,Accessories,Online,1,84.88,84.88
+10753,152,Nina Rivera,South,2025-07-25,Knitwear,Mobile App,2,67.49,134.98
+10900,190,Emma Ortiz,Midwest,2025-07-25,Accessories,Online,1,105.43,105.43
+11121,237,Amelia Hassan,South,2025-07-25,Dresses,Online,3,69.22,207.66
+11830,378,Liam Ortiz,West,2025-07-25,Tops,Online,2,64.02,128.04
+11854,385,Ava Lopez,West,2025-07-25,Accessories,Mobile App,1,50.85,50.85
+10393,71,Noah Garcia,Midwest,2025-07-26,Knitwear,In-Store,1,42.89,42.89
+10541,103,Ava Ortiz,West,2025-07-26,Knitwear,In-Store,3,75.87,227.61
+10702,137,Sophia Cohen,Northeast,2025-07-26,Activewear,Mobile App,1,59.62,59.62
+10711,142,Olivia Garcia,South,2025-07-26,Accessories,In-Store,2,116.15,232.3
+10783,159,Yuki Silva,Midwest,2025-07-26,Knitwear,Online,2,127.37,254.74
+10825,171,Reza Brooks,Northeast,2025-07-26,Outerwear,Online,1,156.22,156.22
+10018,3,Ade Patel,Midwest,2025-07-27,Dresses,Mobile App,3,142.3,426.9
+10132,31,Zoe Reyes,Northeast,2025-07-27,Denim,Mobile App,2,70.97,141.94
+10136,31,Zoe Reyes,Northeast,2025-07-27,Knitwear,Online,2,142.61,285.22
+10185,38,Rosa Wong,South,2025-07-27,Tops,Online,2,51.61,103.22
+10276,52,Sophia Brooks,West,2025-07-27,Denim,Online,1,97.59,97.59
+10478,92,Reza Cohen,South,2025-07-27,Activewear,In-Store,1,59.51,59.51
+11147,241,Mason Silva,Northeast,2025-07-27,Outerwear,Mobile App,1,203.22,203.22
+11477,310,Omar Brooks,South,2025-07-27,Accessories,Mobile App,2,62.09,124.18
+11667,347,Mason Nguyen,Northeast,2025-07-27,Tops,In-Store,2,41.35,82.7
+11778,365,Sofia Ortiz,South,2025-07-27,Denim,Online,1,115.82,115.82
+10103,23,Aiden Lopez,South,2025-07-28,Accessories,In-Store,2,88.8,177.6
+10592,114,Diego Brooks,West,2025-07-28,Activewear,In-Store,1,85.06,85.06
+11717,357,Lucas Tanaka,West,2025-07-28,Denim,Mobile App,1,98.17,98.17
+11832,378,Liam Ortiz,West,2025-07-28,Tops,Online,1,61.48,61.48
+10042,13,Priya Patel,South,2025-07-29,Footwear,Mobile App,3,237.09,711.27
+10355,67,Mason Mensah,South,2025-07-29,Knitwear,Online,2,101.3,202.6
+10368,68,Ade Park,Northeast,2025-07-29,Activewear,Mobile App,1,103.35,103.35
+10430,82,Nina Reyes,Midwest,2025-07-29,Accessories,Online,3,101.37,304.11
+10461,88,Sofia Hassan,Northeast,2025-07-29,Denim,Online,2,154.99,309.98
+10642,124,Lucas Reyes,South,2025-07-29,Knitwear,Online,1,78.43,78.43
+10812,167,Chen Brooks,Northeast,2025-07-29,Footwear,Mobile App,3,146.94,440.82
+10909,190,Emma Ortiz,Midwest,2025-07-29,Accessories,Mobile App,1,117.71,117.71
+11191,246,Olivia Wong,West,2025-07-29,Activewear,Mobile App,3,57.62,172.86
+11293,268,Zoe Wong,Midwest,2025-07-29,Tops,In-Store,2,33.77,67.54
+11475,310,Omar Brooks,South,2025-07-29,Accessories,Online,2,91.16,182.32
+11572,323,Sophia Reyes,West,2025-07-29,Denim,In-Store,3,91.53,274.59
+11850,383,Liam Wong,South,2025-07-29,Footwear,Mobile App,1,177.92,177.92
+10087,18,Amelia Tanaka,West,2025-07-30,Dresses,Online,2,75.27,150.54
+10159,34,Chen Park,South,2025-07-30,Accessories,In-Store,3,67.69,203.07
+10385,70,Maya Nguyen,Midwest,2025-07-30,Accessories,Online,2,94.34,188.68
+11194,247,Lucas Dubois,Northeast,2025-07-30,Footwear,In-Store,1,209.8,209.8
+11333,276,Ethan Mensah,West,2025-07-30,Knitwear,Online,2,53.29,106.58
+10060,16,Ty Cohen,West,2025-07-31,Tops,Mobile App,2,50.19,100.38
+10162,35,Yuki Rivera,South,2025-07-31,Outerwear,Mobile App,2,168.46,336.92
+10648,126,Olivia Dubois,Midwest,2025-07-31,Dresses,Mobile App,3,53.84,161.52
+10659,128,Emma Garcia,South,2025-07-31,Outerwear,Mobile App,2,130.41,260.82
+10915,192,Zoe Dubois,South,2025-07-31,Footwear,Mobile App,1,173.27,173.27
+11417,294,Reza Nguyen,Northeast,2025-07-31,Denim,Online,2,139.42,278.84
+11418,294,Reza Nguyen,Northeast,2025-07-31,Activewear,Mobile App,1,71.51,71.51
+11518,314,Ava Tanaka,South,2025-07-31,Tops,Mobile App,2,25.85,51.7
+11539,317,Chen Kim,Northeast,2025-07-31,Activewear,Online,1,33.84,33.84
+11594,326,Omar Silva,West,2025-07-31,Tops,In-Store,3,74.6,223.8
+11864,385,Ava Lopez,West,2025-07-31,Tops,Mobile App,3,50.37,151.11
+10107,24,Isabella Mensah,South,2025-08-01,Denim,Online,2,55.01,110.02
+10173,37,Sofia Haddad,South,2025-08-01,Tops,Mobile App,1,78.09,78.09
+10507,96,Emma Cohen,West,2025-08-01,Dresses,In-Store,1,122.72,122.72
+10926,194,Amelia Cohen,West,2025-08-01,Accessories,Mobile App,2,79.1,158.2
+10948,196,Chen Garcia,Northeast,2025-08-01,Accessories,In-Store,1,103.32,103.32
+10994,207,Aiden Wong,West,2025-08-01,Footwear,Mobile App,2,171.77,343.54
+11219,250,Yuki Ortiz,Midwest,2025-08-01,Accessories,In-Store,2,76.83,153.66
+11234,253,Liam Reyes,Midwest,2025-08-01,Outerwear,Mobile App,2,101.53,203.06
+11618,335,Jalen Ali,Northeast,2025-08-01,Dresses,Online,2,132.04,264.08
+11184,245,Chen Reyes,Midwest,2025-08-02,Knitwear,In-Store,1,55.18,55.18
+11205,248,Diego Osei,Midwest,2025-08-02,Outerwear,In-Store,3,131.03,393.09
+11672,349,Marcus Tanaka,Northeast,2025-08-02,Footwear,In-Store,1,195.96,195.96
+11767,362,Leah Haddad,West,2025-08-02,Knitwear,In-Store,2,78.98,157.96
+10013,2,Rosa Haddad,West,2025-08-03,Accessories,In-Store,1,83.82,83.82
+11113,234,Marcus Hassan,South,2025-08-03,Knitwear,In-Store,2,131.0,262.0
+10582,112,Ade Brooks,South,2025-08-04,Accessories,Online,2,108.24,216.48
+10679,132,Liam Osei,Midwest,2025-08-04,Footwear,Mobile App,3,107.4,322.2
+10732,148,Nina Haddad,South,2025-08-04,Dresses,Online,2,58.36,116.72
+10778,159,Yuki Silva,Midwest,2025-08-04,Outerwear,Online,1,280.45,280.45
+10980,202,Ethan Ortiz,Northeast,2025-08-04,Activewear,In-Store,1,77.33,77.33
+11376,286,Ade Rivera,Midwest,2025-08-04,Footwear,In-Store,2,145.18,290.36
+11570,323,Sophia Reyes,West,2025-08-04,Dresses,Online,2,172.35,344.7
+11727,358,Noah Garcia,Northeast,2025-08-04,Tops,Online,2,71.93,143.86
+11839,380,Emma Ortiz,Midwest,2025-08-04,Accessories,Mobile App,3,23.21,69.63
+10755,152,Nina Rivera,South,2025-08-05,Footwear,Mobile App,2,176.72,353.44
+10325,63,Isabella Rivera,South,2025-08-06,Accessories,Online,1,57.09,57.09
+11050,215,Jalen Patel,Midwest,2025-08-06,Tops,In-Store,2,27.9,55.8
+11452,305,Maya Mensah,West,2025-08-06,Denim,In-Store,2,63.62,127.24
+11551,322,Ade Hassan,Northeast,2025-08-06,Accessories,In-Store,2,23.77,47.54
+10036,11,Priya Reyes,Northeast,2025-08-07,Outerwear,Online,1,96.45,96.45
+10210,43,Liam Ali,South,2025-08-07,Tops,Mobile App,2,44.58,89.16
+10691,134,Maya Ali,Northeast,2025-08-07,Footwear,In-Store,1,190.35,190.35
+11284,265,Sophia Haddad,South,2025-08-07,Knitwear,In-Store,3,122.62,367.86
+11684,350,Zoe Nguyen,West,2025-08-07,Tops,In-Store,2,53.63,107.26
+11754,361,Rosa Tanaka,South,2025-08-07,Accessories,Mobile App,1,54.78,54.78
+11946,400,Mia Garcia,Midwest,2025-08-07,Knitwear,Online,2,108.03,216.06
+10134,31,Zoe Reyes,Northeast,2025-08-08,Footwear,In-Store,1,110.91,110.91
+10294,56,Liam Mensah,South,2025-08-08,Activewear,Mobile App,3,52.38,157.14
+10551,105,Maya Garcia,Midwest,2025-08-08,Knitwear,Mobile App,1,125.86,125.86
+10713,142,Olivia Garcia,South,2025-08-08,Outerwear,In-Store,3,97.37,292.11
+11196,247,Lucas Dubois,Northeast,2025-08-08,Accessories,Mobile App,1,20.01,20.01
+11680,350,Zoe Nguyen,West,2025-08-08,Activewear,Online,2,34.45,68.9
+11714,356,Mia Nguyen,West,2025-08-08,Tops,In-Store,3,44.52,133.56
+11764,361,Rosa Tanaka,South,2025-08-08,Denim,Online,3,104.36,313.08
+11874,386,Ethan Reyes,South,2025-08-08,Outerwear,In-Store,2,182.21,364.42
+10518,97,Nina Reyes,Northeast,2025-08-09,Knitwear,Mobile App,3,43.56,130.68
+10822,170,Amelia Dubois,Northeast,2025-08-09,Denim,Mobile App,2,156.76,313.52
+10838,176,Leah Hassan,South,2025-08-09,Outerwear,Mobile App,1,266.9,266.9
+11036,211,Kai Cohen,West,2025-08-09,Tops,Mobile App,1,75.66,75.66
+11199,247,Lucas Dubois,Northeast,2025-08-09,Denim,Mobile App,3,91.54,274.62
+11689,351,Amelia Patel,Northeast,2025-08-09,Tops,Mobile App,2,83.18,166.36
+11725,358,Noah Garcia,Northeast,2025-08-09,Outerwear,In-Store,1,163.19,163.19
+10203,42,Leah Brooks,South,2025-08-10,Knitwear,Mobile App,1,54.21,54.21
+10611,116,Nina Ortiz,Northeast,2025-08-10,Activewear,In-Store,2,39.5,79.0
+10622,116,Nina Ortiz,Northeast,2025-08-10,Dresses,Mobile App,3,144.39,433.17
+11302,272,Priya Brooks,West,2025-08-10,Knitwear,In-Store,2,62.46,124.92
+11703,354,Marcus Osei,West,2025-08-10,Tops,In-Store,1,59.93,59.93
+11706,354,Marcus Osei,West,2025-08-10,Tops,In-Store,1,62.1,62.1
+11005,208,Maya Cohen,Midwest,2025-08-11,Denim,Online,2,78.64,157.28
+11127,239,Maya Wong,West,2025-08-11,Dresses,Mobile App,2,93.13,186.26
+11399,293,Jalen Wong,Northeast,2025-08-11,Footwear,Online,3,233.97,701.91
+11515,314,Ava Tanaka,South,2025-08-11,Knitwear,In-Store,2,116.28,232.56
+11614,335,Jalen Ali,Northeast,2025-08-11,Activewear,In-Store,1,109.22,109.22
+11676,350,Zoe Nguyen,West,2025-08-11,Denim,Mobile App,1,148.46,148.46
+11745,359,Mason Haddad,Midwest,2025-08-11,Denim,Online,1,119.34,119.34
+10367,68,Ade Park,Northeast,2025-08-12,Activewear,In-Store,2,43.46,86.92
+10583,112,Ade Brooks,South,2025-08-12,Accessories,In-Store,1,32.31,32.31
+10729,147,Ethan Haddad,Midwest,2025-08-12,Tops,Online,1,70.46,70.46
+10751,152,Nina Rivera,South,2025-08-12,Activewear,In-Store,2,30.73,61.46
+10801,165,Ava Nguyen,Midwest,2025-08-12,Outerwear,In-Store,1,183.66,183.66
+10806,166,Omar Silva,Midwest,2025-08-12,Outerwear,In-Store,1,241.22,241.22
+11026,210,Zoe Haddad,Midwest,2025-08-12,Tops,In-Store,1,28.35,28.35
+11141,241,Mason Silva,Northeast,2025-08-12,Activewear,Mobile App,2,68.12,136.24
+11414,294,Reza Nguyen,Northeast,2025-08-12,Tops,Mobile App,1,61.08,61.08
+11424,295,Liam Dubois,Midwest,2025-08-12,Accessories,In-Store,3,110.63,331.89
+11795,369,Nina Osei,Midwest,2025-08-12,Knitwear,In-Store,3,65.83,197.49
+11841,380,Emma Ortiz,Midwest,2025-08-12,Footwear,In-Store,3,81.64,244.92
+11862,385,Ava Lopez,West,2025-08-12,Accessories,Mobile App,3,53.18,159.54
+10677,131,Amelia Park,Northeast,2025-08-13,Tops,Online,1,38.5,38.5
+11083,225,Sophia Ali,Midwest,2025-08-13,Activewear,Mobile App,1,82.86,82.86
+11394,291,Ty Patel,South,2025-08-13,Dresses,Mobile App,2,53.35,106.7
+10767,153,Omar Reyes,Midwest,2025-08-14,Footwear,Online,1,124.88,124.88
+10877,184,Olivia Hassan,West,2025-08-14,Footwear,In-Store,3,220.58,661.74
+10946,196,Chen Garcia,Northeast,2025-08-14,Outerwear,In-Store,3,208.47,625.41
+11272,262,Emma Brooks,Midwest,2025-08-14,Accessories,In-Store,3,54.47,163.41
+11681,350,Zoe Nguyen,West,2025-08-14,Denim,Mobile App,1,142.59,142.59
+11873,386,Ethan Reyes,South,2025-08-14,Knitwear,Online,2,44.41,88.82
+11889,388,Sophia Nguyen,West,2025-08-14,Dresses,In-Store,2,174.4,348.8
+10181,37,Sofia Haddad,South,2025-08-15,Knitwear,In-Store,2,115.47,230.94
+10360,68,Ade Park,Northeast,2025-08-15,Tops,Online,3,62.31,186.93
+10600,115,Isabella Wong,West,2025-08-15,Knitwear,Online,3,137.47,412.41
+10829,172,Chen Tanaka,South,2025-08-15,Denim,In-Store,3,143.08,429.24
+11079,224,Amelia Mensah,West,2025-08-15,Outerwear,Online,3,160.84,482.52
+11308,273,Nina Garcia,West,2025-08-15,Outerwear,Online,2,309.22,618.44
+11513,314,Ava Tanaka,South,2025-08-15,Outerwear,Mobile App,1,218.68,218.68
+11627,338,Sofia Nguyen,West,2025-08-15,Activewear,Mobile App,2,55.75,111.5
+11666,347,Mason Nguyen,Northeast,2025-08-15,Denim,In-Store,3,134.44,403.32
+11770,363,Rosa Haddad,West,2025-08-15,Denim,Mobile App,3,70.18,210.54
+10035,10,Amelia Kim,Midwest,2025-08-16,Dresses,Online,3,87.34,262.02
+10138,31,Zoe Reyes,Northeast,2025-08-16,Knitwear,Mobile App,2,148.73,297.46
+10318,60,Diego Osei,South,2025-08-16,Activewear,In-Store,3,45.96,137.88
+10555,106,Rosa Osei,Midwest,2025-08-16,Accessories,In-Store,2,32.17,64.34
+10924,193,Diego Garcia,South,2025-08-16,Tops,In-Store,2,67.85,135.7
+11166,243,Sophia Rivera,South,2025-08-16,Outerwear,Mobile App,2,229.45,458.9
+11182,245,Chen Reyes,Midwest,2025-08-16,Accessories,Online,2,68.03,136.06
+11403,293,Jalen Wong,Northeast,2025-08-16,Accessories,Mobile App,2,56.06,112.12
+11560,323,Sophia Reyes,West,2025-08-16,Tops,Online,1,34.8,34.8
+11817,373,Amelia Tanaka,West,2025-08-16,Tops,In-Store,1,73.72,73.72
+11828,376,Marcus Ortiz,South,2025-08-16,Dresses,Online,2,101.2,202.4
+10363,68,Ade Park,Northeast,2025-08-17,Accessories,In-Store,1,53.92,53.92
+10608,116,Nina Ortiz,Northeast,2025-08-17,Activewear,In-Store,1,35.99,35.99
+10811,167,Chen Brooks,Northeast,2025-08-17,Dresses,Mobile App,2,73.22,146.44
+11558,323,Sophia Reyes,West,2025-08-17,Denim,Mobile App,3,73.48,220.44
+11693,353,Leah Dubois,South,2025-08-17,Accessories,In-Store,3,79.83,239.49
+11837,380,Emma Ortiz,Midwest,2025-08-17,Accessories,Online,2,67.54,135.08
+10814,168,Ava Kim,West,2025-08-18,Dresses,In-Store,1,97.47,97.47
+11269,262,Emma Brooks,Midwest,2025-08-18,Accessories,In-Store,3,74.44,223.32
+10489,95,Amelia Hassan,Northeast,2025-08-19,Footwear,Mobile App,1,76.28,76.28
+10543,103,Ava Ortiz,West,2025-08-19,Outerwear,Online,1,215.04,215.04
+10898,190,Emma Ortiz,Midwest,2025-08-19,Dresses,In-Store,3,178.17,534.51
+10969,199,Emma Patel,Northeast,2025-08-19,Tops,Online,2,23.71,47.42
+11030,210,Zoe Haddad,Midwest,2025-08-19,Denim,In-Store,2,67.96,135.92
+11285,265,Sophia Haddad,South,2025-08-19,Denim,Mobile App,2,128.37,256.74
+11581,326,Omar Silva,West,2025-08-19,Knitwear,Mobile App,3,117.42,352.26
+11883,386,Ethan Reyes,South,2025-08-19,Tops,In-Store,1,47.13,47.13
+11896,390,Priya Lopez,Midwest,2025-08-19,Footwear,In-Store,1,81.88,81.88
+10429,82,Nina Reyes,Midwest,2025-08-20,Activewear,Mobile App,3,70.86,212.58
+10571,111,Lucas Wong,West,2025-08-20,Outerwear,Mobile App,2,293.46,586.92
+11128,239,Maya Wong,West,2025-08-20,Activewear,Online,1,97.67,97.67
+11549,321,Emma Lopez,West,2025-08-20,Footwear,In-Store,2,236.13,472.26
+11648,342,Isabella Garcia,South,2025-08-20,Dresses,In-Store,2,162.88,325.76
+11686,351,Amelia Patel,Northeast,2025-08-20,Outerwear,Mobile App,3,173.46,520.38
+11878,386,Ethan Reyes,South,2025-08-20,Knitwear,Mobile App,1,90.66,90.66
+10163,35,Yuki Rivera,South,2025-08-21,Knitwear,Online,3,143.43,430.29
+10186,38,Rosa Wong,South,2025-08-21,Knitwear,In-Store,2,120.26,240.52
+10757,152,Nina Rivera,South,2025-08-21,Activewear,In-Store,2,86.04,172.08
+10906,190,Emma Ortiz,Midwest,2025-08-21,Knitwear,Mobile App,3,59.78,179.34
+10972,199,Emma Patel,Northeast,2025-08-21,Dresses,Mobile App,1,144.96,144.96
+11095,228,Reza Patel,South,2025-08-21,Knitwear,In-Store,3,121.84,365.52
+11135,239,Maya Wong,West,2025-08-21,Footwear,In-Store,3,178.44,535.32
+11260,262,Emma Brooks,Midwest,2025-08-21,Accessories,Online,3,35.21,105.63
+11548,320,Lucas Rivera,West,2025-08-21,Accessories,Online,1,113.08,113.08
+11593,326,Omar Silva,West,2025-08-21,Accessories,Online,1,40.17,40.17
+10486,95,Amelia Hassan,Northeast,2025-08-22,Footwear,Online,1,73.44,73.44
+10621,116,Nina Ortiz,Northeast,2025-08-22,Activewear,Mobile App,3,77.15,231.45
+10623,116,Nina Ortiz,Northeast,2025-08-22,Activewear,Online,3,92.49,277.47
+10907,190,Emma Ortiz,Midwest,2025-08-22,Knitwear,In-Store,2,64.83,129.66
+11615,335,Jalen Ali,Northeast,2025-08-22,Denim,In-Store,3,85.96,257.88
+10499,96,Emma Cohen,West,2025-08-23,Denim,Mobile App,1,117.55,117.55
+10715,143,Mia Patel,South,2025-08-23,Dresses,Online,2,60.7,121.4
+10736,149,Mia Lopez,South,2025-08-23,Outerwear,In-Store,2,227.28,454.56
+11851,384,Olivia Cohen,Northeast,2025-08-23,Accessories,Mobile App,3,16.49,49.47
+10232,46,Lucas Silva,West,2025-08-24,Footwear,Online,3,201.08,603.24
+10740,149,Mia Lopez,South,2025-08-24,Accessories,In-Store,3,76.63,229.89
+10749,152,Nina Rivera,South,2025-08-24,Footwear,Online,2,134.2,268.4
+11160,243,Sophia Rivera,South,2025-08-24,Activewear,In-Store,2,31.57,63.14
+11914,391,Zoe Nguyen,West,2025-08-24,Denim,In-Store,2,143.98,287.96
+10026,6,Ethan Lopez,Midwest,2025-08-25,Tops,Online,3,35.42,106.26
+10433,83,Zoe Patel,Northeast,2025-08-25,Accessories,In-Store,3,79.08,237.24
+10598,115,Isabella Wong,West,2025-08-25,Footwear,In-Store,3,76.73,230.19
+11203,248,Diego Osei,Midwest,2025-08-25,Activewear,Online,3,107.86,323.58
+11454,306,Lucas Park,South,2025-08-25,Activewear,Mobile App,1,41.19,41.19
+11638,340,Zoe Park,West,2025-08-25,Footwear,Mobile App,2,77.61,155.22
+11943,400,Mia Garcia,Midwest,2025-08-25,Footwear,Mobile App,1,193.87,193.87
+10387,70,Maya Nguyen,Midwest,2025-08-26,Tops,Mobile App,1,43.84,43.84
+10397,71,Noah Garcia,Midwest,2025-08-26,Footwear,Online,2,113.96,227.92
+10584,113,Olivia Tanaka,Northeast,2025-08-26,Denim,Mobile App,1,90.33,90.33
+10902,190,Emma Ortiz,Midwest,2025-08-26,Tops,Online,3,32.14,96.42
+11359,282,Ty Park,Midwest,2025-08-26,Footwear,Mobile App,3,122.74,368.22
+11472,310,Omar Brooks,South,2025-08-26,Accessories,Online,1,83.28,83.28
+11478,310,Omar Brooks,South,2025-08-26,Outerwear,Mobile App,2,180.56,361.12
+10184,38,Rosa Wong,South,2025-08-27,Outerwear,Mobile App,3,107.46,322.38
+10652,128,Emma Garcia,South,2025-08-27,Accessories,Online,1,55.9,55.9
+11781,366,Yuki Wong,West,2025-08-27,Activewear,Online,2,36.95,73.9
+10351,67,Mason Mensah,South,2025-08-28,Denim,Mobile App,3,124.66,373.98
+10498,96,Emma Cohen,West,2025-08-28,Denim,Online,2,73.62,147.24
+11461,307,Diego Brooks,Midwest,2025-08-28,Tops,Mobile App,3,30.67,92.01
+11735,358,Noah Garcia,Northeast,2025-08-28,Dresses,Mobile App,1,119.69,119.69
+11753,361,Rosa Tanaka,South,2025-08-28,Dresses,In-Store,1,127.22,127.22
+11831,378,Liam Ortiz,West,2025-08-28,Footwear,In-Store,2,172.41,344.82
+10046,13,Priya Patel,South,2025-08-29,Footwear,Online,1,60.64,60.64
+10096,22,Maya Lopez,Midwest,2025-08-29,Footwear,Online,2,213.31,426.62
+11058,217,Rosa Mensah,Northeast,2025-08-29,Activewear,Mobile App,2,91.19,182.38
+11159,243,Sophia Rivera,South,2025-08-29,Dresses,Online,1,67.42,67.42
+11231,252,Priya Tanaka,Midwest,2025-08-29,Activewear,In-Store,1,30.08,30.08
+11639,340,Zoe Park,West,2025-08-29,Tops,Online,2,33.26,66.52
+11823,374,Mia Wong,West,2025-08-29,Activewear,Mobile App,1,80.09,80.09
+11834,379,Marcus Dubois,South,2025-08-29,Footwear,Mobile App,3,216.84,650.52
+11843,380,Emma Ortiz,Midwest,2025-08-29,Tops,Online,3,59.19,177.57
+10002,1,Maya Patel,Northeast,2025-08-30,Tops,Online,2,61.25,122.5
+10094,21,Ade Ortiz,West,2025-08-30,Activewear,In-Store,1,64.68,64.68
+11262,262,Emma Brooks,Midwest,2025-08-30,Activewear,Online,3,79.67,239.01
+11270,262,Emma Brooks,Midwest,2025-08-30,Accessories,Online,1,26.01,26.01
+11456,306,Lucas Park,South,2025-08-30,Accessories,Online,1,31.83,31.83
+11563,323,Sophia Reyes,West,2025-08-30,Tops,Online,3,82.52,247.56
+10365,68,Ade Park,Northeast,2025-08-31,Footwear,Online,1,95.31,95.31
+10998,207,Aiden Wong,West,2025-08-31,Denim,In-Store,2,88.14,176.28
+11017,210,Zoe Haddad,Midwest,2025-08-31,Activewear,Mobile App,2,43.1,86.2
+11150,242,Aiden Lopez,West,2025-08-31,Footwear,In-Store,2,165.7,331.4
+11183,245,Chen Reyes,Midwest,2025-08-31,Accessories,Online,3,84.82,254.46
+11370,283,Isabella Ortiz,Northeast,2025-08-31,Footwear,Online,3,137.57,412.71
+11503,314,Ava Tanaka,South,2025-08-31,Denim,Online,1,150.34,150.34
+11583,326,Omar Silva,West,2025-08-31,Tops,In-Store,1,83.01,83.01
+10305,58,Nina Wong,Northeast,2025-09-01,Tops,Mobile App,2,55.13,110.26
+10373,68,Ade Park,Northeast,2025-09-01,Dresses,In-Store,1,116.47,116.47
+10690,134,Maya Ali,Northeast,2025-09-01,Denim,Online,3,140.25,420.75
+10734,149,Mia Lopez,South,2025-09-01,Outerwear,Mobile App,2,288.17,576.34
+10756,152,Nina Rivera,South,2025-09-01,Tops,In-Store,1,32.77,32.77
+10852,178,Mason Haddad,Northeast,2025-09-01,Denim,In-Store,2,132.43,264.86
+10866,181,Ava Reyes,South,2025-09-01,Dresses,Mobile App,3,85.41,256.23
+11307,273,Nina Garcia,West,2025-09-01,Knitwear,Online,1,148.86,148.86
+10123,30,Ethan Mensah,West,2025-09-02,Accessories,Online,2,85.36,170.72
+10488,95,Amelia Hassan,Northeast,2025-09-02,Outerwear,Online,3,165.99,497.97
+10618,116,Nina Ortiz,Northeast,2025-09-02,Outerwear,Online,2,226.6,453.2
+10692,134,Maya Ali,Northeast,2025-09-02,Outerwear,Online,1,170.77,170.77
+10848,177,Chen Rivera,West,2025-09-02,Activewear,Online,1,78.1,78.1
+11054,215,Jalen Patel,Midwest,2025-09-02,Footwear,Online,2,93.98,187.96
+11185,245,Chen Reyes,Midwest,2025-09-02,Activewear,In-Store,3,93.57,280.71
+11812,372,Olivia Hassan,West,2025-09-02,Footwear,Mobile App,2,111.2,222.4
+10126,30,Ethan Mensah,West,2025-09-03,Dresses,In-Store,3,162.36,487.08
+10417,77,Noah Brooks,Midwest,2025-09-03,Denim,In-Store,1,120.45,120.45
+10577,112,Ade Brooks,South,2025-09-03,Knitwear,Online,2,82.16,164.32
+10610,116,Nina Ortiz,Northeast,2025-09-03,Tops,Mobile App,1,52.14,52.14
+11138,241,Mason Silva,Northeast,2025-09-03,Footwear,Mobile App,3,195.46,586.38
+11410,294,Reza Nguyen,Northeast,2025-09-03,Tops,In-Store,1,28.32,28.32
+10464,88,Sofia Hassan,Northeast,2025-09-04,Outerwear,Mobile App,3,208.78,626.34
+10599,115,Isabella Wong,West,2025-09-04,Knitwear,In-Store,2,69.9,139.8
+11342,280,Chen Garcia,Midwest,2025-09-04,Activewear,Online,3,100.19,300.57
+11604,331,Emma Brooks,Northeast,2025-09-04,Tops,Mobile App,2,32.11,64.22
+11872,386,Ethan Reyes,South,2025-09-04,Activewear,In-Store,1,50.21,50.21
+10171,37,Sofia Haddad,South,2025-09-05,Footwear,In-Store,1,234.28,234.28
+10239,46,Lucas Silva,West,2025-09-05,Accessories,Online,1,55.55,55.55
+10538,101,Kai Mensah,Midwest,2025-09-05,Dresses,Mobile App,3,122.11,366.33
+10742,150,Kai Rivera,Northeast,2025-09-05,Outerwear,In-Store,1,95.31,95.31
+10774,157,Priya Rivera,Midwest,2025-09-05,Denim,In-Store,1,108.43,108.43
+11480,311,Liam Mensah,Northeast,2025-09-05,Activewear,Mobile App,3,72.6,217.8
+11805,371,Yuki Haddad,Northeast,2025-09-05,Activewear,In-Store,1,42.56,42.56
+11890,388,Sophia Nguyen,West,2025-09-05,Outerwear,In-Store,2,273.49,546.98
+10191,39,Leah Ali,West,2025-09-06,Footwear,Mobile App,2,78.65,157.3
+10619,116,Nina Ortiz,Northeast,2025-09-06,Tops,Online,2,77.72,155.44
+10819,168,Ava Kim,West,2025-09-06,Denim,In-Store,1,88.15,88.15
+10839,176,Leah Hassan,South,2025-09-06,Knitwear,Online,2,89.6,179.2
+11068,221,Isabella Haddad,West,2025-09-06,Footwear,In-Store,2,166.39,332.78
+11254,261,Mason Cohen,Northeast,2025-09-06,Activewear,Mobile App,1,80.03,80.03
+11324,276,Ethan Mensah,West,2025-09-06,Denim,Online,1,123.85,123.85
+11838,380,Emma Ortiz,Midwest,2025-09-06,Knitwear,In-Store,2,117.69,235.38
+10080,18,Amelia Tanaka,West,2025-09-07,Knitwear,Mobile App,3,122.23,366.69
+10249,47,Nina Ali,Northeast,2025-09-07,Activewear,In-Store,1,80.85,80.85
+10754,152,Nina Rivera,South,2025-09-07,Knitwear,In-Store,1,68.93,68.93
+10896,190,Emma Ortiz,Midwest,2025-09-07,Activewear,In-Store,1,46.45,46.45
+11437,298,Mia Garcia,South,2025-09-07,Denim,Mobile App,2,138.67,277.34
+11913,391,Zoe Nguyen,West,2025-09-07,Activewear,In-Store,3,31.01,93.03
+10523,97,Nina Reyes,Northeast,2025-09-08,Activewear,Online,3,63.57,190.71
+10903,190,Emma Ortiz,Midwest,2025-09-08,Accessories,Mobile App,2,31.2,62.4
+11154,243,Sophia Rivera,South,2025-09-08,Activewear,Mobile App,2,79.48,158.96
+11303,272,Priya Brooks,West,2025-09-08,Tops,Mobile App,2,27.6,55.2
+11426,296,Mason Nguyen,Northeast,2025-09-08,Tops,Online,3,45.13,135.39
+11504,314,Ava Tanaka,South,2025-09-08,Denim,Online,2,122.09,244.18
+11730,358,Noah Garcia,Northeast,2025-09-08,Footwear,Mobile App,1,70.75,70.75
+10085,18,Amelia Tanaka,West,2025-09-09,Accessories,In-Store,1,62.74,62.74
+10086,18,Amelia Tanaka,West,2025-09-09,Footwear,Online,2,105.41,210.82
+10391,70,Maya Nguyen,Midwest,2025-09-09,Denim,In-Store,3,92.86,278.58
+10503,96,Emma Cohen,West,2025-09-09,Accessories,In-Store,2,72.17,144.34
+10631,119,Maya Rivera,South,2025-09-09,Denim,Online,1,123.73,123.73
+10816,168,Ava Kim,West,2025-09-09,Outerwear,Mobile App,2,196.32,392.64
+10937,196,Chen Garcia,Northeast,2025-09-09,Knitwear,In-Store,2,149.56,299.12
+11140,241,Mason Silva,Northeast,2025-09-09,Denim,In-Store,2,123.21,246.42
+11290,268,Zoe Wong,Midwest,2025-09-09,Dresses,In-Store,1,104.63,104.63
+10006,1,Maya Patel,Northeast,2025-09-10,Outerwear,Mobile App,3,150.36,451.08
+10121,28,Liam Rivera,South,2025-09-10,Footwear,Mobile App,1,76.44,76.44
+10225,46,Lucas Silva,West,2025-09-10,Accessories,Mobile App,1,85.36,85.36
+10230,46,Lucas Silva,West,2025-09-10,Denim,Mobile App,1,69.89,69.89
+10357,68,Ade Park,Northeast,2025-09-10,Dresses,Mobile App,1,70.4,70.4
+10772,156,Omar Park,Northeast,2025-09-10,Accessories,Online,3,29.15,87.45
+10869,181,Ava Reyes,South,2025-09-10,Denim,Online,3,116.63,349.89
+10888,188,Marcus Cohen,West,2025-09-10,Denim,Mobile App,3,61.32,183.96
+11109,234,Marcus Hassan,South,2025-09-10,Tops,Mobile App,1,86.37,86.37
+11355,281,Olivia Silva,South,2025-09-10,Activewear,Mobile App,1,56.66,56.66
+11868,386,Ethan Reyes,South,2025-09-10,Dresses,Mobile App,2,139.67,279.34
+10189,38,Rosa Wong,South,2025-09-11,Denim,Mobile App,3,56.6,169.8
+10470,89,Ava Lopez,Northeast,2025-09-11,Denim,In-Store,3,135.92,407.76
+10578,112,Ade Brooks,South,2025-09-11,Dresses,Mobile App,2,147.17,294.34
+10728,147,Ethan Haddad,Midwest,2025-09-11,Accessories,Online,2,44.36,88.72
+11002,208,Maya Cohen,Midwest,2025-09-11,Footwear,In-Store,1,86.7,86.7
+11016,209,Omar Dubois,South,2025-09-11,Dresses,In-Store,2,91.56,183.12
+11508,314,Ava Tanaka,South,2025-09-11,Denim,In-Store,1,97.15,97.15
+11582,326,Omar Silva,West,2025-09-11,Tops,Mobile App,3,39.85,119.55
+11698,353,Leah Dubois,South,2025-09-11,Dresses,Mobile App,1,88.36,88.36
+11814,372,Olivia Hassan,West,2025-09-11,Outerwear,Online,2,133.77,267.54
+11881,386,Ethan Reyes,South,2025-09-11,Dresses,Online,2,66.51,133.02
+10169,37,Sofia Haddad,South,2025-09-12,Tops,Online,2,51.13,102.26
+10197,41,Emma Dubois,Midwest,2025-09-12,Footwear,Mobile App,3,118.39,355.17
+10256,48,Leah Osei,South,2025-09-12,Knitwear,In-Store,2,121.76,243.52
+10910,190,Emma Ortiz,Midwest,2025-09-12,Outerwear,Mobile App,3,195.57,586.71
+11120,236,Rosa Ali,West,2025-09-12,Dresses,Mobile App,1,79.24,79.24
+11317,276,Ethan Mensah,West,2025-09-12,Outerwear,In-Store,1,201.05,201.05
+11494,311,Liam Mensah,Northeast,2025-09-12,Denim,Online,2,60.31,120.62
+11085,225,Sophia Ali,Midwest,2025-09-13,Activewear,Mobile App,1,49.23,49.23
+10007,1,Maya Patel,Northeast,2025-09-14,Tops,Mobile App,3,24.87,74.61
+10227,46,Lucas Silva,West,2025-09-14,Footwear,In-Store,1,231.21,231.21
+10248,47,Nina Ali,Northeast,2025-09-14,Outerwear,Mobile App,3,210.58,631.74
+10531,99,Reza Haddad,South,2025-09-14,Dresses,Mobile App,2,56.83,113.66
+11352,280,Chen Garcia,Midwest,2025-09-14,Knitwear,In-Store,2,58.45,116.9
+11378,286,Ade Rivera,Midwest,2025-09-14,Knitwear,In-Store,2,107.19,214.38
+11740,359,Mason Haddad,Midwest,2025-09-14,Dresses,Mobile App,1,86.43,86.43
+11751,361,Rosa Tanaka,South,2025-09-14,Accessories,In-Store,2,109.23,218.46
+11761,361,Rosa Tanaka,South,2025-09-14,Activewear,In-Store,3,48.43,145.29
+10389,70,Maya Nguyen,Midwest,2025-09-15,Knitwear,Mobile App,2,60.43,120.86
+10654,128,Emma Garcia,South,2025-09-15,Outerwear,In-Store,2,268.85,537.7
+11455,306,Lucas Park,South,2025-09-15,Tops,Online,1,33.27,33.27
+11704,354,Marcus Osei,West,2025-09-15,Denim,Mobile App,1,98.28,98.28
+11723,358,Noah Garcia,Northeast,2025-09-15,Tops,In-Store,2,69.92,139.84
+10681,133,Priya Rivera,South,2025-09-16,Accessories,Mobile App,2,98.23,196.46
+11451,305,Maya Mensah,West,2025-09-16,Dresses,Online,1,103.16,103.16
+10041,13,Priya Patel,South,2025-09-17,Outerwear,Online,1,168.69,168.69
+10887,188,Marcus Cohen,West,2025-09-17,Activewear,In-Store,2,97.66,195.32
+11190,246,Olivia Wong,West,2025-09-17,Denim,Mobile App,3,94.43,283.29
+11468,309,Reza Brooks,Northeast,2025-09-17,Knitwear,Online,1,75.18,75.18
+11565,323,Sophia Reyes,West,2025-09-17,Knitwear,Mobile App,2,92.3,184.6
+11733,358,Noah Garcia,Northeast,2025-09-17,Dresses,In-Store,3,146.85,440.55
+10151,33,Chen Tanaka,Northeast,2025-09-18,Footwear,Mobile App,3,233.17,699.51
+10345,66,Zoe Silva,Northeast,2025-09-18,Denim,Mobile App,2,70.73,141.46
+10352,67,Mason Mensah,South,2025-09-18,Knitwear,In-Store,3,75.06,225.18
+10580,112,Ade Brooks,South,2025-09-18,Footwear,Mobile App,1,78.49,78.49
+10644,125,Nina Reyes,West,2025-09-18,Activewear,Mobile App,1,102.36,102.36
+10701,137,Sophia Cohen,Northeast,2025-09-18,Footwear,Online,3,131.54,394.62
+10856,178,Mason Haddad,Northeast,2025-09-18,Dresses,Mobile App,1,122.13,122.13
+11168,243,Sophia Rivera,South,2025-09-18,Activewear,Mobile App,1,70.61,70.61
+11794,369,Nina Osei,Midwest,2025-09-18,Knitwear,In-Store,3,54.09,162.27
+10415,77,Noah Brooks,Midwest,2025-09-19,Outerwear,Mobile App,3,272.01,816.03
+10512,97,Nina Reyes,Northeast,2025-09-19,Denim,Online,2,56.55,113.1
+10607,116,Nina Ortiz,Northeast,2025-09-19,Dresses,Online,1,131.86,131.86
+10614,116,Nina Ortiz,Northeast,2025-09-19,Accessories,In-Store,1,100.74,100.74
+10821,169,Maya Lopez,South,2025-09-19,Knitwear,Mobile App,3,55.1,165.3
+11175,245,Chen Reyes,Midwest,2025-09-19,Accessories,Mobile App,1,95.86,95.86
+11631,338,Sofia Nguyen,West,2025-09-19,Tops,Mobile App,3,73.31,219.93
+11773,364,Nina Mensah,Northeast,2025-09-19,Dresses,Mobile App,3,114.89,344.67
+10030,8,Ade Nguyen,West,2025-09-20,Outerwear,Mobile App,1,125.98,125.98
+10082,18,Amelia Tanaka,West,2025-09-20,Knitwear,In-Store,3,58.15,174.45
+10675,131,Amelia Park,Northeast,2025-09-20,Denim,Online,3,65.44,196.32
+10705,138,Diego Lopez,South,2025-09-20,Dresses,Mobile App,1,97.53,97.53
+10802,165,Ava Nguyen,Midwest,2025-09-20,Outerwear,Online,2,217.15,434.3
+10881,185,Jalen Patel,South,2025-09-20,Activewear,In-Store,1,40.41,40.41
+11377,286,Ade Rivera,Midwest,2025-09-20,Accessories,In-Store,3,108.47,325.41
+11768,363,Rosa Haddad,West,2025-09-20,Outerwear,Mobile App,3,90.86,272.58
+11818,373,Amelia Tanaka,West,2025-09-20,Denim,Mobile App,1,85.36,85.36
+10053,14,Sofia Ali,Northeast,2025-09-21,Knitwear,Online,3,135.05,405.15
+10322,61,Reza Nguyen,Midwest,2025-09-21,Footwear,Mobile App,2,238.04,476.08
+10143,31,Zoe Reyes,Northeast,2025-09-22,Knitwear,In-Store,2,108.95,217.9
+10400,71,Noah Garcia,Midwest,2025-09-22,Activewear,Mobile App,2,64.45,128.9
+10609,116,Nina Ortiz,Northeast,2025-09-22,Footwear,Mobile App,1,151.25,151.25
+10664,128,Emma Garcia,South,2025-09-22,Accessories,Online,1,85.49,85.49
+10669,128,Emma Garcia,South,2025-09-22,Activewear,In-Store,2,65.63,131.26
+10861,179,Nina Garcia,South,2025-09-22,Knitwear,In-Store,2,45.0,90.0
+10943,196,Chen Garcia,Northeast,2025-09-22,Knitwear,Mobile App,3,40.41,121.23
+11656,344,Ava Park,Midwest,2025-09-22,Knitwear,In-Store,3,85.9,257.7
+10183,38,Rosa Wong,South,2025-09-23,Knitwear,In-Store,3,98.36,295.08
+10959,199,Emma Patel,Northeast,2025-09-23,Outerwear,Online,3,218.23,654.69
+11012,209,Omar Dubois,South,2025-09-23,Dresses,Mobile App,3,131.58,394.74
+11200,247,Lucas Dubois,Northeast,2025-09-23,Tops,Online,2,51.8,103.6
+11332,276,Ethan Mensah,West,2025-09-23,Accessories,Mobile App,3,80.81,242.43
+11388,289,Diego Haddad,Northeast,2025-09-23,Knitwear,In-Store,2,64.24,128.48
+11899,390,Priya Lopez,Midwest,2025-09-23,Footwear,Online,3,66.41,199.23
+10438,84,Ethan Ortiz,Northeast,2025-09-24,Tops,Online,3,47.49,142.47
+10444,84,Ethan Ortiz,Northeast,2025-09-24,Footwear,Online,2,158.52,317.04
+10640,123,Mia Wong,West,2025-09-24,Dresses,Mobile App,3,128.11,384.33
+10789,162,Kai Patel,Midwest,2025-09-24,Tops,In-Store,3,58.19,174.57
+11405,293,Jalen Wong,Northeast,2025-09-24,Dresses,Mobile App,3,86.05,258.15
+11449,305,Maya Mensah,West,2025-09-24,Activewear,Mobile App,1,58.46,58.46
+11568,323,Sophia Reyes,West,2025-09-24,Accessories,In-Store,1,30.8,30.8
+10112,26,Jalen Nguyen,South,2025-09-25,Tops,In-Store,3,46.63,139.89
+10275,52,Sophia Brooks,West,2025-09-25,Outerwear,Mobile App,2,191.8,383.6
+10526,97,Nina Reyes,Northeast,2025-09-25,Footwear,Online,1,73.36,73.36
+10641,124,Lucas Reyes,South,2025-09-25,Tops,Mobile App,1,56.44,56.44
+10739,149,Mia Lopez,South,2025-09-25,Footwear,Mobile App,3,108.15,324.45
+10857,179,Nina Garcia,South,2025-09-25,Footwear,Mobile App,3,163.53,490.59
+11224,251,Omar Rivera,South,2025-09-25,Denim,In-Store,2,148.23,296.46
+10402,71,Noah Garcia,Midwest,2025-09-26,Denim,In-Store,2,156.56,313.12
+10425,81,Reza Rivera,South,2025-09-26,Activewear,In-Store,3,34.29,102.87
+10667,128,Emma Garcia,South,2025-09-26,Knitwear,Online,1,40.53,40.53
+11186,246,Olivia Wong,West,2025-09-26,Knitwear,In-Store,1,87.75,87.75
+11259,262,Emma Brooks,Midwest,2025-09-26,Outerwear,Mobile App,2,236.22,472.44
+11646,341,Yuki Lopez,Northeast,2025-09-26,Outerwear,In-Store,1,124.96,124.96
+11759,361,Rosa Tanaka,South,2025-09-26,Outerwear,Mobile App,3,137.85,413.55
+10129,31,Zoe Reyes,Northeast,2025-09-27,Dresses,Online,3,100.08,300.24
+10233,46,Lucas Silva,West,2025-09-27,Activewear,Mobile App,1,59.43,59.43
+10636,121,Lucas Nguyen,Midwest,2025-09-27,Activewear,Mobile App,1,102.92,102.92
+10761,152,Nina Rivera,South,2025-09-27,Activewear,Online,2,67.09,134.18
+11211,249,Noah Patel,West,2025-09-27,Activewear,In-Store,2,92.51,185.02
+11232,252,Priya Tanaka,Midwest,2025-09-27,Footwear,Online,3,234.97,704.91
+10362,68,Ade Park,Northeast,2025-09-28,Footwear,In-Store,2,152.31,304.62
+10570,110,Ade Rivera,Northeast,2025-09-28,Knitwear,Mobile App,2,80.89,161.78
+11106,233,Yuki Reyes,South,2025-09-28,Accessories,Online,3,23.63,70.89
+11209,249,Noah Patel,West,2025-09-28,Footwear,Mobile App,1,92.95,92.95
+10083,18,Amelia Tanaka,West,2025-09-29,Dresses,Mobile App,2,124.91,249.82
+10152,33,Chen Tanaka,Northeast,2025-09-29,Tops,Online,2,79.73,159.46
+10279,53,Reza Tanaka,South,2025-09-29,Outerwear,Mobile App,3,233.84,701.52
+10399,71,Noah Garcia,Midwest,2025-09-29,Dresses,Mobile App,2,89.85,179.7
+10548,103,Ava Ortiz,West,2025-09-29,Footwear,Mobile App,2,211.71,423.42
+10820,168,Ava Kim,West,2025-09-29,Tops,Online,3,39.31,117.93
+10947,196,Chen Garcia,Northeast,2025-09-29,Knitwear,Mobile App,1,109.55,109.55
+11189,246,Olivia Wong,West,2025-09-29,Accessories,In-Store,2,15.83,31.66
+11471,309,Reza Brooks,Northeast,2025-09-29,Outerwear,Mobile App,1,240.55,240.55
+11906,391,Zoe Nguyen,West,2025-09-29,Tops,In-Store,3,75.93,227.79
+10061,16,Ty Cohen,West,2025-09-30,Accessories,Mobile App,3,104.04,312.12
+10298,58,Nina Wong,Northeast,2025-09-30,Accessories,Mobile App,3,101.97,305.91
+10310,58,Nina Wong,Northeast,2025-09-30,Tops,Mobile App,2,73.98,147.96
+10353,67,Mason Mensah,South,2025-09-30,Knitwear,In-Store,1,122.99,122.99
+10794,164,Ava Lopez,Northeast,2025-09-30,Outerwear,Online,3,175.95,527.85
+11139,241,Mason Silva,Northeast,2025-09-30,Activewear,In-Store,2,88.87,177.74
+11450,305,Maya Mensah,West,2025-09-30,Accessories,Mobile App,1,15.54,15.54
+11528,315,Reza Patel,South,2025-09-30,Activewear,In-Store,2,87.8,175.6
+10158,34,Chen Park,South,2025-10-01,Accessories,Online,3,58.63,175.89
+10500,96,Emma Cohen,West,2025-10-01,Activewear,In-Store,2,100.62,201.24
+10899,190,Emma Ortiz,Midwest,2025-10-01,Dresses,Online,2,166.65,333.3
+10985,203,Liam Nguyen,West,2025-10-01,Tops,Online,3,89.93,269.79
+11169,244,Reza Cohen,Midwest,2025-10-01,Knitwear,Mobile App,2,131.64,263.28
+11257,262,Emma Brooks,Midwest,2025-10-01,Knitwear,In-Store,2,50.54,101.08
+11752,361,Rosa Tanaka,South,2025-10-01,Dresses,In-Store,1,94.72,94.72
+10008,1,Maya Patel,Northeast,2025-10-02,Outerwear,In-Store,1,287.96,287.96
+10131,31,Zoe Reyes,Northeast,2025-10-02,Footwear,In-Store,2,210.25,420.5
+10321,61,Reza Nguyen,Midwest,2025-10-02,Dresses,Mobile App,1,85.28,85.28
+11009,209,Omar Dubois,South,2025-10-02,Denim,In-Store,3,130.14,390.42
+11070,222,Liam Brooks,West,2025-10-02,Accessories,In-Store,2,25.22,50.44
+11145,241,Mason Silva,Northeast,2025-10-02,Activewear,In-Store,2,36.33,72.66
+11707,354,Marcus Osei,West,2025-10-02,Footwear,Online,2,186.59,373.18
+11724,358,Noah Garcia,Northeast,2025-10-02,Tops,In-Store,3,82.51,247.53
+11942,400,Mia Garcia,Midwest,2025-10-02,Footwear,Mobile App,3,88.49,265.47
+10216,44,Maya Ortiz,South,2025-10-03,Outerwear,Online,3,287.42,862.26
+10374,68,Ade Park,Northeast,2025-10-03,Dresses,Mobile App,3,154.78,464.34
+10671,129,Ade Brooks,South,2025-10-03,Outerwear,Online,3,98.1,294.3
+10878,184,Olivia Hassan,West,2025-10-03,Footwear,In-Store,3,117.45,352.35
+11110,234,Marcus Hassan,South,2025-10-03,Tops,Online,1,88.19,88.19
+11252,260,Sofia Mensah,Northeast,2025-10-03,Outerwear,Online,1,195.19,195.19
+11253,260,Sofia Mensah,Northeast,2025-10-03,Accessories,In-Store,2,40.95,81.9
+11344,280,Chen Garcia,Midwest,2025-10-03,Dresses,In-Store,1,159.34,159.34
+11351,280,Chen Garcia,Midwest,2025-10-03,Activewear,In-Store,3,46.11,138.33
+11443,301,Lucas Lopez,Northeast,2025-10-03,Activewear,In-Store,1,106.97,106.97
+11510,314,Ava Tanaka,South,2025-10-03,Accessories,In-Store,1,43.46,43.46
+11644,341,Yuki Lopez,Northeast,2025-10-03,Footwear,Online,3,60.56,181.68
+11776,365,Sofia Ortiz,South,2025-10-03,Footwear,Online,2,139.01,278.02
+11865,385,Ava Lopez,West,2025-10-03,Tops,Mobile App,2,68.98,137.96
+11912,391,Zoe Nguyen,West,2025-10-03,Activewear,Mobile App,3,63.66,190.98
+11941,400,Mia Garcia,Midwest,2025-10-03,Dresses,Mobile App,1,163.82,163.82
+10092,20,Ethan Ortiz,West,2025-10-04,Tops,In-Store,1,68.8,68.8
+10655,128,Emma Garcia,South,2025-10-04,Activewear,Mobile App,2,61.61,123.22
+11404,293,Jalen Wong,Northeast,2025-10-04,Tops,In-Store,3,79.94,239.82
+11496,311,Liam Mensah,Northeast,2025-10-04,Dresses,Online,2,66.99,133.98
+11500,312,Ty Kim,Midwest,2025-10-04,Dresses,Online,1,174.28,174.28
+11537,316,Chen Nguyen,West,2025-10-04,Denim,Online,3,61.71,185.13
+11721,357,Lucas Tanaka,West,2025-10-04,Dresses,Mobile App,2,92.21,184.42
+11780,365,Sofia Ortiz,South,2025-10-04,Knitwear,Online,3,88.93,266.79
+11785,368,Mia Osei,West,2025-10-04,Dresses,In-Store,1,63.48,63.48
+10501,96,Emma Cohen,West,2025-10-05,Knitwear,Mobile App,1,86.12,86.12
+11013,209,Omar Dubois,South,2025-10-05,Tops,In-Store,1,25.85,25.85
+11028,210,Zoe Haddad,Midwest,2025-10-05,Activewear,In-Store,3,95.46,286.38
+11462,307,Diego Brooks,Midwest,2025-10-05,Outerwear,Online,2,318.62,637.24
+11470,309,Reza Brooks,Northeast,2025-10-05,Outerwear,In-Store,2,124.36,248.72
+11668,347,Mason Nguyen,Northeast,2025-10-05,Activewear,In-Store,3,44.67,134.01
+10301,58,Nina Wong,Northeast,2025-10-06,Dresses,Mobile App,3,109.07,327.21
+11739,359,Mason Haddad,Midwest,2025-10-06,Accessories,Mobile App,2,84.22,168.44
+11846,381,Reza Lopez,South,2025-10-06,Activewear,Mobile App,2,33.51,67.02
+11910,391,Zoe Nguyen,West,2025-10-06,Footwear,Mobile App,2,167.83,335.66
+10200,41,Emma Dubois,Midwest,2025-10-07,Tops,In-Store,3,27.97,83.91
+10392,71,Noah Garcia,Midwest,2025-10-07,Outerwear,In-Store,1,100.95,100.95
+11034,210,Zoe Haddad,Midwest,2025-10-07,Accessories,In-Store,1,71.11,71.11
+11130,239,Maya Wong,West,2025-10-07,Tops,Online,3,89.86,269.58
+11482,311,Liam Mensah,Northeast,2025-10-07,Tops,Mobile App,1,20.25,20.25
+11909,391,Zoe Nguyen,West,2025-10-07,Dresses,In-Store,2,72.96,145.92
+10439,84,Ethan Ortiz,Northeast,2025-10-08,Knitwear,Mobile App,2,89.72,179.44
+11600,328,Emma Osei,South,2025-10-08,Dresses,In-Store,1,176.75,176.75
+11866,385,Ava Lopez,West,2025-10-08,Outerwear,In-Store,3,265.62,796.86
+10020,3,Ade Patel,Midwest,2025-10-09,Denim,Mobile App,3,150.39,451.17
+10047,13,Priya Patel,South,2025-10-09,Denim,Mobile App,3,98.6,295.8
+10058,15,Sophia Wong,Northeast,2025-10-09,Dresses,In-Store,1,125.54,125.54
+10142,31,Zoe Reyes,Northeast,2025-10-09,Accessories,Mobile App,3,87.73,263.19
+10472,89,Ava Lopez,Northeast,2025-10-09,Outerwear,In-Store,2,189.25,378.5
+10706,139,Olivia Garcia,Midwest,2025-10-09,Tops,Online,2,25.6,51.2
+10923,193,Diego Garcia,South,2025-10-09,Outerwear,In-Store,1,120.22,120.22
+11116,235,Amelia Brooks,Northeast,2025-10-09,Tops,Online,3,51.57,154.71
+11233,253,Liam Reyes,Midwest,2025-10-09,Tops,In-Store,3,78.85,236.55
+11511,314,Ava Tanaka,South,2025-10-09,Outerwear,Online,1,286.81,286.81
+11552,322,Ade Hassan,Northeast,2025-10-09,Dresses,Online,3,176.95,530.85
+11741,359,Mason Haddad,Midwest,2025-10-09,Denim,In-Store,2,100.9,201.8
+11937,399,Lucas Silva,West,2025-10-09,Outerwear,In-Store,3,120.55,361.65
+10485,95,Amelia Hassan,Northeast,2025-10-10,Accessories,Mobile App,2,88.58,177.16
+10987,204,Diego Hassan,West,2025-10-10,Dresses,Mobile App,3,54.54,163.62
+11246,257,Amelia Patel,Midwest,2025-10-10,Tops,In-Store,3,71.02,213.06
+11430,296,Mason Nguyen,Northeast,2025-10-10,Tops,Mobile App,3,46.05,138.15
+11484,311,Liam Mensah,Northeast,2025-10-10,Footwear,In-Store,1,113.35,113.35
+11737,358,Noah Garcia,Northeast,2025-10-10,Denim,Online,2,101.41,202.82
+11763,361,Rosa Tanaka,South,2025-10-10,Footwear,Online,2,116.49,232.98
+11777,365,Sofia Ortiz,South,2025-10-10,Outerwear,Online,1,239.94,239.94
+11867,385,Ava Lopez,West,2025-10-10,Dresses,Mobile App,1,114.8,114.8
+10356,67,Mason Mensah,South,2025-10-11,Tops,In-Store,2,65.27,130.54
+10733,148,Nina Haddad,South,2025-10-11,Activewear,Mobile App,3,37.7,113.1
+10799,164,Ava Lopez,Northeast,2025-10-11,Knitwear,Online,1,73.53,73.53
+11043,213,Yuki Patel,Northeast,2025-10-12,Dresses,Online,1,85.72,85.72
+11060,218,Amelia Reyes,Midwest,2025-10-12,Activewear,Online,2,48.47,96.94
+10074,18,Amelia Tanaka,West,2025-10-13,Footwear,Online,3,147.23,441.69
+10111,26,Jalen Nguyen,South,2025-10-13,Outerwear,Mobile App,3,263.47,790.41
+10398,71,Noah Garcia,Midwest,2025-10-13,Activewear,In-Store,3,79.33,237.99
+10480,94,Ava Kim,Northeast,2025-10-13,Dresses,Mobile App,2,45.2,90.4
+10491,95,Amelia Hassan,Northeast,2025-10-13,Accessories,Mobile App,2,68.91,137.82
+10493,95,Amelia Hassan,Northeast,2025-10-13,Outerwear,Online,2,104.46,208.92
+10895,190,Emma Ortiz,Midwest,2025-10-13,Dresses,In-Store,1,134.22,134.22
+11025,210,Zoe Haddad,Midwest,2025-10-13,Activewear,In-Store,1,82.31,82.31
+11281,264,Aiden Park,Midwest,2025-10-13,Tops,Mobile App,1,73.42,73.42
+11487,311,Liam Mensah,Northeast,2025-10-13,Tops,Mobile App,3,28.13,84.39
+11641,340,Zoe Park,West,2025-10-13,Outerwear,Online,1,107.65,107.65
+10366,68,Ade Park,Northeast,2025-10-14,Activewear,Mobile App,3,82.37,247.11
+10805,166,Omar Silva,Midwest,2025-10-14,Outerwear,In-Store,2,266.43,532.86
+10827,171,Reza Brooks,Northeast,2025-10-14,Footwear,Online,1,200.24,200.24
+10862,179,Nina Garcia,South,2025-10-14,Tops,Mobile App,1,64.84,64.84
+10962,199,Emma Patel,Northeast,2025-10-14,Dresses,Mobile App,1,58.5,58.5
+11237,253,Liam Reyes,Midwest,2025-10-14,Accessories,Mobile App,2,37.12,74.24
+11322,276,Ethan Mensah,West,2025-10-14,Activewear,In-Store,1,67.66,67.66
+11629,338,Sofia Nguyen,West,2025-10-14,Tops,In-Store,3,25.46,76.38
+11664,347,Mason Nguyen,Northeast,2025-10-14,Knitwear,Online,2,83.9,167.8
+11813,372,Olivia Hassan,West,2025-10-14,Knitwear,Mobile App,1,149.25,149.25
+10100,23,Aiden Lopez,South,2025-10-15,Activewear,In-Store,3,86.95,260.85
+10115,26,Jalen Nguyen,South,2025-10-15,Denim,Online,3,58.26,174.78
+10246,47,Nina Ali,Northeast,2025-10-15,Denim,Mobile App,2,97.22,194.44
+10271,51,Zoe Garcia,South,2025-10-15,Denim,Online,2,105.96,211.92
+10361,68,Ade Park,Northeast,2025-10-15,Accessories,Mobile App,2,54.97,109.94
+10567,109,Amelia Cohen,West,2025-10-15,Activewear,In-Store,3,58.68,176.04
+10786,161,Mason Mensah,Midwest,2025-10-15,Accessories,Mobile App,3,63.17,189.51
+10932,196,Chen Garcia,Northeast,2025-10-15,Outerwear,Online,3,309.87,929.61
+11329,276,Ethan Mensah,West,2025-10-15,Tops,Online,1,21.12,21.12
+11538,317,Chen Kim,Northeast,2025-10-15,Dresses,Mobile App,1,81.34,81.34
+10027,7,Rosa Nguyen,South,2025-10-16,Footwear,Mobile App,3,147.37,442.11
+10211,43,Liam Ali,South,2025-10-16,Outerwear,Online,1,141.43,141.43
+10327,63,Isabella Rivera,South,2025-10-16,Activewear,In-Store,2,106.32,212.64
+10420,79,Leah Garcia,Northeast,2025-10-16,Accessories,In-Store,3,55.81,167.43
+10871,181,Ava Reyes,South,2025-10-16,Accessories,In-Store,2,102.09,204.18
+10975,200,Sofia Cohen,South,2025-10-16,Knitwear,Online,1,81.31,81.31
+11198,247,Lucas Dubois,Northeast,2025-10-16,Tops,Mobile App,2,40.94,81.88
+11304,272,Priya Brooks,West,2025-10-16,Footwear,Mobile App,1,90.86,90.86
+10001,1,Maya Patel,Northeast,2025-10-17,Dresses,Mobile App,3,71.84,215.52
+10104,23,Aiden Lopez,South,2025-10-17,Outerwear,Online,3,126.22,378.66
+10760,152,Nina Rivera,South,2025-10-17,Outerwear,Online,1,83.53,83.53
+10341,65,Olivia Silva,Northeast,2025-10-18,Knitwear,In-Store,2,149.21,298.42
+10118,27,Marcus Mensah,Midwest,2025-10-19,Denim,Online,2,140.93,281.86
+10343,66,Zoe Silva,Northeast,2025-10-19,Dresses,In-Store,1,177.1,177.1
+10354,67,Mason Mensah,South,2025-10-19,Footwear,In-Store,3,85.98,257.94
+10450,86,Isabella Garcia,Northeast,2025-10-19,Activewear,In-Store,1,30.65,30.65
+10831,172,Chen Tanaka,South,2025-10-19,Dresses,Online,2,148.21,296.42
+11024,210,Zoe Haddad,Midwest,2025-10-19,Dresses,In-Store,1,65.79,65.79
+11433,298,Mia Garcia,South,2025-10-19,Footwear,Online,1,77.63,77.63
+10014,2,Rosa Haddad,West,2025-10-20,Activewear,Online,1,51.19,51.19
+10016,2,Rosa Haddad,West,2025-10-20,Denim,Online,3,104.29,312.87
+10081,18,Amelia Tanaka,West,2025-10-20,Activewear,In-Store,1,51.83,51.83
+10209,43,Liam Ali,South,2025-10-20,Accessories,Mobile App,1,23.02,23.02
+10331,63,Isabella Rivera,South,2025-10-20,Tops,In-Store,1,53.47,53.47
+10364,68,Ade Park,Northeast,2025-10-20,Denim,Mobile App,1,78.69,78.69
+10505,96,Emma Cohen,West,2025-10-20,Dresses,In-Store,2,52.91,105.82
+11243,256,Zoe Kim,South,2025-10-20,Tops,Online,2,87.71,175.42
+11346,280,Chen Garcia,Midwest,2025-10-20,Knitwear,In-Store,3,75.38,226.14
+11792,369,Nina Osei,Midwest,2025-10-20,Outerwear,In-Store,2,180.7,361.4
+11911,391,Zoe Nguyen,West,2025-10-20,Tops,Online,1,69.63,69.63
+10174,37,Sofia Haddad,South,2025-10-21,Tops,Mobile App,2,74.21,148.42
+10243,46,Lucas Silva,West,2025-10-21,Denim,Mobile App,3,153.42,460.26
+10349,66,Zoe Silva,Northeast,2025-10-21,Dresses,In-Store,1,113.03,113.03
+11059,217,Rosa Mensah,Northeast,2025-10-21,Knitwear,Mobile App,2,92.34,184.68
+11102,232,Lucas Osei,Midwest,2025-10-21,Knitwear,Online,1,70.14,70.14
+11796,369,Nina Osei,Midwest,2025-10-21,Knitwear,In-Store,1,101.85,101.85
+11907,391,Zoe Nguyen,West,2025-10-21,Knitwear,Online,2,122.16,244.32
+11920,393,Kai Kim,Midwest,2025-10-21,Tops,Online,1,59.95,59.95
+10077,18,Amelia Tanaka,West,2025-10-22,Outerwear,Mobile App,2,177.82,355.64
+10172,37,Sofia Haddad,South,2025-10-22,Dresses,Online,1,151.22,151.22
+10960,199,Emma Patel,Northeast,2025-10-22,Dresses,Online,3,68.42,205.26
+11637,340,Zoe Park,West,2025-10-22,Denim,Mobile App,2,105.24,210.48
+11945,400,Mia Garcia,Midwest,2025-10-22,Footwear,In-Store,1,165.16,165.16
+10065,16,Ty Cohen,West,2025-10-23,Knitwear,In-Store,3,106.73,320.19
+10383,70,Maya Nguyen,Midwest,2025-10-23,Denim,Online,3,140.3,420.9
+10765,153,Omar Reyes,Midwest,2025-10-23,Activewear,In-Store,2,84.52,169.04
+10782,159,Yuki Silva,Midwest,2025-10-23,Activewear,Mobile App,1,67.44,67.44
+11019,210,Zoe Haddad,Midwest,2025-10-23,Footwear,Mobile App,2,237.91,475.82
+11172,245,Chen Reyes,Midwest,2025-10-23,Dresses,In-Store,1,93.44,93.44
+11296,270,Olivia Reyes,Midwest,2025-10-23,Activewear,Mobile App,1,71.27,71.27
+11546,320,Lucas Rivera,West,2025-10-23,Outerwear,In-Store,1,216.06,216.06
+11788,369,Nina Osei,Midwest,2025-10-23,Denim,In-Store,1,96.0,96.0
+10045,13,Priya Patel,South,2025-10-24,Footwear,Online,3,147.94,443.82
+10222,45,Amelia Ali,West,2025-10-24,Accessories,Mobile App,1,49.62,49.62
+10529,98,Ethan Ortiz,West,2025-10-24,Tops,Mobile App,2,68.8,137.6
+10965,199,Emma Patel,Northeast,2025-10-24,Denim,In-Store,3,79.8,239.4
+11114,234,Marcus Hassan,South,2025-10-24,Tops,In-Store,2,40.16,80.32
+11309,273,Nina Garcia,West,2025-10-24,Footwear,Mobile App,2,207.22,414.44
+11345,280,Chen Garcia,Midwest,2025-10-24,Dresses,Mobile App,3,178.43,535.29
+11349,280,Chen Garcia,Midwest,2025-10-24,Tops,Mobile App,3,25.47,76.41
+11606,331,Emma Brooks,Northeast,2025-10-24,Activewear,In-Store,2,100.63,201.26
+11749,361,Rosa Tanaka,South,2025-10-24,Accessories,Mobile App,3,53.99,161.97
+10254,47,Nina Ali,Northeast,2025-10-25,Dresses,In-Store,1,164.58,164.58
+10693,134,Maya Ali,Northeast,2025-10-25,Knitwear,Online,1,106.61,106.61
+10840,176,Leah Hassan,South,2025-10-25,Activewear,Mobile App,1,50.01,50.01
+10958,199,Emma Patel,Northeast,2025-10-25,Knitwear,Mobile App,2,129.27,258.54
+11161,243,Sophia Rivera,South,2025-10-25,Footwear,In-Store,3,209.3,627.9
+11181,245,Chen Reyes,Midwest,2025-10-25,Activewear,Online,2,91.54,183.08
+11861,385,Ava Lopez,West,2025-10-25,Denim,In-Store,2,78.53,157.06
+11057,217,Rosa Mensah,Northeast,2025-10-26,Accessories,In-Store,1,77.47,77.47
+11192,246,Olivia Wong,West,2025-10-26,Footwear,In-Store,1,66.65,66.65
+11239,255,Sofia Reyes,West,2025-10-26,Outerwear,Mobile App,3,87.43,262.29
+11407,293,Jalen Wong,Northeast,2025-10-26,Dresses,Mobile App,2,143.0,286.0
+11715,357,Lucas Tanaka,West,2025-10-26,Knitwear,Online,3,115.2,345.6
+11853,385,Ava Lopez,West,2025-10-26,Knitwear,Online,1,109.88,109.88
+10055,15,Sophia Wong,Northeast,2025-10-27,Knitwear,Online,2,70.65,141.3
+10324,63,Isabella Rivera,South,2025-10-27,Denim,In-Store,3,144.18,432.54
+10712,142,Olivia Garcia,South,2025-10-27,Activewear,In-Store,2,75.99,151.98
+11216,250,Yuki Ortiz,Midwest,2025-10-27,Dresses,In-Store,3,115.44,346.32
+11245,257,Amelia Patel,Midwest,2025-10-27,Denim,Mobile App,1,114.7,114.7
+11248,258,Isabella Haddad,Midwest,2025-10-27,Dresses,In-Store,2,103.39,206.78
+11758,361,Rosa Tanaka,South,2025-10-27,Footwear,In-Store,1,119.16,119.16
+10127,30,Ethan Mensah,West,2025-10-28,Accessories,Mobile App,3,94.43,283.29
+10807,166,Omar Silva,Midwest,2025-10-28,Accessories,Online,2,77.36,154.72
+11365,283,Isabella Ortiz,Northeast,2025-10-28,Knitwear,In-Store,1,131.27,131.27
+10257,48,Leah Osei,South,2025-10-29,Activewear,Mobile App,3,69.8,209.4
+10661,128,Emma Garcia,South,2025-10-29,Tops,Online,3,78.43,235.29
+10817,168,Ava Kim,West,2025-10-29,Tops,Mobile App,3,87.68,263.04
+10934,196,Chen Garcia,Northeast,2025-10-29,Outerwear,In-Store,3,124.22,372.66
+11732,358,Noah Garcia,Northeast,2025-10-29,Knitwear,In-Store,3,45.75,137.25
+10253,47,Nina Ali,Northeast,2025-10-30,Denim,In-Store,1,128.76,128.76
+10845,177,Chen Rivera,West,2025-10-30,Outerwear,Online,1,310.5,310.5
+10859,179,Nina Garcia,South,2025-10-30,Tops,Online,3,40.33,120.99
+11527,315,Reza Patel,South,2025-10-30,Activewear,Mobile App,3,41.21,123.63
+11556,322,Ade Hassan,Northeast,2025-10-30,Outerwear,Online,2,264.37,528.74
+11790,369,Nina Osei,Midwest,2025-10-30,Footwear,Mobile App,1,217.51,217.51
+10292,55,Olivia Garcia,Midwest,2025-10-31,Activewear,Online,2,72.94,145.88
+10375,68,Ade Park,Northeast,2025-10-31,Outerwear,Online,1,205.85,205.85
+10717,145,Lucas Garcia,South,2025-10-31,Activewear,Mobile App,2,58.28,116.56
+10851,178,Mason Haddad,Northeast,2025-10-31,Denim,Mobile App,3,81.28,243.84
+10939,196,Chen Garcia,Northeast,2025-10-31,Activewear,In-Store,1,41.51,41.51
+11495,311,Liam Mensah,Northeast,2025-10-31,Tops,Mobile App,3,54.34,163.02
+11842,380,Emma Ortiz,Midwest,2025-10-31,Dresses,Mobile App,2,160.48,320.96
+11844,380,Emma Ortiz,Midwest,2025-10-31,Dresses,Mobile App,1,104.68,104.68
+10168,37,Sofia Haddad,South,2025-11-01,Outerwear,In-Store,2,227.76,455.52
+10416,77,Noah Brooks,Midwest,2025-11-01,Denim,In-Store,2,111.58,223.16
+10492,95,Amelia Hassan,Northeast,2025-11-01,Dresses,Mobile App,2,160.37,320.74
+10508,96,Emma Cohen,West,2025-11-01,Denim,Mobile App,1,115.18,115.18
+10638,122,Rosa Park,Northeast,2025-11-01,Outerwear,In-Store,2,89.75,179.5
+10919,193,Diego Garcia,South,2025-11-01,Footwear,Online,3,102.52,307.56
+10966,199,Emma Patel,Northeast,2025-11-01,Dresses,In-Store,3,69.3,207.9
+11338,278,Ethan Lopez,South,2025-11-01,Accessories,In-Store,3,65.62,196.86
+11879,386,Ethan Reyes,South,2025-11-01,Footwear,Online,2,74.47,148.94
+10475,91,Aiden Silva,West,2025-11-02,Knitwear,In-Store,1,75.4,75.4
+11111,234,Marcus Hassan,South,2025-11-02,Dresses,Mobile App,2,128.43,256.86
+11153,243,Sophia Rivera,South,2025-11-02,Activewear,Mobile App,2,85.34,170.68
+11323,276,Ethan Mensah,West,2025-11-02,Dresses,In-Store,3,58.57,175.71
+11369,283,Isabella Ortiz,Northeast,2025-11-02,Activewear,Mobile App,1,37.75,37.75
+11485,311,Liam Mensah,Northeast,2025-11-02,Tops,In-Store,1,57.35,57.35
+11925,395,Leah Wong,Northeast,2025-11-02,Denim,In-Store,3,149.8,449.4
+10231,46,Lucas Silva,West,2025-11-03,Activewear,Mobile App,1,62.87,62.87
+10581,112,Ade Brooks,South,2025-11-03,Outerwear,In-Store,1,151.57,151.57
+10687,134,Maya Ali,Northeast,2025-11-03,Footwear,In-Store,1,153.0,153.0
+11003,208,Maya Cohen,Midwest,2025-11-03,Denim,Online,3,108.88,326.64
+11033,210,Zoe Haddad,Midwest,2025-11-03,Accessories,Mobile App,2,101.82,203.64
+11318,276,Ethan Mensah,West,2025-11-03,Footwear,In-Store,1,151.09,151.09
+11350,280,Chen Garcia,Midwest,2025-11-03,Tops,Mobile App,1,49.68,49.68
+11840,380,Emma Ortiz,Midwest,2025-11-03,Footwear,In-Store,3,85.72,257.16
+10011,1,Maya Patel,Northeast,2025-11-04,Activewear,Mobile App,2,51.6,103.2
+10194,40,Ade Haddad,West,2025-11-04,Footwear,Mobile App,1,92.47,92.47
+10237,46,Lucas Silva,West,2025-11-04,Footwear,Online,2,222.96,445.92
+10409,74,Rosa Haddad,West,2025-11-04,Accessories,Online,1,82.93,82.93
+10469,89,Ava Lopez,Northeast,2025-11-04,Activewear,Mobile App,2,71.84,143.68
+10686,134,Maya Ali,Northeast,2025-11-04,Denim,Mobile App,3,106.39,319.17
+10905,190,Emma Ortiz,Midwest,2025-11-04,Knitwear,Mobile App,1,49.31,49.31
+11007,208,Maya Cohen,Midwest,2025-11-04,Footwear,In-Store,1,225.68,225.68
+11544,320,Lucas Rivera,West,2025-11-04,Accessories,In-Store,2,97.46,194.92
+11803,371,Yuki Haddad,Northeast,2025-11-04,Accessories,Mobile App,2,58.41,116.82
+10003,1,Maya Patel,Northeast,2025-11-05,Knitwear,Online,2,70.57,141.14
+10289,54,Liam Rivera,Midwest,2025-11-05,Accessories,Online,3,90.72,272.16
+10515,97,Nina Reyes,Northeast,2025-11-05,Knitwear,Mobile App,3,145.67,437.01
+10576,112,Ade Brooks,South,2025-11-05,Activewear,In-Store,1,40.35,40.35
+10656,128,Emma Garcia,South,2025-11-05,Tops,Mobile App,1,72.27,72.27
+10963,199,Emma Patel,Northeast,2025-11-05,Dresses,Online,2,55.9,111.8
+11173,245,Chen Reyes,Midwest,2025-11-05,Denim,Online,3,53.52,160.56
+11206,248,Diego Osei,Midwest,2025-11-05,Accessories,In-Store,1,78.17,78.17
+11315,276,Ethan Mensah,West,2025-11-05,Footwear,Mobile App,3,156.79,470.37
+10156,34,Chen Park,South,2025-11-06,Denim,Mobile App,3,60.69,182.07
+10815,168,Ava Kim,West,2025-11-06,Accessories,Mobile App,1,17.0,17.0
+11134,239,Maya Wong,West,2025-11-06,Dresses,Mobile App,1,107.13,107.13
+11325,276,Ethan Mensah,West,2025-11-06,Activewear,Mobile App,2,44.24,88.48
+11356,281,Olivia Silva,South,2025-11-06,Tops,Mobile App,1,20.9,20.9
+11387,289,Diego Haddad,Northeast,2025-11-06,Outerwear,Mobile App,1,184.37,184.37
+11476,310,Omar Brooks,South,2025-11-06,Dresses,Mobile App,1,70.88,70.88
+10336,63,Isabella Rivera,South,2025-11-07,Denim,In-Store,2,143.99,287.98
+10371,68,Ade Park,Northeast,2025-11-07,Dresses,In-Store,1,113.27,113.27
+11176,245,Chen Reyes,Midwest,2025-11-07,Outerwear,In-Store,3,92.1,276.3
+11188,246,Olivia Wong,West,2025-11-07,Footwear,Mobile App,2,132.36,264.72
+11341,280,Chen Garcia,Midwest,2025-11-07,Knitwear,Online,1,110.62,110.62
+11755,361,Rosa Tanaka,South,2025-11-07,Knitwear,Online,3,48.63,145.89
+10175,37,Sofia Haddad,South,2025-11-08,Denim,Online,3,77.57,232.71
+10241,46,Lucas Silva,West,2025-11-08,Denim,In-Store,1,81.56,81.56
+10586,113,Olivia Tanaka,Northeast,2025-11-08,Outerwear,Online,3,280.67,842.01
+10741,150,Kai Rivera,Northeast,2025-11-08,Footwear,Online,3,186.13,558.39
+10762,152,Nina Rivera,South,2025-11-08,Dresses,Online,2,149.71,299.42
+10849,178,Mason Haddad,Northeast,2025-11-08,Dresses,Online,3,92.12,276.36
+10925,193,Diego Garcia,South,2025-11-08,Knitwear,In-Store,1,71.77,71.77
+11265,262,Emma Brooks,Midwest,2025-11-08,Activewear,In-Store,2,78.27,156.54
+11408,293,Jalen Wong,Northeast,2025-11-08,Knitwear,Online,2,114.74,229.48
+11486,311,Liam Mensah,Northeast,2025-11-08,Footwear,Online,1,108.68,108.68
+11512,314,Ava Tanaka,South,2025-11-08,Accessories,Mobile App,1,56.01,56.01
+11901,390,Priya Lopez,Midwest,2025-11-08,Activewear,In-Store,2,101.42,202.84
+10141,31,Zoe Reyes,Northeast,2025-11-09,Knitwear,Online,3,146.7,440.1
+10350,67,Mason Mensah,South,2025-11-09,Tops,Online,2,41.04,82.08
+10513,97,Nina Reyes,Northeast,2025-11-09,Outerwear,Online,3,286.56,859.68
+10880,185,Jalen Patel,South,2025-11-09,Footwear,Online,3,104.07,312.21
+10961,199,Emma Patel,Northeast,2025-11-09,Knitwear,Mobile App,1,116.59,116.59
+11230,252,Priya Tanaka,Midwest,2025-11-09,Accessories,Online,3,118.46,355.38
+11274,262,Emma Brooks,Midwest,2025-11-09,Footwear,Mobile App,2,94.99,189.98
+11348,280,Chen Garcia,Midwest,2025-11-09,Tops,Mobile App,1,26.42,26.42
+11728,358,Noah Garcia,Northeast,2025-11-09,Dresses,Mobile App,1,139.28,139.28
+10242,46,Lucas Silva,West,2025-11-10,Activewear,Online,2,79.23,158.46
+10317,60,Diego Osei,South,2025-11-10,Dresses,Online,3,177.02,531.06
+10326,63,Isabella Rivera,South,2025-11-10,Activewear,Online,2,104.87,209.74
+10396,71,Noah Garcia,Midwest,2025-11-10,Footwear,Online,2,108.31,216.62
+10682,133,Priya Rivera,South,2025-11-10,Activewear,Mobile App,1,48.4,48.4
+10721,145,Lucas Garcia,South,2025-11-10,Activewear,Mobile App,3,30.53,91.59
+11022,210,Zoe Haddad,Midwest,2025-11-10,Tops,In-Store,1,78.26,78.26
+11093,227,Jalen Haddad,Midwest,2025-11-10,Tops,Mobile App,1,59.97,59.97
+11235,253,Liam Reyes,Midwest,2025-11-10,Footwear,Mobile App,2,97.95,195.9
+11380,286,Ade Rivera,Midwest,2025-11-10,Dresses,Mobile App,3,61.59,184.77
+11406,293,Jalen Wong,Northeast,2025-11-10,Activewear,Online,3,68.6,205.8
+11521,315,Reza Patel,South,2025-11-10,Footwear,Mobile App,2,85.95,171.9
+11701,354,Marcus Osei,West,2025-11-10,Dresses,Mobile App,2,149.54,299.08
+11860,385,Ava Lopez,West,2025-11-10,Accessories,Online,2,38.73,77.46
+10133,31,Zoe Reyes,Northeast,2025-11-11,Outerwear,In-Store,2,265.44,530.88
+10269,50,Emma Silva,Northeast,2025-11-11,Outerwear,Mobile App,2,121.44,242.88
+10453,86,Isabella Garcia,Northeast,2025-11-11,Denim,Online,1,108.36,108.36
+11090,226,Olivia Tanaka,Midwest,2025-11-11,Dresses,In-Store,2,151.61,303.22
+11108,233,Yuki Reyes,South,2025-11-11,Footwear,In-Store,1,183.74,183.74
+11659,345,Priya Park,Midwest,2025-11-11,Denim,Online,2,103.55,207.1
+11699,353,Leah Dubois,South,2025-11-11,Tops,In-Store,1,37.67,37.67
+11884,386,Ethan Reyes,South,2025-11-11,Knitwear,Mobile App,2,138.78,277.56
+10559,106,Rosa Osei,Midwest,2025-11-12,Denim,Online,3,138.1,414.3
+10858,179,Nina Garcia,South,2025-11-12,Activewear,In-Store,3,88.33,264.99
+11457,306,Lucas Park,South,2025-11-12,Footwear,Mobile App,1,135.8,135.8
+11464,308,Rosa Dubois,Northeast,2025-11-12,Knitwear,Online,1,70.12,70.12
+11633,338,Sofia Nguyen,West,2025-11-12,Tops,In-Store,2,46.99,93.98
+11859,385,Ava Lopez,West,2025-11-12,Footwear,In-Store,1,128.28,128.28
+11146,241,Mason Silva,Northeast,2025-11-13,Footwear,In-Store,1,154.16,154.16
+11193,246,Olivia Wong,West,2025-11-13,Footwear,Mobile App,1,76.71,76.71
+11204,248,Diego Osei,Midwest,2025-11-13,Activewear,Mobile App,3,66.62,199.86
+11421,294,Reza Nguyen,Northeast,2025-11-13,Tops,Mobile App,3,31.28,93.84
+11589,326,Omar Silva,West,2025-11-13,Outerwear,In-Store,3,218.46,655.38
+11762,361,Rosa Tanaka,South,2025-11-13,Tops,Mobile App,2,67.19,134.38
+10850,178,Mason Haddad,Northeast,2025-11-14,Footwear,Online,2,225.67,451.34
+11210,249,Noah Patel,West,2025-11-14,Accessories,In-Store,1,106.39,106.39
+11340,279,Mason Dubois,Northeast,2025-11-14,Footwear,Online,1,192.82,192.82
+11432,297,Maya Dubois,Northeast,2025-11-14,Outerwear,Online,3,211.61,634.83
+11502,314,Ava Tanaka,South,2025-11-14,Dresses,In-Store,1,58.88,58.88
+11580,325,Noah Rivera,Northeast,2025-11-14,Footwear,In-Store,2,98.14,196.28
+11822,374,Mia Wong,West,2025-11-14,Denim,Online,1,98.14,98.14
+11852,384,Olivia Cohen,Northeast,2025-11-14,Dresses,Mobile App,1,71.05,71.05
+10471,89,Ava Lopez,Northeast,2025-11-15,Dresses,In-Store,2,153.96,307.92
+10798,164,Ava Lopez,Northeast,2025-11-15,Tops,Mobile App,3,65.69,197.07
+10912,191,Emma Brooks,South,2025-11-15,Outerwear,Mobile App,3,232.09,696.27
+10968,199,Emma Patel,Northeast,2025-11-15,Outerwear,Mobile App,3,166.86,500.58
+11207,249,Noah Patel,West,2025-11-15,Accessories,In-Store,2,119.06,238.12
+11225,251,Omar Rivera,South,2025-11-15,Dresses,Mobile App,1,77.35,77.35
+11523,315,Reza Patel,South,2025-11-15,Denim,Mobile App,2,130.64,261.28
+11625,338,Sofia Nguyen,West,2025-11-15,Denim,Mobile App,2,144.81,289.62
+11679,350,Zoe Nguyen,West,2025-11-15,Outerwear,In-Store,1,129.03,129.03
+11782,366,Yuki Wong,West,2025-11-15,Outerwear,Mobile App,2,272.87,545.74
+10178,37,Sofia Haddad,South,2025-11-16,Outerwear,In-Store,2,187.59,375.18
+10266,50,Emma Silva,Northeast,2025-11-16,Dresses,Mobile App,3,70.12,210.36
+10590,114,Diego Brooks,West,2025-11-16,Outerwear,Online,2,127.68,255.36
+10594,114,Diego Brooks,West,2025-11-16,Activewear,Mobile App,1,105.96,105.96
+11174,245,Chen Reyes,Midwest,2025-11-16,Tops,In-Store,1,59.34,59.34
+11729,358,Noah Garcia,Northeast,2025-11-16,Dresses,In-Store,2,157.9,315.8
+11885,387,Ty Ali,West,2025-11-16,Dresses,Online,1,164.55,164.55
+10245,47,Nina Ali,Northeast,2025-11-17,Activewear,Mobile App,3,72.88,218.64
+10300,58,Nina Wong,Northeast,2025-11-17,Knitwear,Mobile App,3,73.84,221.52
+11010,209,Omar Dubois,South,2025-11-17,Activewear,Mobile App,1,41.15,41.15
+11041,213,Yuki Patel,Northeast,2025-11-17,Outerwear,In-Store,1,265.93,265.93
+11051,215,Jalen Patel,Midwest,2025-11-17,Denim,Mobile App,2,133.85,267.7
+11156,243,Sophia Rivera,South,2025-11-17,Dresses,Online,3,176.02,528.06
+11177,245,Chen Reyes,Midwest,2025-11-17,Outerwear,Online,3,226.32,678.96
+11371,284,Aiden Rivera,Midwest,2025-11-17,Activewear,Online,3,95.15,285.45
+11389,289,Diego Haddad,Northeast,2025-11-17,Outerwear,Mobile App,3,112.58,337.74
+11412,294,Reza Nguyen,Northeast,2025-11-17,Outerwear,Mobile App,2,287.57,575.14
+11506,314,Ava Tanaka,South,2025-11-17,Tops,In-Store,1,86.95,86.95
+10044,13,Priya Patel,South,2025-11-18,Denim,Online,2,80.99,161.98
+10179,37,Sofia Haddad,South,2025-11-18,Activewear,Mobile App,3,47.72,143.16
+10620,116,Nina Ortiz,Northeast,2025-11-18,Knitwear,Mobile App,1,141.93,141.93
+10670,128,Emma Garcia,South,2025-11-18,Denim,In-Store,3,116.73,350.19
+11042,213,Yuki Patel,Northeast,2025-11-18,Dresses,Online,3,114.32,342.96
+11096,228,Reza Patel,South,2025-11-18,Denim,In-Store,1,156.69,156.69
+11458,307,Diego Brooks,Midwest,2025-11-18,Dresses,Mobile App,1,66.0,66.0
+11613,334,Chen Osei,South,2025-11-18,Outerwear,In-Store,3,294.24,882.72
+11748,361,Rosa Tanaka,South,2025-11-18,Outerwear,Mobile App,3,186.52,559.56
+10000,1,Maya Patel,Northeast,2025-11-19,Outerwear,Online,3,181.26,543.78
+10251,47,Nina Ali,Northeast,2025-11-19,Accessories,Mobile App,1,19.66,19.66
+10452,86,Isabella Garcia,Northeast,2025-11-19,Outerwear,In-Store,2,168.21,336.42
+10759,152,Nina Rivera,South,2025-11-19,Footwear,In-Store,2,82.51,165.02
+10865,180,Chen Kim,South,2025-11-19,Activewear,Mobile App,2,93.78,187.56
+11434,298,Mia Garcia,South,2025-11-19,Outerwear,In-Store,1,206.35,206.35
+11536,316,Chen Nguyen,West,2025-11-19,Outerwear,In-Store,2,224.77,449.54
+10140,31,Zoe Reyes,Northeast,2025-11-20,Activewear,In-Store,1,72.08,72.08
+10229,46,Lucas Silva,West,2025-11-20,Dresses,Mobile App,3,90.46,271.38
+10410,75,Priya Silva,Midwest,2025-11-20,Footwear,Mobile App,1,151.92,151.92
+10595,114,Diego Brooks,West,2025-11-20,Footwear,In-Store,3,101.61,304.83
+11180,245,Chen Reyes,Midwest,2025-11-20,Denim,Online,3,90.01,270.03
+11374,286,Ade Rivera,Midwest,2025-11-20,Dresses,Online,1,80.92,80.92
+11386,288,Jalen Patel,Northeast,2025-11-20,Activewear,Online,1,101.71,101.71
+11870,386,Ethan Reyes,South,2025-11-20,Denim,In-Store,2,83.69,167.38
+10029,7,Rosa Nguyen,South,2025-11-21,Knitwear,In-Store,2,86.59,173.18
+10288,54,Liam Rivera,Midwest,2025-11-21,Dresses,Mobile App,2,172.63,345.26
+10616,116,Nina Ortiz,Northeast,2025-11-21,Tops,Mobile App,1,43.89,43.89
+10630,119,Maya Rivera,South,2025-11-21,Footwear,Mobile App,2,205.49,410.98
+10893,189,Priya Ali,Northeast,2025-11-21,Activewear,In-Store,1,54.64,54.64
+11148,241,Mason Silva,Northeast,2025-11-21,Activewear,In-Store,3,87.62,262.86
+11674,350,Zoe Nguyen,West,2025-11-21,Footwear,In-Store,3,146.66,439.98
+11772,363,Rosa Haddad,West,2025-11-21,Activewear,Online,2,55.63,111.26
+10238,46,Lucas Silva,West,2025-11-22,Tops,Online,2,81.92,163.84
+10440,84,Ethan Ortiz,Northeast,2025-11-22,Knitwear,Mobile App,3,122.48,367.44
+10449,86,Isabella Garcia,Northeast,2025-11-22,Outerwear,Online,1,131.22,131.22
+10511,96,Emma Cohen,West,2025-11-22,Dresses,Online,1,126.22,126.22
+10613,116,Nina Ortiz,Northeast,2025-11-22,Footwear,Mobile App,3,161.22,483.66
+11129,239,Maya Wong,West,2025-11-22,Tops,Online,2,32.65,65.3
+11142,241,Mason Silva,Northeast,2025-11-22,Knitwear,In-Store,2,107.53,215.06
+11143,241,Mason Silva,Northeast,2025-11-22,Dresses,In-Store,3,91.14,273.42
+11514,314,Ava Tanaka,South,2025-11-22,Accessories,In-Store,1,34.1,34.1
+11533,315,Reza Patel,South,2025-11-22,Knitwear,In-Store,1,121.74,121.74
+11564,323,Sophia Reyes,West,2025-11-22,Knitwear,In-Store,2,145.97,291.94
+11591,326,Omar Silva,West,2025-11-22,Dresses,Mobile App,2,46.56,93.12
+11628,338,Sofia Nguyen,West,2025-11-22,Footwear,In-Store,2,188.05,376.1
+11719,357,Lucas Tanaka,West,2025-11-22,Dresses,Mobile App,1,100.76,100.76
+10273,52,Sophia Brooks,West,2025-11-23,Outerwear,Mobile App,2,175.56,351.12
+10467,89,Ava Lopez,Northeast,2025-11-23,Knitwear,Mobile App,1,89.87,89.87
+10521,97,Nina Reyes,Northeast,2025-11-23,Accessories,Online,2,16.2,32.4
+10964,199,Emma Patel,Northeast,2025-11-23,Footwear,In-Store,2,184.83,369.66
+10967,199,Emma Patel,Northeast,2025-11-23,Footwear,Mobile App,2,135.38,270.76
+11056,216,Sofia Reyes,Northeast,2025-11-23,Outerwear,In-Store,1,114.41,114.41
+11112,234,Marcus Hassan,South,2025-11-23,Accessories,Online,1,114.46,114.46
+11362,282,Ty Park,Midwest,2025-11-23,Dresses,Online,3,134.87,404.61
+11393,290,Reza Mensah,West,2025-11-23,Accessories,Online,3,77.18,231.54
+11654,344,Ava Park,Midwest,2025-11-23,Tops,In-Store,2,64.71,129.42
+11825,375,Diego Brooks,Midwest,2025-11-23,Footwear,In-Store,3,118.03,354.09
+11855,385,Ava Lopez,West,2025-11-23,Activewear,Online,1,39.3,39.3
+11856,385,Ava Lopez,West,2025-11-23,Denim,Online,2,115.03,230.06
+10258,48,Leah Osei,South,2025-11-24,Knitwear,Online,1,87.37,87.37
+10390,70,Maya Nguyen,Midwest,2025-11-24,Footwear,Online,1,188.36,188.36
+10395,71,Noah Garcia,Midwest,2025-11-24,Tops,Mobile App,3,56.48,169.44
+10539,101,Kai Mensah,Midwest,2025-11-24,Denim,In-Store,1,154.42,154.42
+10313,59,Amelia Silva,South,2025-11-25,Accessories,Mobile App,2,83.88,167.76
+10540,102,Ethan Rivera,Northeast,2025-11-25,Knitwear,Mobile App,1,149.7,149.7
+10574,112,Ade Brooks,South,2025-11-25,Activewear,Online,2,80.48,160.96
+10695,135,Diego Ortiz,West,2025-11-25,Knitwear,Online,3,86.28,258.84
+11292,268,Zoe Wong,Midwest,2025-11-25,Footwear,Online,1,77.71,77.71
+10075,18,Amelia Tanaka,West,2025-11-26,Footwear,In-Store,1,108.91,108.91
+10264,50,Emma Silva,Northeast,2025-11-26,Activewear,Online,2,59.76,119.52
+10436,84,Ethan Ortiz,Northeast,2025-11-26,Outerwear,In-Store,1,311.07,311.07
+10520,97,Nina Reyes,Northeast,2025-11-26,Tops,Online,2,88.77,177.54
+10935,196,Chen Garcia,Northeast,2025-11-26,Activewear,Mobile App,2,91.55,183.1
+11032,210,Zoe Haddad,Midwest,2025-11-26,Tops,Online,3,32.83,98.49
+11077,224,Amelia Mensah,West,2025-11-26,Tops,In-Store,2,38.56,77.12
+11526,315,Reza Patel,South,2025-11-26,Dresses,In-Store,3,157.19,471.57
+11655,344,Ava Park,Midwest,2025-11-26,Activewear,Mobile App,3,44.0,132.0
+10941,196,Chen Garcia,Northeast,2025-11-27,Footwear,In-Store,2,63.38,126.76
+11702,354,Marcus Osei,West,2025-11-27,Accessories,Mobile App,1,86.65,86.65
+11705,354,Marcus Osei,West,2025-11-27,Outerwear,In-Store,1,267.77,267.77
+11712,356,Mia Nguyen,West,2025-11-27,Knitwear,Online,3,121.32,363.96
+10214,44,Maya Ortiz,South,2025-11-28,Activewear,In-Store,2,80.51,161.02
+10347,66,Zoe Silva,Northeast,2025-11-28,Outerwear,Mobile App,3,88.06,264.18
+10462,88,Sofia Hassan,Northeast,2025-11-28,Dresses,Online,2,74.13,148.26
+10522,97,Nina Reyes,Northeast,2025-11-28,Accessories,Mobile App,2,97.64,195.28
+10863,179,Nina Garcia,South,2025-11-28,Footwear,In-Store,2,151.2,302.4
+10945,196,Chen Garcia,Northeast,2025-11-28,Tops,Mobile App,1,46.91,46.91
+11027,210,Zoe Haddad,Midwest,2025-11-28,Accessories,In-Store,3,65.45,196.35
+11261,262,Emma Brooks,Midwest,2025-11-28,Tops,Mobile App,3,28.82,86.46
+11562,323,Sophia Reyes,West,2025-11-28,Footwear,Mobile App,2,74.71,149.42
+11933,397,Mia Brooks,Northeast,2025-11-28,Dresses,Mobile App,3,49.36,148.08
+10110,25,Noah Kim,Midwest,2025-11-29,Knitwear,Mobile App,2,48.15,96.3
+10182,38,Rosa Wong,South,2025-11-29,Denim,Mobile App,2,118.67,237.34
+10466,89,Ava Lopez,Northeast,2025-11-29,Footwear,Online,3,138.75,416.25
+10496,95,Amelia Hassan,Northeast,2025-11-29,Tops,Online,3,51.04,153.12
+11347,280,Chen Garcia,Midwest,2025-11-29,Activewear,Online,1,106.29,106.29
+11373,286,Ade Rivera,Midwest,2025-11-29,Accessories,In-Store,1,76.49,76.49
+11557,322,Ade Hassan,Northeast,2025-11-29,Accessories,In-Store,2,119.63,239.26
+11690,351,Amelia Patel,Northeast,2025-11-29,Denim,Mobile App,3,66.65,199.95
+11744,359,Mason Haddad,Midwest,2025-11-29,Activewear,In-Store,1,50.64,50.64
+10078,18,Amelia Tanaka,West,2025-11-30,Tops,Mobile App,2,47.26,94.52
+10219,44,Maya Ortiz,South,2025-11-30,Activewear,In-Store,1,94.88,94.88
+10481,95,Amelia Hassan,Northeast,2025-11-30,Denim,Online,3,80.78,242.34
+10494,95,Amelia Hassan,Northeast,2025-11-30,Tops,In-Store,1,33.87,33.87
+10632,120,Isabella Rivera,South,2025-11-30,Footwear,Online,1,195.65,195.65
+10813,168,Ava Kim,West,2025-11-30,Footwear,Mobile App,1,202.05,202.05
+11119,236,Rosa Ali,West,2025-11-30,Dresses,In-Store,2,170.69,341.38
+11255,261,Mason Cohen,Northeast,2025-11-30,Dresses,Mobile App,2,87.29,174.58
+10378,70,Maya Nguyen,Midwest,2025-12-01,Dresses,In-Store,3,68.14,204.42
+10575,112,Ade Brooks,South,2025-12-01,Dresses,Online,2,81.93,163.86
+10797,164,Ava Lopez,Northeast,2025-12-01,Accessories,In-Store,2,107.38,214.76
+10952,198,Maya Hassan,West,2025-12-01,Accessories,Online,3,19.5,58.5
+11490,311,Liam Mensah,Northeast,2025-12-01,Dresses,In-Store,2,74.6,149.2
+11505,314,Ava Tanaka,South,2025-12-01,Knitwear,Online,3,137.26,411.78
+11561,323,Sophia Reyes,West,2025-12-01,Knitwear,Online,2,67.73,135.46
+11743,359,Mason Haddad,Midwest,2025-12-01,Outerwear,Mobile App,2,295.29,590.58
+10128,30,Ethan Mensah,West,2025-12-02,Tops,In-Store,2,58.45,116.9
+10635,121,Lucas Nguyen,Midwest,2025-12-02,Accessories,Mobile App,3,20.65,61.95
+10916,192,Zoe Dubois,South,2025-12-02,Footwear,In-Store,3,172.38,517.14
+11100,231,Liam Nguyen,Northeast,2025-12-02,Outerwear,In-Store,3,288.07,864.21
+11444,302,Jalen Dubois,Midwest,2025-12-02,Outerwear,Online,2,83.34,166.68
+11465,309,Reza Brooks,Northeast,2025-12-02,Knitwear,Mobile App,2,97.75,195.5
+11669,348,Noah Brooks,South,2025-12-02,Accessories,In-Store,2,52.19,104.38
+11716,357,Lucas Tanaka,West,2025-12-02,Knitwear,In-Store,2,116.5,233.0
+11797,370,Isabella Cohen,Midwest,2025-12-02,Footwear,In-Store,2,191.07,382.14
+11877,386,Ethan Reyes,South,2025-12-02,Outerwear,Online,2,270.29,540.58
+11893,388,Sophia Nguyen,West,2025-12-02,Footwear,Mobile App,2,106.56,213.12
+10071,18,Amelia Tanaka,West,2025-12-03,Tops,In-Store,1,51.95,51.95
+10244,47,Nina Ali,Northeast,2025-12-03,Tops,Mobile App,2,64.73,129.46
+10530,99,Reza Haddad,South,2025-12-03,Knitwear,In-Store,3,100.46,301.38
+11136,240,Liam Ortiz,Northeast,2025-12-03,Footwear,Mobile App,2,203.67,407.34
+11621,337,Diego Patel,West,2025-12-03,Dresses,In-Store,1,59.19,59.19
+11802,370,Isabella Cohen,Midwest,2025-12-03,Tops,Online,2,57.48,114.96
+11897,390,Priya Lopez,Midwest,2025-12-03,Accessories,Mobile App,2,59.7,119.4
+10068,17,Zoe Wong,Midwest,2025-12-04,Tops,Online,2,62.79,125.58
+11214,250,Yuki Ortiz,Midwest,2025-12-04,Activewear,Online,3,52.19,156.57
+11263,262,Emma Brooks,Midwest,2025-12-04,Dresses,In-Store,1,87.08,87.08
+10050,13,Priya Patel,South,2025-12-05,Footwear,Online,2,221.82,443.64
+10411,75,Priya Silva,Midwest,2025-12-05,Tops,In-Store,2,46.19,92.38
+10991,204,Diego Hassan,West,2025-12-05,Accessories,Mobile App,2,33.4,66.8
+11023,210,Zoe Haddad,Midwest,2025-12-05,Footwear,Mobile App,3,114.7,344.1
+11052,215,Jalen Patel,Midwest,2025-12-05,Outerwear,In-Store,2,198.49,396.98
+11178,245,Chen Reyes,Midwest,2025-12-05,Outerwear,Online,1,231.18,231.18
+11289,267,Priya Rivera,South,2025-12-05,Activewear,In-Store,3,79.69,239.07
+11375,286,Ade Rivera,Midwest,2025-12-05,Outerwear,Online,1,205.36,205.36
+11657,344,Ava Park,Midwest,2025-12-05,Accessories,In-Store,3,27.91,83.73
+10166,36,Reza Hassan,Northeast,2025-12-06,Footwear,Online,2,80.9,161.8
+10320,60,Diego Osei,South,2025-12-06,Denim,Online,2,147.05,294.1
+10556,106,Rosa Osei,Midwest,2025-12-06,Outerwear,Online,2,86.59,173.18
+11126,239,Maya Wong,West,2025-12-06,Activewear,In-Store,2,43.08,86.16
+11358,282,Ty Park,Midwest,2025-12-06,Outerwear,Online,2,303.71,607.42
+11742,359,Mason Haddad,Midwest,2025-12-06,Accessories,Mobile App,2,81.96,163.92
+11900,390,Priya Lopez,Midwest,2025-12-06,Knitwear,Mobile App,1,59.28,59.28
+11902,390,Priya Lopez,Midwest,2025-12-06,Tops,Mobile App,3,77.43,232.29
+10012,2,Rosa Haddad,West,2025-12-07,Accessories,Online,2,43.11,86.22
+10105,23,Aiden Lopez,South,2025-12-07,Denim,In-Store,1,73.8,73.8
+10764,153,Omar Reyes,Midwest,2025-12-07,Tops,Online,2,71.47,142.94
+10779,159,Yuki Silva,Midwest,2025-12-07,Tops,Online,1,53.98,53.98
+10920,193,Diego Garcia,South,2025-12-07,Accessories,Mobile App,1,116.57,116.57
+10988,204,Diego Hassan,West,2025-12-07,Footwear,Mobile App,2,195.52,391.04
+11006,208,Maya Cohen,Midwest,2025-12-07,Accessories,In-Store,2,30.53,61.06
+11422,294,Reza Nguyen,Northeast,2025-12-07,Outerwear,In-Store,1,201.48,201.48
+11766,362,Leah Haddad,West,2025-12-07,Knitwear,Online,1,115.91,115.91
+10240,46,Lucas Silva,West,2025-12-08,Accessories,Mobile App,1,103.11,103.11
+10973,199,Emma Patel,Northeast,2025-12-08,Activewear,Online,3,39.29,117.87
+11038,212,Chen Dubois,West,2025-12-08,Accessories,Mobile App,1,100.79,100.79
+11208,249,Noah Patel,West,2025-12-08,Denim,In-Store,1,136.22,136.22
+11227,252,Priya Tanaka,Midwest,2025-12-08,Knitwear,Online,3,65.71,197.13
+11694,353,Leah Dubois,South,2025-12-08,Denim,Online,1,60.62,60.62
+10176,37,Sofia Haddad,South,2025-12-09,Denim,Online,1,89.41,89.41
+10743,150,Kai Rivera,Northeast,2025-12-09,Knitwear,Online,3,124.15,372.45
+10828,171,Reza Brooks,Northeast,2025-12-09,Footwear,Online,3,162.07,486.21
+10860,179,Nina Garcia,South,2025-12-09,Activewear,Mobile App,3,93.74,281.22
+11011,209,Omar Dubois,South,2025-12-09,Knitwear,In-Store,3,132.5,397.5
+11584,326,Omar Silva,West,2025-12-09,Denim,Mobile App,2,142.48,284.96
+11898,390,Priya Lopez,Midwest,2025-12-09,Footwear,In-Store,1,112.78,112.78
+10206,43,Liam Ali,South,2025-12-10,Accessories,Mobile App,1,99.14,99.14
+10625,117,Rosa Mensah,West,2025-12-10,Tops,In-Store,2,47.85,95.7
+11004,208,Maya Cohen,Midwest,2025-12-10,Denim,Online,1,76.17,76.17
+11118,235,Amelia Brooks,Northeast,2025-12-10,Knitwear,In-Store,3,63.34,190.02
+11616,335,Jalen Ali,Northeast,2025-12-10,Footwear,Mobile App,1,175.86,175.86
+11683,350,Zoe Nguyen,West,2025-12-10,Denim,Mobile App,1,140.04,140.04
+11871,386,Ethan Reyes,South,2025-12-10,Activewear,Mobile App,3,66.52,199.56
+10177,37,Sofia Haddad,South,2025-12-11,Denim,Mobile App,2,55.76,111.52
+10250,47,Nina Ali,Northeast,2025-12-11,Accessories,Mobile App,1,51.2,51.2
+10612,116,Nina Ortiz,Northeast,2025-12-11,Outerwear,Mobile App,2,178.96,357.92
+10758,152,Nina Rivera,South,2025-12-11,Denim,Online,1,156.67,156.67
+10955,198,Maya Hassan,West,2025-12-11,Activewear,Mobile App,3,33.66,100.98
+11217,250,Yuki Ortiz,Midwest,2025-12-11,Outerwear,Online,3,304.68,914.04
+11491,311,Liam Mensah,Northeast,2025-12-11,Outerwear,In-Store,3,258.98,776.94
+11520,314,Ava Tanaka,South,2025-12-11,Accessories,Online,3,64.76,194.28
+11649,342,Isabella Garcia,South,2025-12-11,Footwear,Online,1,154.55,154.55
+11731,358,Noah Garcia,Northeast,2025-12-11,Knitwear,Online,2,88.84,177.68
+10359,68,Ade Park,Northeast,2025-12-12,Tops,Online,1,87.35,87.35
+10542,103,Ava Ortiz,West,2025-12-12,Knitwear,Online,1,85.59,85.59
+11035,210,Zoe Haddad,Midwest,2025-12-12,Denim,In-Store,3,80.96,242.88
+11429,296,Mason Nguyen,Northeast,2025-12-12,Denim,Mobile App,3,72.41,217.23
+11499,312,Ty Kim,Midwest,2025-12-12,Dresses,Online,1,78.53,78.53
+11547,320,Lucas Rivera,West,2025-12-12,Denim,Online,2,110.18,220.36
+11630,338,Sofia Nguyen,West,2025-12-12,Tops,Online,2,77.3,154.6
+11647,341,Yuki Lopez,Northeast,2025-12-12,Activewear,Online,2,56.72,113.44
+11720,357,Lucas Tanaka,West,2025-12-12,Tops,Online,1,25.36,25.36
+11738,358,Noah Garcia,Northeast,2025-12-12,Footwear,Online,3,231.17,693.51
+11809,371,Yuki Haddad,Northeast,2025-12-12,Denim,In-Store,1,130.95,130.95
+10048,13,Priya Patel,South,2025-12-13,Outerwear,Mobile App,1,306.81,306.81
+10314,60,Diego Osei,South,2025-12-13,Footwear,Mobile App,1,79.66,79.66
+10658,128,Emma Garcia,South,2025-12-13,Denim,Mobile App,1,54.6,54.6
+10731,147,Ethan Haddad,Midwest,2025-12-13,Denim,Mobile App,2,104.96,209.92
+10904,190,Emma Ortiz,Midwest,2025-12-13,Outerwear,Mobile App,3,83.77,251.31
+11074,223,Mason Hassan,West,2025-12-13,Activewear,In-Store,3,31.78,95.34
+11162,243,Sophia Rivera,South,2025-12-13,Outerwear,In-Store,3,283.43,850.29
+11266,262,Emma Brooks,Midwest,2025-12-13,Denim,Mobile App,1,76.11,76.11
+11567,323,Sophia Reyes,West,2025-12-13,Tops,Mobile App,1,70.59,70.59
+11857,385,Ava Lopez,West,2025-12-13,Tops,Online,3,46.22,138.66
+11869,386,Ethan Reyes,South,2025-12-13,Denim,In-Store,2,102.3,204.6
+10034,10,Amelia Kim,Midwest,2025-12-14,Activewear,Online,1,45.19,45.19
+10370,68,Ade Park,Northeast,2025-12-14,Knitwear,Online,1,132.68,132.68
+10847,177,Chen Rivera,West,2025-12-14,Activewear,Mobile App,1,47.35,47.35
+11241,255,Sofia Reyes,West,2025-12-14,Dresses,Online,1,107.46,107.46
+11273,262,Emma Brooks,Midwest,2025-12-14,Accessories,Online,1,22.74,22.74
+11328,276,Ethan Mensah,West,2025-12-14,Dresses,Online,2,148.56,297.12
+11337,278,Ethan Lopez,South,2025-12-14,Knitwear,Mobile App,3,141.7,425.1
+10108,24,Isabella Mensah,South,2025-12-15,Denim,In-Store,3,145.53,436.59
+10593,114,Diego Brooks,West,2025-12-15,Dresses,Online,3,57.02,171.06
+10750,152,Nina Rivera,South,2025-12-15,Denim,Mobile App,2,81.54,163.08
+11271,262,Emma Brooks,Midwest,2025-12-15,Tops,Mobile App,3,36.12,108.36
+11316,276,Ethan Mensah,West,2025-12-15,Tops,Mobile App,2,48.79,97.58
+11469,309,Reza Brooks,Northeast,2025-12-15,Dresses,Online,3,145.54,436.62
+11661,346,Noah Nguyen,Midwest,2025-12-15,Dresses,In-Store,2,63.59,127.18
+11876,386,Ethan Reyes,South,2025-12-15,Tops,Online,3,72.63,217.89
